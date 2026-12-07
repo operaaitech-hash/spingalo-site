@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>What Is the House Edge in Roulette? The Arithmetic, Worked Out by Hand · Spingala</title>
+<meta name="description" content="Where the 2.70% house edge in European roulette comes from, why American roulette is 5.26%, why la partage halves it, and what the edge means for your money over an hour." />
+<link rel="canonical" href="https://spingala.app/guides/what-is-the-house-edge-in-roulette/" />
+<meta name="theme-color" content="#050F0B" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Spingala" />
+<meta property="og:title" content="What Is the House Edge in Roulette? The Arithmetic, Worked Out by Hand · Spingala" />
+<meta property="og:description" content="Where the 2.70% house edge in European roulette comes from, why American roulette is 5.26%, why la partage halves it, and what the edge means for your money over an hour." />
+<meta property="og:url" content="https://spingala.app/guides/what-is-the-house-edge-in-roulette/" />
+<meta property="og:image" content="https://spingala.app/assets/og-hero-spingala-v1.jpg" />
+<meta property="og:image:width" content="1800" />
+<meta property="og:image:height" content="945" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://spingala.app/assets/og-hero-spingala-v1.jpg" />
+<link rel="icon" type="image/png" sizes="256x256" href="/assets/favicon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/site.css?v=1795546041" />
+<link rel="stylesheet" href="/seo.css?v=20261207" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What Is the House Edge in Roulette? The Arithmetic, Worked Out by Hand","description":"Where the 2.70% house edge in European roulette comes from, why American roulette is 5.26%, why la partage halves it, and what the edge means for your money over an hour.","datePublished":"2026-12-07","dateModified":"2026-12-07","mainEntityOfPage":"https://spingala.app/guides/what-is-the-house-edge-in-roulette/","inLanguage":"en-GB","image":"https://spingala.app/assets/og-hero-spingala-v1.jpg","author":{"@type":"Person","name":"Oliver Hammond","url":"https://spingala.app/about/oliver-hammond/","sameAs":["https://www.linkedin.com/in/oliverhammondopera"]},"publisher":{"@type":"Organization","name":"Spingala","url":"https://spingala.app/","logo":{"@type":"ImageObject","url":"https://spingala.app/assets/tile-512.png"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Spingala","item":"https://spingala.app/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://spingala.app/guides/"},{"@type":"ListItem","position":3,"name":"What Is the House Edge in Roulette? The Arithmetic, Worked Out by Hand","item":"https://spingala.app/guides/what-is-the-house-edge-in-roulette/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the house edge in roulette?","acceptedAnswer":{"@type":"Answer","text":"2.70% on a European single-zero wheel for every standard bet, 5.26% on an American double-zero wheel, and 1.35% on even-money bets at a French table with la partage. It is the average share of every pound staked that the casino keeps over the long run."}},{"@type":"Question","name":"Does the house edge mean I lose 2.70% every spin?","acceptedAnswer":{"@type":"Answer","text":"No. On any single spin you either win or lose the whole bet. The edge is an average over many spins. Over an hour at 40 spins and £10 a bet, the average cost is about £10.80, though the actual result on any given hour will be far from that in either direction."}},{"@type":"Question","name":"Which bet has the lowest house edge?","acceptedAnswer":{"@type":"Answer","text":"On a single-zero wheel every bet is 2.70%, so none is better than another in cost; they differ only in how swingy they are. At a French table the even-money bets drop to 1.35%. The five-number bet on an American wheel is the worst on any table at 7.89%."}},{"@type":"Question","name":"Can a betting system lower the house edge?","acceptedAnswer":{"@type":"Answer","text":"No. A system changes how much you stake on each spin, not the price of each pound staked. Over the long run the loss settles at the house edge on the total staked, whatever the pattern."}}]}</script>
+</head>
+<body class="page">
+<header class="nav scrolled" id="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Spingala home"><img class="tile" src="/assets/tile-64.png" alt="" width="32" height="32" style="width:32px;height:32px" /><img class="wordmark" src="/assets/wordmark.png" alt="Spingala" width="94" height="26" style="width:auto;height:26px" /></a>
+    <nav class="nav-links" id="links">
+      <a href="/#learn">Learn</a>
+      <a href="/guides/">Guides</a>
+      <a href="/#try">Try it</a>
+      <a href="/#pro">Pro</a>
+      <a class="get" href="/go/app-store/?src=nav">Try it free</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+<main id="top">
+
+<article class="article">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Spingala</a><span>/</span><a href="/guides/">Guides</a><span>/</span><span>What Is the House Edge in Roulette? The Arithmetic, Worked Out by Hand</span></nav>
+    <header class="article-head">
+      <p class="label">Guide</p>
+      <h1>What Is the House Edge in Roulette? The Arithmetic, Worked Out by Hand</h1>
+      <p class="byline">By <a href="/about/oliver-hammond/">Oliver Hammond</a>, Founder, Spingala · 7 December 2026 · 5 min read</p>
+      <p class="notice">This is education, not a way to make money. No betting system beats the house edge in the long run, and nothing here is a tip. Play money only. 18+.</p>
+    </header>
+    <div class="article-grid">
+      <div class="article-body">
+        <p class="answer">The house edge in roulette is the gap between the odds of a bet and what it pays. A European wheel has 37 pockets, so a single number comes up one time in 37, but a winning number pays 35 to 1, as if there were only 36 pockets. That missing pocket is the green zero, and it is worth exactly 1/37 of every pound staked to the casino: 2.70%. An American wheel adds a second zero and the edge nearly doubles to 5.26%. Nothing you do with your stakes changes those numbers.</p>
+<h2 id="the-straight-up-bet-step-by-step">The straight-up bet, step by step</h2>
+<p>Put £1 on a single number on a European wheel. There are 37 pockets, 0 to 36.</p>
+<ul><li>Probability of winning: 1/37. You get your £1 back plus £35.</li><li>Probability of losing: 36/37. You lose £1.</li></ul>
+<p>Expected value = (1/37 × 35) + (36/37 × -1) = 35/37 - 36/37 = -1/37 = -0.0270.</p>
+<p>So for every £1 placed on a number, the average result is a loss of 2.7p. If the bet paid 36 to 1 the two sides would cancel and the game would be fair. It pays 35 to 1, and the difference is the house edge.</p>
+<h2 id="every-bet-on-the-table-costs-the-same">Every bet on the table costs the same</h2>
+<p>The same calculation gives the same answer for every standard bet on a single-zero wheel, because every payout is set as if the zero did not exist.</p>
+<div class="table-wrap"><table><thead><tr><th>Bet</th><th>Numbers covered</th><th>Pays</th><th>Chance of winning</th><th>Expected value per £1</th></tr></thead><tbody><tr><td>Straight-up</td><td>1</td><td>35 to 1</td><td>1/37</td><td>-1/37 = -2.70%</td></tr><tr><td>Split</td><td>2</td><td>17 to 1</td><td>2/37</td><td>(2×17 - 35)/37 = -1/37</td></tr><tr><td>Street</td><td>3</td><td>11 to 1</td><td>3/37</td><td>(3×11 - 34)/37 = -1/37</td></tr><tr><td>Corner</td><td>4</td><td>8 to 1</td><td>4/37</td><td>(4×8 - 33)/37 = -1/37</td></tr><tr><td>Line</td><td>6</td><td>5 to 1</td><td>6/37</td><td>(6×5 - 31)/37 = -1/37</td></tr><tr><td>Dozen or column</td><td>12</td><td>2 to 1</td><td>12/37</td><td>(12×2 - 25)/37 = -1/37</td></tr><tr><td>Red, black, odd, even, low, high</td><td>18</td><td>1 to 1</td><td>18/37</td><td>(18×1 - 19)/37 = -1/37</td></tr></tbody></table></div>
+<p>Every row ends at -1/37. A pound on red and a pound on number 17 cost exactly the same on average. What differs is the ride: red wins almost half the time and pays small, a single number wins rarely and pays big. The cost is identical.</p>
+<h2 id="why-american-roulette-is-5-26">Why American roulette is 5.26%</h2>
+<p>An American wheel has 38 pockets: 0, 00 and 1 to 36. The payouts are the same as the European table, 35 to 1 on a number, so now two pockets are missing from the price.</p>
+<p>Expected value of £1 straight-up = (1/38 × 35) + (37/38 × -1) = -2/38 = -0.0526.</p>
+<p>That is 5.26%, almost double the European figure. It is the same wheel, the same table, the same chips, with one extra green pocket that costs you 2.56p more per pound. If you have the choice, there is no reason to sit at a double-zero table.</p>
+<p>The American table also offers one bet that is worse than the rest: the five-number bet on 0, 00, 1, 2 and 3, which pays 6 to 1.</p>
+<p>Expected value = (5/38 × 6) + (33/38 × -1) = (30 - 33)/38 = -3/38 = -7.89%.</p>
+<p>Some casinos now run triple-zero wheels with 39 pockets and the same 35 to 1 payout: -3/39 = -7.69% on every bet. The Spingala edges library rates both as bets to avoid.</p>
+<h2 id="la-partage-the-only-rule-that-cuts-the-edge">La partage: the only rule that cuts the edge</h2>
+<p>Some single-zero tables, usually labelled French roulette, return half of an even-money stake when the ball lands in zero. Red, black, odd, even, low and high are the even-money bets. With la partage:</p>
+<p>Expected value = (18/37 × 1) + (18/37 × -1) + (1/37 × -0.5) = -0.5/37 = -1.35%.</p>
+<p>Half the edge, on those six bets only. En prison, where the stake is held for the next spin instead of halved, works out the same in expectation. Neither rule applies to inside bets, so a number bet at a French table is still 2.70%. If a casino near you offers la partage, the even-money bets there are the cheapest roulette you can play anywhere.</p>
+<h2 id="what-the-edge-means-in-pounds-per-hour">What the edge means in pounds per hour</h2>
+<p>The edge is a rate, so the cost depends on how much you put through the table. Multiply stake per spin by spins per hour by the edge:</p>
+<div class="table-wrap"><table><thead><tr><th>Wheel</th><th>Stake per spin</th><th>Spins per hour</th><th>Average cost per hour</th></tr></thead><tbody><tr><td>European</td><td>£10</td><td>40</td><td>£10 × 40 × 0.027 = £10.80</td></tr><tr><td>American</td><td>£10</td><td>40</td><td>£10 × 40 × 0.0526 = £21.04</td></tr><tr><td>French, even money</td><td>£10</td><td>40</td><td>£10 × 40 × 0.0135 = £5.40</td></tr><tr><td>European</td><td>£25</td><td>60</td><td>£25 × 60 × 0.027 = £40.50</td></tr></tbody></table></div>
+<p>That is the average. Any particular hour will land well above or below it, which is the whole reason people keep playing: the swings hide the price. Spingala's stake calculator does this arithmetic for whatever stake and pace you enter, so you can see the hourly cost before you sit down and decide whether it is a price you are happy to pay for the evening.</p>
+<h2 id="why-systems-do-not-touch-it">Why systems do not touch it</h2>
+<p>Every betting system, Martingale, Fibonacci, d'Alembert and the rest, is a rule for changing the stake from one spin to the next. The edge is charged on each pound staked, so a system cannot avoid it; it can only decide how many pounds pass through. A 2025 analysis of casino games shows that for any staking strategy, profit divided by total staked converges to the house edge as the number of spins grows. Systems that stake heavily in losing runs lose a lot because they stake a lot.</p>
+<p>The only way the arithmetic above stops holding is if the wheel is not fair: if some pockets come up more often than 1 in 37. That happens on worn or tilted physical wheels, and a 2016 paper in the sources works out how much bias is needed before betting on it turns positive and how big a bankroll it takes. Spingala's bias tracker runs the same statistical tests on spins you log. On an online wheel driven by a random number generator there is no bias to find.</p>
+<h2 id="where-spingala-comes-in">Where Spingala comes in</h2>
+<p>The house edge is the one number worth knowing before you play roulette, and this page is the whole of it. Spingala's Learn tab teaches it in a two-minute lesson with a quiz, the practice table lets you watch it work on play money, and the Systems Lab shows what any staking pattern does to the swings around it. The app will not reduce the edge, because nothing does. It will make sure you never sit down without knowing the price.</p>
+        <h2 id="faq">Questions people ask</h2>
+<div class="faq-list"><details open><summary><span>01</span>What is the house edge in roulette?<i>+</i></summary><p>2.70% on a European single-zero wheel for every standard bet, 5.26% on an American double-zero wheel, and 1.35% on even-money bets at a French table with la partage. It is the average share of every pound staked that the casino keeps over the long run.</p></details>
+<details><summary><span>02</span>Does the house edge mean I lose 2.70% every spin?<i>+</i></summary><p>No. On any single spin you either win or lose the whole bet. The edge is an average over many spins. Over an hour at 40 spins and £10 a bet, the average cost is about £10.80, though the actual result on any given hour will be far from that in either direction.</p></details>
+<details><summary><span>03</span>Which bet has the lowest house edge?<i>+</i></summary><p>On a single-zero wheel every bet is 2.70%, so none is better than another in cost; they differ only in how swingy they are. At a French table the even-money bets drop to 1.35%. The five-number bet on an American wheel is the worst on any table at 7.89%.</p></details>
+<details><summary><span>04</span>Can a betting system lower the house edge?<i>+</i></summary><p>No. A system changes how much you stake on each spin, not the price of each pound staked. Over the long run the loss settles at the house edge on the total staked, whatever the pattern.</p></details></div>
+        <h2 id="sources">Sources</h2>
+<ul class="sources"><li><a href="https://arxiv.org/abs/2512.20818" rel="noopener">Long-term behaviour of casino games (arXiv 2512.20818)</a></li><li><a href="https://arxiv.org/abs/1602.06943" rel="noopener">Bunching of numbers in a non-ideal roulette (arXiv 1602.06943)</a></li><li><a href="https://www.begambleaware.org" rel="noopener">GambleAware, safer gambling information</a></li></ul>
+        <aside class="cta-block">
+          <img src="/assets/tile-512.png" alt="" />
+          <div>
+            <p class="label">See it for yourself</p>
+            <h3>Know the wheel <em>before</em> you play it.</h3>
+            <p>Spingala runs in your browser right now: a practice table with a system coach and play money. The iPhone app is on its way to the App Store.</p>
+            <a class="cta-btn" href="/go/app-store/?src=what-is-the-house-edge-in-roulette">Try Spingala in your browser</a>
+            <small>If gambling is a problem, the National Gambling Helpline is free and confidential on <b>0808 8020 133</b>, and <a href="https://www.begambleaware.org" rel="noopener">begambleaware.org</a> has more. 18+.</small>
+          </div>
+        </aside>
+      </div>
+      <aside class="article-side">
+        <div class="side-box"><p class="label">Related reading</p><ul><li><a href="/guides/european-vs-american-roulette-odds/">European vs American Roulette: Why One Extra Pocket Nearly Doubles the Cost</a></li><li><a href="/guides/roulette-odds-and-payouts-table/">Roulette Odds and Payouts: Every Bet on the Table, With What It Really Costs</a></li><li><a href="/guides/martingale-roulette-explained/">Martingale in Roulette, Explained: The Exact Spin Where It Falls Apart</a></li></ul></div>
+        <div class="side-box author-box">
+          <img src="/assets/people/oliver.jpg" alt="Oliver Hammond" />
+          <p class="label">Written by</p>
+          <b>Oliver Hammond</b>
+          <span>Founder, Spingala</span>
+          <a href="/about/oliver-hammond/">About Oliver</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</article>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/" aria-label="Spingala home"><img class="tile" src="/assets/tile-64.png" alt="" width="32" height="32" style="width:32px;height:32px" /><img class="wordmark" src="/assets/wordmark.png" alt="Spingala" width="94" height="26" style="width:auto;height:26px" /></a>
+      <p><b>An education and bankroll tool.</b> Roulette has a built-in house edge and no betting system changes it. The practice table uses play money. There is no real-money gambling in the app, no deposits and no links to gambling operators. 18+.</p>
+      <p>If gambling is a problem, the National Gambling Helpline is free and confidential on <b>0808 8020 133</b>, and <a href="https://www.begambleaware.org" rel="noopener">begambleaware.org</a> has more. 18+.</p>
+    </div>
+    <div>
+      <div class="links"><a href="/guides/">Guides</a><a href="/guides/#compare">Comparisons</a><a href="/about/oliver-hammond/">Author</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms</a></div>
+      <p>2026 Opera AI Limited. Apple, the Apple logo and App Store are trademarks of Apple Inc.</p>
+      <p>Spingala is published by Opera AI Limited, registered in England and Wales, company number 16422655. Registered office: Old Engineering Works, 47 Queens Road, Weybridge, KT13 9UH.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){var t=document.getElementById('menu'),n=document.getElementById('nav');if(t)t.addEventListener('click',function(){n.classList.toggle('open')});})();
+</script>
+</body>
+</html>

@@ -1,0 +1,417 @@
+#!/usr/bin/env node
+// Renders seo/published/*.md into real HTML pages in the site's own look, plus /guides/ index,
+// the author page, the tracked /go/app-store/ redirect, sitemap.xml and llms.txt.
+// No dependencies. Run from anywhere: node seo/build.js
+const fs = require("fs");
+const path = require("path");
+
+const ROOT = path.resolve(__dirname, "..");
+const CFG = JSON.parse(fs.readFileSync(path.join(__dirname, "config.json"), "utf8"));
+const SITE = `https://${CFG.domain}`;
+const TODAY = new Date().toISOString().slice(0, 10);
+
+const SECTIONS = {
+  guide: { dir: "guides", label: "Guide", indexTitle: "Guides" },
+  comparison: { dir: "compare", label: "Comparison", indexTitle: "Comparisons" },
+  feature: { dir: "features", label: "Inside Spingala", indexTitle: "Features" },
+  scenario: { dir: "for", label: "Spingala for", indexTitle: "Scenarios" },
+};
+
+// ---------- frontmatter (small YAML subset) ----------
+function parseFrontmatter(src) {
+  const m = src.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  if (!m) throw new Error("missing frontmatter");
+  const lines = m[1].split("\n");
+  const data = {};
+  let i = 0;
+  const scalar = (v) => {
+    v = v.trim();
+    if (/^\[.*\]$/.test(v)) return v.slice(1, -1).split(",").map((s) => s.trim().replace(/^["']|["']$/g, "")).filter(Boolean);
+    if (v === "true") return true;
+    if (v === "false") return false;
+    return v.replace(/^["']|["']$/g, "");
+  };
+  while (i < lines.length) {
+    const line = lines[i];
+    const km = line.match(/^([A-Za-z_]+):\s*(.*)$/);
+    if (!km) { i++; continue; }
+    const key = km[1];
+    const rest = km[2];
+    if (rest !== "") { data[key] = scalar(rest); i++; continue; }
+    // block list
+    const items = [];
+    i++;
+    while (i < lines.length && /^\s+(-|\w+:)/.test(lines[i])) {
+      const lm = lines[i].match(/^\s+-\s*(.*)$/);
+      if (lm) {
+        const first = lm[1];
+        const om = first.match(/^(\w+):\s*(.*)$/);
+        if (om) {
+          const obj = { [om[1]]: scalar(om[2]) };
+          i++;
+          while (i < lines.length && /^\s{3,}\w+:/.test(lines[i])) {
+            const pm = lines[i].match(/^\s+(\w+):\s*(.*)$/);
+            obj[pm[1]] = scalar(pm[2]);
+            i++;
+          }
+          items.push(obj);
+          continue;
+        }
+        items.push(scalar(first));
+      }
+      i++;
+    }
+    data[key] = items;
+  }
+  return { data, body: m[2] };
+}
+
+// ---------- markdown (small subset) ----------
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+function inline(s) {
+  return esc(s)
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/(^|[^*])\*([^*]+)\*/g, "$1<em>$2</em>")
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, t, u) => `<a href="${u}"${/^https?:/.test(u) ? ' rel="noopener"' : ""}>${t}</a>`);
+}
+function markdown(md) {
+  const lines = md.replace(/\r/g, "").split("\n");
+  const out = [];
+  let i = 0, firstPara = true, words = 0;
+  const flushPara = (buf) => {
+    const text = buf.join(" ").trim();
+    if (!text) return;
+    words += text.split(/\s+/).length;
+    out.push(firstPara ? `<p class="answer">${inline(text)}</p>` : `<p>${inline(text)}</p>`);
+    firstPara = false;
+  };
+  while (i < lines.length) {
+    const l = lines[i];
+    if (!l.trim()) { i++; continue; }
+    let h;
+    if ((h = l.match(/^(#{2,3})\s+(.*)$/))) {
+      const lvl = h[1].length;
+      const id = h[2].toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+      out.push(`<h${lvl} id="${id}">${inline(h[2])}</h${lvl}>`);
+      words += h[2].split(/\s+/).length; i++; continue;
+    }
+    if (/^\|/.test(l)) {
+      const rows = [];
+      while (i < lines.length && /^\|/.test(lines[i])) { rows.push(lines[i]); i++; }
+      const cells = (r) => r.replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
+      const head = cells(rows[0]);
+      const body = rows.slice(2).map(cells);
+      words += rows.join(" ").split(/\s+/).length;
+      out.push(`<div class="table-wrap"><table><thead><tr>${head.map((c) => `<th>${inline(c)}</th>`).join("")}</tr></thead><tbody>${body.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`);
+      continue;
+    }
+    if (/^(-|\d+\.)\s/.test(l)) {
+      const ordered = /^\d+\./.test(l);
+      const items = [];
+      while (i < lines.length && /^(-|\d+\.)\s/.test(lines[i])) {
+        let item = lines[i].replace(/^(-|\d+\.)\s+/, "");
+        i++;
+        while (i < lines.length && /^\s{2,}\S/.test(lines[i]) && !/^\s*(-|\d+\.)\s/.test(lines[i])) { item += " " + lines[i].trim(); i++; }
+        items.push(item);
+      }
+      words += items.join(" ").split(/\s+/).length;
+      out.push(`<${ordered ? "ol" : "ul"}>${items.map((t) => `<li>${inline(t)}</li>`).join("")}</${ordered ? "ol" : "ul"}>`);
+      continue;
+    }
+    if (/^>\s?/.test(l)) {
+      const buf = [];
+      while (i < lines.length && /^>\s?/.test(lines[i])) { buf.push(lines[i].replace(/^>\s?/, "")); i++; }
+      words += buf.join(" ").split(/\s+/).length;
+      out.push(`<blockquote class="quote">${inline(buf.join(" "))}</blockquote>`);
+      continue;
+    }
+    const buf = [];
+    while (i < lines.length && lines[i].trim() && !/^(#{2,3}\s|\||-\s|\d+\.\s|>)/.test(lines[i])) { buf.push(lines[i]); i++; }
+    flushPara(buf);
+  }
+  return { html: out.join("\n"), words };
+}
+
+// ---------- load pages ----------
+function loadPages() {
+  const dir = path.join(__dirname, "published");
+  return fs.readdirSync(dir).filter((f) => f.endsWith(".md")).map((f) => {
+    const src = fs.readFileSync(path.join(dir, f), "utf8");
+    if (src.includes("—")) throw new Error(`em dash in ${f}`);
+    const { data, body } = parseFrontmatter(src);
+    const sec = SECTIONS[data.type];
+    if (!sec) throw new Error(`unknown type in ${f}`);
+    const { html, words } = markdown(body);
+    return { ...data, file: f, section: sec, body: html, words, url: `/${sec.dir}/${data.slug}/`, abs: `${SITE}/${sec.dir}/${data.slug}/` };
+  }).sort((a, b) => (b.published > a.published ? 1 : b.published < a.published ? -1 : a.title.localeCompare(b.title)));
+}
+
+// ---------- layout ----------
+const brand = () => `<a class="brand" href="/" aria-label="Spingala home"><img class="tile" src="/assets/tile-64.png" alt="" width="32" height="32" style="width:32px;height:32px" /><img class="wordmark" src="/assets/wordmark.png" alt="Spingala" width="94" height="26" style="width:auto;height:26px" /></a>`;
+const HELP = `If gambling is a problem, the National Gambling Helpline is free and confidential on <b>0808 8020 133</b>, and <a href="https://www.begambleaware.org" rel="noopener">begambleaware.org</a> has more. 18+.`;
+function shell({ title, description, canonical, body, jsonld, ogImage, extraHead = "" }) {
+  return `<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}" />
+<link rel="canonical" href="${canonical}" />
+<meta name="theme-color" content="#050F0B" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Spingala" />
+<meta property="og:title" content="${esc(title)}" />
+<meta property="og:description" content="${esc(description)}" />
+<meta property="og:url" content="${canonical}" />
+<meta property="og:image" content="${ogImage}" />
+<meta property="og:image:width" content="1800" />
+<meta property="og:image:height" content="945" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="${ogImage}" />
+${CFG.appLive ? `<meta name="apple-itunes-app" content="app-id=${CFG.appStoreId}, app-argument=${canonical}" />\n` : ""}${extraHead}<link rel="icon" type="image/png" sizes="256x256" href="/assets/favicon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/site.css?v=1795546041" />
+<link rel="stylesheet" href="/seo.css?v=${TODAY.replace(/-/g, "")}" />
+${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join("\n")}
+</head>
+<body class="page">
+<header class="nav scrolled" id="nav">
+  <div class="wrap">
+    ${brand()}
+    <nav class="nav-links" id="links">
+      <a href="/#learn">Learn</a>
+      <a href="/guides/">Guides</a>
+      <a href="/#try">Try it</a>
+      <a href="/#pro">Pro</a>
+      <a class="get" href="/go/app-store/?src=nav">${CFG.appLive ? "Download" : "Try it free"}</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+<main id="top">
+${body}
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      ${brand()}
+      <p><b>An education and bankroll tool.</b> Roulette has a built-in house edge and no betting system changes it. The practice table uses play money. There is no real-money gambling in the app, no deposits and no links to gambling operators. 18+.</p>
+      <p>${HELP}</p>
+    </div>
+    <div>
+      <div class="links"><a href="/guides/">Guides</a><a href="/guides/#compare">Comparisons</a><a href="/about/${CFG.author.slug}/">Author</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms</a></div>
+      <p>${TODAY.slice(0, 4)} Opera AI Limited. Apple, the Apple logo and App Store are trademarks of Apple Inc.</p>
+      <p>Spingala is published by Opera AI Limited, registered in England and Wales, company number 16422655. Registered office: Old Engineering Works, 47 Queens Road, Weybridge, KT13 9UH.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){var t=document.getElementById('menu'),n=document.getElementById('nav');if(t)t.addEventListener('click',function(){n.classList.toggle('open')});})();
+</script>
+</body>
+</html>`;
+}
+
+const prettyDate = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+const ctaHref = (slug) => (CFG.appLive ? `/go/app-store/?src=${slug}` : `/go/app-store/?src=${slug}`);
+
+function dropDeadLinks(html, all) {
+  const known = new Set(all.map((q) => q.url).concat(["/", "/guides/", "/privacy.html", "/terms.html", `/about/${CFG.author.slug}/`]));
+  return html.replace(/<a href="(\/[^"]*)">([^<]*)<\/a>/g, (m, href, text) => (known.has(href.replace(/#.*$/, "")) ? m : text));
+}
+
+function renderPage(p, all) {
+  p = { ...p, body: dropDeadLinks(p.body, all) };
+  const related = (p.related || []).map((s) => all.find((q) => q.slug === s)).filter(Boolean);
+  const faq = p.faq || [];
+  const sources = p.sources || [];
+  const howto = p.howto || [];
+  const crumbs = [
+    { "@type": "ListItem", position: 1, name: "Spingala", item: `${SITE}/` },
+    { "@type": "ListItem", position: 2, name: p.section.indexTitle, item: `${SITE}/guides/` },
+    { "@type": "ListItem", position: 3, name: p.title, item: p.abs },
+  ];
+  const jsonld = [
+    {
+      "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.description,
+      datePublished: p.published, dateModified: p.modified || p.published, mainEntityOfPage: p.abs, inLanguage: "en-GB",
+      image: `${SITE}/assets/og-hero-spingala-v1.jpg`,
+      author: { "@type": "Person", name: CFG.author.name, url: `${SITE}/about/${CFG.author.slug}/`, sameAs: CFG.author.sameAs },
+      publisher: { "@type": "Organization", name: "Spingala", url: `${SITE}/`, logo: { "@type": "ImageObject", url: `${SITE}/assets/tile-512.png` } },
+    },
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs },
+  ];
+  if (faq.length) jsonld.push({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) });
+  if (howto.length) jsonld.push({ "@context": "https://schema.org", "@type": "HowTo", name: p.title, step: howto.map((s, i) => ({ "@type": "HowToStep", position: i + 1, text: s })) });
+
+  const body = `
+<article class="article">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Spingala</a><span>/</span><a href="/guides/">${p.section.indexTitle}</a><span>/</span><span>${esc(p.title)}</span></nav>
+    <header class="article-head">
+      <p class="label">${p.section.label}</p>
+      <h1>${esc(p.title)}</h1>
+      <p class="byline">By <a href="/about/${CFG.author.slug}/">${CFG.author.name}</a>, ${CFG.author.role} · ${prettyDate(p.published)}${p.modified && p.modified !== p.published ? ` · Updated ${prettyDate(p.modified)}` : ""} · ${Math.max(2, Math.round(p.words / 220))} min read</p>
+      <p class="notice">This is education, not a way to make money. No betting system beats the house edge in the long run, and nothing here is a tip. Play money only. 18+.</p>
+    </header>
+    <div class="article-grid">
+      <div class="article-body">
+        ${p.body}
+        ${faq.length ? `<h2 id="faq">Questions people ask</h2>\n<div class="faq-list">${faq.map((f, i) => `<details${i === 0 ? " open" : ""}><summary><span>${String(i + 1).padStart(2, "0")}</span>${esc(f.q)}<i>+</i></summary><p>${inline(f.a)}</p></details>`).join("\n")}</div>` : ""}
+        ${sources.length ? `<h2 id="sources">Sources</h2>\n<ul class="sources">${sources.map((s) => `<li><a href="${s.url}" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul>` : ""}
+        <aside class="cta-block">
+          <img src="/assets/tile-512.png" alt="" />
+          <div>
+            <p class="label">${CFG.appLive ? "Get the app" : "See it for yourself"}</p>
+            <h3>Know the wheel <em>before</em> you play it.</h3>
+            <p>${CFG.appLive ? "Spingala is free on iPhone. Sixteen short lessons, a practice table with a system coach, and a lab that runs any system for thousands of nights in a second. Play money only." : "Spingala runs in your browser right now: a practice table with a system coach and play money. The iPhone app is on its way to the App Store."}</p>
+            <a class="cta-btn" href="${ctaHref(p.slug)}">${CFG.appLive ? "Download Spingala" : esc(CFG.ctaLabel)}</a>
+            <small>${HELP}</small>
+          </div>
+        </aside>
+      </div>
+      <aside class="article-side">
+        ${related.length ? `<div class="side-box"><p class="label">Related reading</p><ul>${related.map((r) => `<li><a href="${r.url}">${esc(r.title)}</a></li>`).join("")}</ul></div>` : ""}
+        <div class="side-box author-box">
+          <img src="${CFG.author.image}" alt="${esc(CFG.author.name)}" />
+          <p class="label">Written by</p>
+          <b>${CFG.author.name}</b>
+          <span>${CFG.author.role}</span>
+          <a href="/about/${CFG.author.slug}/">About Oliver</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</article>`;
+  return shell({ title: `${p.title} · Spingala`, description: p.description, canonical: p.abs, body, jsonld, ogImage: `${SITE}/assets/og-hero-spingala-v1.jpg` });
+}
+
+function renderIndex(all) {
+  const groups = Object.entries(SECTIONS).map(([type, sec]) => ({ type, sec, pages: all.filter((p) => p.type === type) })).filter((g) => g.pages.length);
+  const body = `
+<section class="index-head">
+  <div class="wrap">
+    <p class="label">Guides</p>
+    <h1>Roulette, <em>properly</em> explained.</h1>
+    <p class="lede">Every betting system worked through with the real arithmetic, the odds and payouts of every bet, what the house actually keeps, and how to size a bankroll so a night out stays a night out. Written by the founder of Spingala and checked against published research. Education, not tips.</p>
+  </div>
+</section>
+${groups.map((g) => `
+<section class="index-group" id="${g.sec.dir}">
+  <div class="wrap">
+    <h2>${g.sec.indexTitle}</h2>
+    <div class="index-grid">
+      ${g.pages.map((p) => `<a class="index-card" href="${p.url}"><p class="label">${g.sec.label}</p><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p><span>${prettyDate(p.modified || p.published)}</span></a>`).join("\n")}
+    </div>
+  </div>
+</section>`).join("\n")}
+<section class="index-group">
+  <div class="wrap"><p class="help">${HELP}</p></div>
+</section>`;
+  const jsonld = [{ "@context": "https://schema.org", "@type": "CollectionPage", name: "Spingala guides", url: `${SITE}/guides/`, hasPart: all.map((p) => ({ "@type": "Article", headline: p.title, url: p.abs })) }];
+  return shell({ title: "Guides · Spingala", description: "Every roulette betting system worked through with real arithmetic, the odds of every bet, the house edge explained, and how to set a bankroll. Education, not tips.", canonical: `${SITE}/guides/`, body, jsonld, ogImage: `${SITE}/assets/og-hero-spingala-v1.jpg` });
+}
+
+function renderAuthor(all) {
+  const a = CFG.author;
+  const body = `
+<section class="index-head">
+  <div class="wrap author-page">
+    <img src="${a.image}" alt="${esc(a.name)}" />
+    <div>
+      <p class="label">About the author</p>
+      <h1>${esc(a.name)}</h1>
+      <p class="lede">${esc(a.role)}</p>
+      <p>${esc(a.bio)}</p>
+      <p>Every guide on this site shows its arithmetic, links to its sources and is updated when something changes. If you spot an error, email <a class="gold" href="mailto:opera@operasolutions.tech">opera@operasolutions.tech</a>.</p>
+      <p>${a.sameAs.map((u) => `<a class="gold" href="${u}" rel="me noopener">${u.replace(/^https?:\/\/(www\.)?/, "")}</a>`).join(" · ")}</p>
+    </div>
+  </div>
+</section>
+<section class="index-group">
+  <div class="wrap">
+    <h2>Guides by ${esc(a.name.split(" ")[0])}</h2>
+    <div class="index-grid">
+      ${all.map((p) => `<a class="index-card" href="${p.url}"><p class="label">${p.section.label}</p><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></a>`).join("\n")}
+    </div>
+  </div>
+</section>`;
+  const jsonld = [{ "@context": "https://schema.org", "@type": "Person", name: a.name, jobTitle: a.role, url: `${SITE}/about/${a.slug}/`, image: `${SITE}${a.image}`, sameAs: a.sameAs, worksFor: { "@type": "Organization", name: "Spingala", url: `${SITE}/` } }];
+  return shell({ title: `${a.name} · Spingala`, description: a.bio.slice(0, 155), canonical: `${SITE}/about/${a.slug}/`, body, jsonld, ogImage: `${SITE}/assets/og-hero-spingala-v1.jpg` });
+}
+
+function renderGo() {
+  const live = CFG.appLive;
+  const target = live
+    ? `https://apps.apple.com/app/apple-store/id${CFG.appStoreId}?mt=8` + (CFG.providerId ? `&pt=${CFG.providerId}` : "")
+    : CFG.appStoreUrl;
+  return `<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Opening Spingala</title><meta name="robots" content="noindex, nofollow" /><meta name="theme-color" content="#050F0B" />
+<link rel="icon" type="image/png" href="/assets/favicon.png" />
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#050F0B;color:#F3EEE2;font-family:Inter,system-ui,sans-serif;text-align:center}a{color:#D4AA52}img{width:56px;display:block;margin:0 auto 16px;border-radius:12px}</style>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search), src=(q.get('src')||'direct').replace(/[^a-z0-9-]/gi,'').slice(0,80);
+  var live=${live ? "true" : "false"};
+  var url=live ? ${JSON.stringify(target)} + '&ct=web_g_' + src : ${JSON.stringify(target)};
+  try{ localStorage.setItem('spingala_src', src); }catch(e){}
+  document.addEventListener('DOMContentLoaded',function(){ var a=document.getElementById('l'); if(a) a.href=url; });
+  setTimeout(function(){ location.replace(url); }, 60);
+})();
+</script></head>
+<body><div><img src="/assets/tile-64.png" alt="" /><p>Opening Spingala. <a id="l" href="${target}">Continue</a> if nothing happens.</p></div></body></html>`;
+}
+
+function writeOut(rel, content) {
+  const f = path.join(ROOT, rel);
+  fs.mkdirSync(path.dirname(f), { recursive: true });
+  fs.writeFileSync(f, content);
+}
+
+function main() {
+  const all = loadPages();
+  // clear generated folders
+  for (const sec of Object.values(SECTIONS)) fs.rmSync(path.join(ROOT, sec.dir), { recursive: true, force: true });
+  for (const p of all) writeOut(`${p.section.dir}/${p.slug}/index.html`, renderPage(p, all));
+  writeOut("guides/index.html", renderIndex(all));
+  writeOut(`about/${CFG.author.slug}/index.html`, renderAuthor(all));
+  writeOut("go/app-store/index.html", renderGo());
+
+  const staticPages = [
+    { loc: `${SITE}/`, lastmod: TODAY, priority: "1.0" },
+    { loc: `${SITE}/guides/`, lastmod: all[0]?.modified || all[0]?.published || TODAY, priority: "0.8" },
+    { loc: `${SITE}/about/${CFG.author.slug}/`, lastmod: TODAY, priority: "0.4" },
+    { loc: `${SITE}/privacy.html`, lastmod: "2026-11-24", priority: "0.2" },
+    { loc: `${SITE}/support.html`, lastmod: "2026-11-24", priority: "0.2" },
+    { loc: `${SITE}/terms.html`, lastmod: "2026-11-25", priority: "0.2" },
+  ];
+  const urls = staticPages.concat(all.map((p) => ({ loc: p.abs, lastmod: p.modified || p.published, priority: "0.7" })));
+  writeOut("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod><priority>${u.priority}</priority></url>`).join("\n")}\n</urlset>\n`);
+
+  const llms = [
+    "# Spingala",
+    "",
+    "> Spingala is a roulette education and bankroll app for iPhone: sixteen plain-English lessons, a practice table with play money and a system coach, a lab that simulates any betting system for thousands of sessions, an edges library and a wheel-bias tracker. No real-money gambling. No system beats the house edge and the app says so. 18+.",
+    "",
+    "## Pages",
+    `- [Home](${SITE}/): what Spingala is, the course, the practice table, the Systems Lab, Betting Buddies and Spingala Pro`,
+    `- [Guides](${SITE}/guides/): every guide, comparison and feature page`,
+    `- [About ${CFG.author.name}](${SITE}/about/${CFG.author.slug}/): who writes the guides`,
+  ];
+  for (const [type, sec] of Object.entries(SECTIONS)) {
+    const pages = all.filter((p) => p.type === type);
+    if (!pages.length) continue;
+    llms.push("", `## ${sec.indexTitle}`);
+    for (const p of pages) llms.push(`- [${p.title}](${p.abs}): ${p.description}`);
+  }
+  llms.push("", "## Legal and support", `- [Privacy policy](${SITE}/privacy.html)`, `- [Support](${SITE}/support.html)`, `- [Terms](${SITE}/terms.html)`);
+  writeOut("llms.txt", llms.join("\n") + "\n");
+  console.log(`built ${all.length} pages, sitemap (${urls.length} urls), llms.txt`);
+}
+if (require.main === module) main();
+module.exports = { parseFrontmatter, markdown, SECTIONS };

@@ -108,6 +108,13 @@ section{position:relative}
 .perks li span{color:var(--muted-2);font-size:14px;white-space:nowrap}
 .pro .cta{margin-top:40px;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
 
+/* guides */
+.guides h2{max-width:18em;font-size:clamp(30px,3.4vw,48px);line-height:1.18}
+.guide-list{list-style:none;margin:40px 0 0;padding:0;border-top:1px solid var(--line);max-width:760px}
+.guide-list li{border-bottom:1px solid var(--line)}
+.guide-list a{display:block;padding:20px 0;font-family:var(--serif);font-size:clamp(19px,1.8vw,24px);color:var(--ivory);transition:color .3s}
+.guide-list a:hover{color:var(--gold)}
+
 /* end */
 .end{text-align:center}
 .end h2{font-size:clamp(38px,5vw,72px);margin:0 auto 44px;max-width:14em}

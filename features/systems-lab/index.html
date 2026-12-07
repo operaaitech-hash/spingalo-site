@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>The Systems Lab: Five Thousand Roulette Sessions in a Second · Spingala</title>
+<meta name="description" content="How Spingala's simulator runs any betting system across thousands of sessions and reports how often it ends up, flat or bust." />
+<link rel="canonical" href="https://spingala.app/features/systems-lab/" />
+<meta name="theme-color" content="#050F0B" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Spingala" />
+<meta property="og:title" content="The Systems Lab: Five Thousand Roulette Sessions in a Second · Spingala" />
+<meta property="og:description" content="How Spingala's simulator runs any betting system across thousands of sessions and reports how often it ends up, flat or bust." />
+<meta property="og:url" content="https://spingala.app/features/systems-lab/" />
+<meta property="og:image" content="https://spingala.app/assets/og-hero-spingala-v1.jpg" />
+<meta property="og:image:width" content="1800" />
+<meta property="og:image:height" content="945" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://spingala.app/assets/og-hero-spingala-v1.jpg" />
+<link rel="icon" type="image/png" sizes="256x256" href="/assets/favicon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/site.css?v=1795546041" />
+<link rel="stylesheet" href="/seo.css?v=20261207" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Systems Lab: Five Thousand Roulette Sessions in a Second","description":"How Spingala's simulator runs any betting system across thousands of sessions and reports how often it ends up, flat or bust.","datePublished":"2026-12-07","dateModified":"2026-12-07","mainEntityOfPage":"https://spingala.app/features/systems-lab/","inLanguage":"en-GB","image":"https://spingala.app/assets/og-hero-spingala-v1.jpg","author":{"@type":"Person","name":"Oliver Hammond","url":"https://spingala.app/about/oliver-hammond/","sameAs":["https://www.linkedin.com/in/oliverhammondopera"]},"publisher":{"@type":"Organization","name":"Spingala","url":"https://spingala.app/","logo":{"@type":"ImageObject","url":"https://spingala.app/assets/tile-512.png"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Spingala","item":"https://spingala.app/"},{"@type":"ListItem","position":2,"name":"Features","item":"https://spingala.app/guides/"},{"@type":"ListItem","position":3,"name":"The Systems Lab: Five Thousand Roulette Sessions in a Second","item":"https://spingala.app/features/systems-lab/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does the Systems Lab actually do?","acceptedAnswer":{"@type":"Answer","text":"It plays a betting system through thousands of simulated sessions on a fair wheel and reports the spread of results, including how often the session hit its target, how often it went bust, the median and mean outcome, and the single best and worst sessions."}},{"@type":"Question","name":"Is the simulation fair?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each spin is an independent random draw from 37 pockets (or 38, or 37 with la partage rules), exactly as a fair wheel behaves. The lab cannot make a system win, because no fair wheel can."}},{"@type":"Question","name":"Which systems are in the lab?","acceptedAnswer":{"@type":"Answer","text":"Flat betting, Martingale, Paroli, d'Alembert, Fibonacci, 1-3-2-6, Labouchere and Oscar's Grind. Flat and Martingale are free; the full set is in Spingala Pro."}}]}</script>
+</head>
+<body class="page">
+<header class="nav scrolled" id="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Spingala home"><img class="tile" src="/assets/tile-64.png" alt="" width="32" height="32" style="width:32px;height:32px" /><img class="wordmark" src="/assets/wordmark.png" alt="Spingala" width="94" height="26" style="width:auto;height:26px" /></a>
+    <nav class="nav-links" id="links">
+      <a href="/#learn">Learn</a>
+      <a href="/guides/">Guides</a>
+      <a href="/#try">Try it</a>
+      <a href="/#pro">Pro</a>
+      <a class="get" href="/go/app-store/?src=nav">Try it free</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+<main id="top">
+
+<article class="article">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Spingala</a><span>/</span><a href="/guides/">Features</a><span>/</span><span>The Systems Lab: Five Thousand Roulette Sessions in a Second</span></nav>
+    <header class="article-head">
+      <p class="label">Inside Spingala</p>
+      <h1>The Systems Lab: Five Thousand Roulette Sessions in a Second</h1>
+      <p class="byline">By <a href="/about/oliver-hammond/">Oliver Hammond</a>, Founder, Spingala · 7 December 2026 · 2 min read</p>
+      <p class="notice">This is education, not a way to make money. No betting system beats the house edge in the long run, and nothing here is a tip. Play money only. 18+.</p>
+    </header>
+    <div class="article-grid">
+      <div class="article-body">
+        <p class="answer">The Systems Lab answers the question every betting system raises and no one wants to test with real money: if I played this for a hundred nights, what would happen? It runs the system you pick through thousands of simulated sessions on a fair wheel, each one spin by spin with real stakes and a real table limit, and shows the spread. Not the average, which is always the house edge, but the shape: how often you walk away up, how often you lose the lot, and what the worst night looked like.</p>
+<h2 id="what-you-set">What you set</h2>
+<ul><li><strong>Wheel.</strong> European single zero (2.70%), American double zero (5.26%) or French with la partage (1.35% on even-money bets).</li><li><strong>Bet.</strong> Red or black, dozen, corner, split or straight-up. Same cost per pound, very different swings.</li><li><strong>System.</strong> Flat, Martingale, Paroli, d'Alembert, Fibonacci, 1-3-2-6, Labouchere or Oscar's Grind.</li><li><strong>Unit stake, bankroll and table maximum.</strong> The three numbers that decide where a system stops. A Martingale from £5 with a £1,000 table limit ends at eight losses; with a £500 bankroll it ends at six.</li><li><strong>Spins per session and target.</strong> How long a night is and when you would stand up.</li></ul>
+<h2 id="what-you-get-back">What you get back</h2>
+<p>For every run the lab reports:</p>
+<ul><li>the share of sessions that hit the target, went bust, or survived to the end of the night;</li><li>the median result (the typical night) and the mean result (which always drifts toward the house edge);</li><li>the best and worst single sessions;</li><li>a histogram in six bands: bust, down more than half, down, flat, up, and up more than half;</li><li>one sample bankroll path, so you can see what a session actually looks like spin by spin.</li></ul>
+<p>The histogram is the part worth staring at. Martingale puts most of its sessions in a thin &quot;up&quot; band and a few in &quot;bust&quot;. Flat betting spreads them across the middle. Fibonacci and Labouchere sit between. Same expected cost, different shapes, and the shape is what you are choosing when you pick a system.</p>
+<h2 id="why-a-fair-simulator-is-the-point">Why a fair simulator is the point</h2>
+<p>The lab does not have a setting that makes a system win, because the maths does not have one either. A 2025 paper the app cites shows that for any staking strategy, profit divided by total staked converges to the house edge. The lab lets you watch that happen: run enough sessions and the mean settles at 2.70% of everything staked, whatever the system. What the lab adds is everything the mean hides, which is the only honest basis for choosing how to play.</p>
+<h2 id="where-it-sits-in-the-app">Where it sits in the app</h2>
+<p>The lab lives under Tools alongside the edges library, the bias tracker, the session planner and the stake calculator. Flat betting and Martingale are free; the full set of systems is part of Spingala Pro. The matching lessons are in the Learn tab, and the same systems drive the coach on the practice table, so you can read about a system, run it a thousand times, and then play it with play money, in that order.</p>
+        <h2 id="faq">Questions people ask</h2>
+<div class="faq-list"><details open><summary><span>01</span>What does the Systems Lab actually do?<i>+</i></summary><p>It plays a betting system through thousands of simulated sessions on a fair wheel and reports the spread of results, including how often the session hit its target, how often it went bust, the median and mean outcome, and the single best and worst sessions.</p></details>
+<details><summary><span>02</span>Is the simulation fair?<i>+</i></summary><p>Yes. Each spin is an independent random draw from 37 pockets (or 38, or 37 with la partage rules), exactly as a fair wheel behaves. The lab cannot make a system win, because no fair wheel can.</p></details>
+<details><summary><span>03</span>Which systems are in the lab?<i>+</i></summary><p>Flat betting, Martingale, Paroli, d'Alembert, Fibonacci, 1-3-2-6, Labouchere and Oscar's Grind. Flat and Martingale are free; the full set is in Spingala Pro.</p></details></div>
+        
+        <aside class="cta-block">
+          <img src="/assets/tile-512.png" alt="" />
+          <div>
+            <p class="label">See it for yourself</p>
+            <h3>Know the wheel <em>before</em> you play it.</h3>
+            <p>Spingala runs in your browser right now: a practice table with a system coach and play money. The iPhone app is on its way to the App Store.</p>
+            <a class="cta-btn" href="/go/app-store/?src=systems-lab">Try Spingala in your browser</a>
+            <small>If gambling is a problem, the National Gambling Helpline is free and confidential on <b>0808 8020 133</b>, and <a href="https://www.begambleaware.org" rel="noopener">begambleaware.org</a> has more. 18+.</small>
+          </div>
+        </aside>
+      </div>
+      <aside class="article-side">
+        <div class="side-box"><p class="label">Related reading</p><ul><li><a href="/features/learn-course/">The Spingala Course: Sixteen Two-Minute Roulette Lessons in Plain English</a></li><li><a href="/guides/martingale-roulette-explained/">Martingale in Roulette, Explained: The Exact Spin Where It Falls Apart</a></li><li><a href="/guides/what-is-the-house-edge-in-roulette/">What Is the House Edge in Roulette? The Arithmetic, Worked Out by Hand</a></li></ul></div>
+        <div class="side-box author-box">
+          <img src="/assets/people/oliver.jpg" alt="Oliver Hammond" />
+          <p class="label">Written by</p>
+          <b>Oliver Hammond</b>
+          <span>Founder, Spingala</span>
+          <a href="/about/oliver-hammond/">About Oliver</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</article>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/" aria-label="Spingala home"><img class="tile" src="/assets/tile-64.png" alt="" width="32" height="32" style="width:32px;height:32px" /><img class="wordmark" src="/assets/wordmark.png" alt="Spingala" width="94" height="26" style="width:auto;height:26px" /></a>
+      <p><b>An education and bankroll tool.</b> Roulette has a built-in house edge and no betting system changes it. The practice table uses play money. There is no real-money gambling in the app, no deposits and no links to gambling operators. 18+.</p>
+      <p>If gambling is a problem, the National Gambling Helpline is free and confidential on <b>0808 8020 133</b>, and <a href="https://www.begambleaware.org" rel="noopener">begambleaware.org</a> has more. 18+.</p>
+    </div>
+    <div>
+      <div class="links"><a href="/guides/">Guides</a><a href="/guides/#compare">Comparisons</a><a href="/about/oliver-hammond/">Author</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms</a></div>
+      <p>2026 Opera AI Limited. Apple, the Apple logo and App Store are trademarks of Apple Inc.</p>
+      <p>Spingala is published by Opera AI Limited, registered in England and Wales, company number 16422655. Registered office: Old Engineering Works, 47 Queens Road, Weybridge, KT13 9UH.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){var t=document.getElementById('menu'),n=document.getElementById('nav');if(t)t.addEventListener('click',function(){n.classList.toggle('open')});})();
+</script>
+</body>
+</html>

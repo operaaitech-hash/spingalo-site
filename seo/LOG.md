@@ -1,0 +1,12 @@
+# Spingala SEO log
+
+One line per publish: date | slug | type | new/rewrite | query | impressions | position | linked from
+
+| 2026-12-07 | learn-course | feature | new (seed) | learn roulette app | n/a | n/a | guides index, home, related reading |
+| 2026-12-07 | systems-lab | feature | new (seed) | roulette strategy simulator | n/a | n/a | guides index, related reading |
+| 2026-12-07 | spingala-vs-spreadsheet-tracker | comparison | new (seed) | roulette bankroll tracker | n/a | n/a | guides index, related reading |
+| 2026-12-07 | spingala-vs-paid-roulette-systems | comparison | new (seed) | roulette system that works | n/a | n/a | guides index, related reading |
+| 2026-12-07 | martingale-roulette-explained | guide | new (seed) | martingale roulette | n/a | n/a | home guides section, guides index, related reading |
+| 2026-12-07 | what-is-the-house-edge-in-roulette | guide | new (seed) | house edge roulette | n/a | n/a | home guides section, guides index, related reading |
+| 2026-12-07 | roulette-odds-and-payouts-table | guide | new (seed) | roulette odds and payouts | n/a | n/a | home guides section, guides index, related reading |
+| 2026-12-07 | european-vs-american-roulette-odds | guide | new (seed) | european vs american roulette | n/a | n/a | guides index, related reading |

@@ -1,0 +1,92 @@
+---
+title: Martingale in Roulette, Explained: The Exact Spin Where It Falls Apart
+slug: martingale-roulette-explained
+description: How the Martingale system works on a roulette table, the arithmetic of doubling after a loss, and the eight-spin losing run that ends it on any real table.
+query: martingale roulette
+type: guide
+published: 2026-12-07
+modified: 2026-12-07
+related: [how-many-spins-until-martingale-busts, what-is-the-house-edge-in-roulette, dalembert-system-explained, roulette-table-limits-explained, how-to-set-a-roulette-bankroll]
+sources:
+  - title: Long-term behaviour of casino games (arXiv 2512.20818)
+    url: https://arxiv.org/abs/2512.20818
+  - title: The Labouchere betting system (arXiv 1707.00529)
+    url: https://arxiv.org/abs/1707.00529
+  - title: GambleAware, safer gambling information
+    url: https://www.begambleaware.org
+faq:
+  - q: Does Martingale work on roulette?
+    a: It works in the sense that most short sessions end a few pounds up. It fails in the sense that the rare long losing run costs more than all those small wins put together, and over enough spins the loss settles at 2.70% of everything you staked, the same as any other way of betting.
+  - q: How many losses in a row does it take to bust?
+    a: From a £5 unit with a £1,000 table maximum, eight. The ninth stake would be £1,280, which the table will not take, and you are £1,275 down with no way to recover it in one bet.
+  - q: What are the odds of eight reds in a row?
+    a: On a single-zero wheel the chance of losing an even-money bet is 19 in 37. Eight in a row is (19/37) to the power of eight, which is 0.48% from any given spin. A fresh run of eight starts, on average, once every 425 spins, which at 40 spins an hour is about once every ten hours at the table. In a 200-spin session the chance of meeting one is about 37%.
+  - q: Is there a safer version of Martingale?
+    a: The Grand Martingale (double and add a unit) is worse. The Mini Martingale (stop after three or four doubles) is just flat betting with a cap. Nothing changes the expectation, only the shape of the swings.
+---
+Martingale is the oldest betting system on the roulette table: bet one unit on an even-money chance, double after every loss, go back to one unit after a win. Each win recovers everything lost before it plus one unit of profit. It feels like it cannot lose, and for most sessions it does not. It fails on the losing run that it cannot afford, and that run arrives about once every ten hours of play. When it does, the loss is bigger than every small win that came before it, and the long-run result is the same 2.70% house edge as any other bet.
+
+## How the sequence works
+
+Pick an even-money bet: red or black, odd or even, 1 to 18 or 19 to 36. Each pays 1 to 1. Start with a unit, say £5.
+
+| Spin | Stake | Total staked so far | If this spin wins |
+| --- | --- | --- | --- |
+| 1 | £5 | £5 | +£5 |
+| 2 | £10 | £15 | +£5 |
+| 3 | £20 | £35 | +£5 |
+| 4 | £40 | £75 | +£5 |
+| 5 | £80 | £155 | +£5 |
+| 6 | £160 | £315 | +£5 |
+| 7 | £320 | £635 | +£5 |
+| 8 | £640 | £1,275 | +£5 |
+| 9 | £1,280 | £2,555 | +£5 |
+
+The right-hand column is the whole appeal. However long the run, the first win puts you exactly one unit ahead of where you started the sequence. The middle column is the problem. By the eighth spin you have £1,275 on the table to defend a £5 profit.
+
+## Why it feels like it works
+
+The probability of losing an even-money bet on a European wheel is 19 in 37, because the zero loses too. That is 0.5135. The chance of losing twice in a row is 0.5135 squared, 0.2637. Three in a row, 0.1354. The chance that a sequence ends in a win within four spins is 1 minus 0.5135 to the fourth power, which is 93%.
+
+So nine sequences in ten resolve quickly and pay a unit each. A session of 40 spins at £5 a unit will usually end somewhere between £20 and £60 up. Anyone who has tried it for a night has probably won, and that is why it has survived for three hundred years.
+
+## The spin where it falls apart
+
+Keep going and the run you cannot afford arrives. The chance of n losses in a row is (19/37) to the power of n:
+
+| Losses in a row | Chance from any given spin | A fresh run this long starts about once every |
+| --- | --- | --- |
+| 5 | 3.57% | 58 spins |
+| 6 | 1.83% | 112 spins |
+| 7 | 0.94% | 218 spins |
+| 8 | 0.48% | 425 spins |
+| 9 | 0.25% | 828 spins |
+| 10 | 0.13% | 1,610 spins |
+
+The right-hand column is the one that matters: it counts runs that start after a win, rather than overlapping windows, which is why it is about double the naive figure. A busy table turns over 30 to 50 spins an hour. An eight-spin losing run starts about once every ten hours of continuous play, and a seven-spin run about once every five and a half. In a single 200-spin evening the chance of meeting an eight-run is about 37%; over 500 spins it is about 69%; over 1,000 spins, about 90%.
+
+Two things end the sequence before you can double your way out. The first is the table maximum. A table with a £5 minimum will typically cap even-money bets somewhere between £500 and £2,000. With a £1,000 cap the £1,280 ninth stake is not allowed, so eight losses in a row is the end: you have lost £1,275 and the system has no next move. The second is your own bankroll. If you brought £500, the sixth stake of £160 leaves you £185 short of the seventh, and the run ends at six: £315 lost.
+
+## Put the two sides together
+
+Suppose you play 425 spins, the average gap between eight-loss runs. A sequence lasts about two spins on average, so that is around 200 completed sequences, each worth £5, or roughly £1,000 in small wins. Then the run arrives and takes £1,275. Net result: around £250 down, which is 2.70% of the roughly £9,000 you will have put through the table by then.
+
+That is not a coincidence of the example. Over any long stretch, the money a staking plan wins on its good sequences and loses on its bad ones averages out to the house edge on everything staked. A 2025 paper on the long-term behaviour of casino games shows this directly: profit divided by total amount wagered converges to the house edge for every betting strategy, however the stakes are arranged. Martingale stakes a great deal, because its losing sequences are expensive, so it loses 2.70% of a large number.
+
+## What Martingale actually changes
+
+It does not change the expected result. It changes the shape of the results. Flat betting £5 a spin gives you lots of small ups and downs and a slow drift down of about 13.5p a spin. Martingale gives you a long run of small, steady wins and then one large loss. The Labouchere paper in the sources describes the same trade for a related system: a higher chance of a small win, bought with a bigger and rarer loss.
+
+If you enjoy a session that usually ends a little up and you can genuinely afford the occasional big loss, that is a choice you can make with your eyes open. The mistake is thinking you have found a way to beat the wheel. You have found a way to rearrange the same loss.
+
+## The variants, briefly
+
+The Grand Martingale doubles and adds a unit after each loss, so the win on each sequence grows. The stakes grow faster too: 5, 15, 35, 75, 155, 315, 635. It hits the table maximum two spins sooner and loses more when it does.
+
+The Reverse Martingale, better known as Paroli, doubles after wins instead and resets after a loss or a set number of wins. The risk profile is the opposite: many small losses, occasional bigger wins, same expectation.
+
+The Mini Martingale stops after three or four doubles and accepts the loss. That caps the damage at £75 from a £5 unit, which is sensible, but it means a run of four losses costs £75 against sequences that win £5, and four losses in a row happen about 7% of the time. It is flat betting with a different rhythm.
+
+## What to do with this
+
+If you are going to try Martingale with real money, decide the stop before you start: a unit, a maximum number of doubles, and a loss at which you stand up. Treat the small wins as the price of the big loss you have already agreed to risk, not as evidence that it works. And run it first with play money. Spingala's Systems Lab will play Martingale through five thousand sessions in a second and show you how often the session ends up, how often it ends in a bust, and what the worst one looked like. The Learn tab has a two-minute lesson on it with a demo you tap through. None of that will make the system win. It will show you exactly what you are buying.

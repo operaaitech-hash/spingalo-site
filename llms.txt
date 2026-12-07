@@ -1,0 +1,27 @@
+# Spingala
+
+> Spingala is a roulette education and bankroll app for iPhone: sixteen plain-English lessons, a practice table with play money and a system coach, a lab that simulates any betting system for thousands of sessions, an edges library and a wheel-bias tracker. No real-money gambling. No system beats the house edge and the app says so. 18+.
+
+## Pages
+- [Home](https://spingala.app/): what Spingala is, the course, the practice table, the Systems Lab, Betting Buddies and Spingala Pro
+- [Guides](https://spingala.app/guides/): every guide, comparison and feature page
+- [About Oliver Hammond](https://spingala.app/about/oliver-hammond/): who writes the guides
+
+## Guides
+- [European vs American Roulette: Why One Extra Pocket Nearly Doubles the Cost](https://spingala.app/guides/european-vs-american-roulette-odds/): Single-zero against double-zero roulette in numbers: the 5.26% edge, the five-number bet, triple-zero wheels, and how to tell which wheel you are at.
+- [Martingale in Roulette, Explained: The Exact Spin Where It Falls Apart](https://spingala.app/guides/martingale-roulette-explained/): How the Martingale system works on a roulette table, the arithmetic of doubling after a loss, and the eight-spin losing run that ends it on any real table.
+- [Roulette Odds and Payouts: Every Bet on the Table, With What It Really Costs](https://spingala.app/guides/roulette-odds-and-payouts-table/): Every roulette bet with the numbers covered, the payout, the true odds on European and American wheels and the house edge on each.
+- [What Is the House Edge in Roulette? The Arithmetic, Worked Out by Hand](https://spingala.app/guides/what-is-the-house-edge-in-roulette/): Where the 2.70% house edge in European roulette comes from, why American roulette is 5.26%, why la partage halves it, and what the edge means for your money over an hour.
+
+## Comparisons
+- [Spingala vs a Spreadsheet: Tracking a Roulette Bankroll by Hand](https://spingala.app/compare/spingala-vs-spreadsheet-tracker/): Keeping a roulette bankroll in a spreadsheet against Spingala's planner, tracker and lab, including where the spreadsheet is the better tool.
+- [Spingala vs Paid Roulette Systems: What £49 Buys You, and What It Cannot](https://spingala.app/compare/spingala-vs-paid-roulette-systems/): How roulette systems sold online compare with Spingala, which teaches the same systems free and shows what each really does to a bankroll.
+
+## Features
+- [The Spingala Course: Sixteen Two-Minute Roulette Lessons in Plain English](https://spingala.app/features/learn-course/): What the Learn tab teaches: seven lessons on the game and nine on betting systems, each with a tap-through demo and a short check.
+- [The Systems Lab: Five Thousand Roulette Sessions in a Second](https://spingala.app/features/systems-lab/): How Spingala's simulator runs any betting system across thousands of sessions and reports how often it ends up, flat or bust.
+
+## Legal and support
+- [Privacy policy](https://spingala.app/privacy.html)
+- [Support](https://spingala.app/support.html)
+- [Terms](https://spingala.app/terms.html)
