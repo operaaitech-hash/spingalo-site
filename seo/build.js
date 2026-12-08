@@ -241,7 +241,7 @@ function renderPage(p, all) {
       datePublished: p.published, dateModified: p.modified || p.published, mainEntityOfPage: p.abs, inLanguage: "en-GB",
       image: `${SITE}/assets/og-hero-spingala-v1.jpg`,
       author: { "@type": "Person", name: CFG.author.name, url: `${SITE}/about/${CFG.author.slug}/`, sameAs: CFG.author.sameAs },
-      publisher: { "@type": "Organization", name: "Spingala", url: `${SITE}/`, logo: { "@type": "ImageObject", url: `${SITE}/assets/tile-512.png` } },
+      publisher: { "@type": "Organization", "@id": `${SITE}/#organization`, name: "Spingala", url: `${SITE}/`, logo: { "@type": "ImageObject", url: `${SITE}/assets/tile-512.png` } },
     },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs },
   ];
@@ -340,7 +340,7 @@ function renderAuthor(all) {
     </div>
   </div>
 </section>`;
-  const jsonld = [{ "@context": "https://schema.org", "@type": "Person", name: a.name, jobTitle: a.role, url: `${SITE}/about/${a.slug}/`, image: `${SITE}${a.image}`, sameAs: a.sameAs, worksFor: { "@type": "Organization", name: "Spingala", url: `${SITE}/` } }];
+  const jsonld = [{ "@context": "https://schema.org", "@type": "Person", name: a.name, jobTitle: a.role, url: `${SITE}/about/${a.slug}/`, image: `${SITE}${a.image}`, "@id": `${SITE}/about/${a.slug}/#person`, sameAs: a.sameAs, worksFor: { "@type": "Organization", "@id": `${SITE}/#organization`, name: "Spingala", url: `${SITE}/` } }];
   return shell({ title: `${a.name} · Spingala`, description: a.bio.slice(0, 155), canonical: `${SITE}/about/${a.slug}/`, body, jsonld, ogImage: `${SITE}/assets/og-hero-spingala-v1.jpg` });
 }
 
