@@ -4,8 +4,8 @@ slug: practice-table-and-coach
 description: How Spingala's practice table works: £100 of play money, chips placed as at a casino, a 37-pocket wheel in true order, and a system coach for eight betting systems.
 query: roulette practice app
 type: feature
-published: 2026-12-07
-modified: 2026-12-07
+published: 2026-12-09
+modified: 2026-12-09
 related: [learn-course, systems-lab, roulette-odds-and-payouts-table, martingale-roulette-explained, betting-buddies]
 faq:
   - q: Is the practice table real money?
@@ -19,11 +19,11 @@ The Play tab is a roulette table you can learn on without it costing anything: a
 
 ## Placing a bet
 
-Tap the layout and a chip lands where you tapped: in the middle of a number for a straight-up, on a line for a split, on a corner for four numbers, on the outside boxes for a dozen, a column, red or black. Every bet type from the odds table is here and settles at the real payout: 35 to 1 on a number, 17 to 1 on a split, 2 to 1 on a dozen, even money on red. The settle after each spin shows what won and what lost and why.
+Tap the layout and a chip lands where you tapped: in the middle of a number for a straight-up, on a line for a split, on a corner for four numbers, on the outside boxes for a dozen, a column, red or black. Every bet type from the [odds and payouts table](/guides/roulette-odds-and-payouts-table/) is here and settles at the real payout: 35 to 1 on a number, 17 to 1 on a split, 2 to 1 on a dozen, even money on red. After each spin the table tells you where the ball landed, which chips covered that number and got paid, and that the rest went to the house.
 
 ## The wheel
 
-The wheel is drawn with all 37 pockets in true order, zero between 26 and 32, and spins with the ball running the other way. The point is familiarity: by the time you sit at a real table the colours, the order and the rhythm of "no more bets" are nothing new.
+The wheel is drawn with all 37 pockets in true order, with zero between 26 and 32, and it is the European single-zero wheel, so every bet carries the 2.70% house edge explained in [the house edge guide](/guides/what-is-the-house-edge-in-roulette/). The point is familiarity: by the time you sit at a real table the colours, the order and the rhythm of "no more bets" are nothing new.
 
 ## The coach
 
@@ -40,8 +40,10 @@ Pick a system and the coach announces the stake for the next spin:
 | Labouchere | High | Cross numbers off a list as you win |
 | Martingale | Very high | Double after every loss |
 
-Each coach has a "why" link to the matching lesson in the Learn tab. The risk labels describe the swings, not the cost: every system pays the same house edge on total stakes, and the coach is there to show you the ride, not to find a winner.
+Coaches work on the even-money boxes only: red, black, odd, even, 1 to 18 and 19 to 36. Each coach links to the matching lesson in the [Learn tab](/features/learn-course/), so you can read why a system steps the way it does. The risk labels describe the swings, not the cost: every system pays the same house edge on total stakes, and the coach is there to show you the ride, not to find a winner.
 
 ## Why practise at all
 
-Because the first time you see a Martingale stake reach £320 should not be with your own money on the table. Running a system here for twenty minutes teaches more about how it feels than any description, and the Systems Lab can then tell you how it averages out over thousands of sessions. The table is free, no account is needed, and the real app runs in the browser on the Spingala home page if you want to try it before installing anything.
+Because the first time you see a [Martingale](/guides/martingale-roulette-explained/) stake reach £320 should not be with your own money on the table. From a £5 unit that is six losses in a row away, which happens on about 1.8% of sequences on an even-money bet. Running a system here for twenty minutes teaches more about how it feels than any description, and the [Systems Lab](/features/systems-lab/) can then tell you how it averages out over thousands of sessions.
+
+The limits, plainly: the table cannot show you a system that wins, because there is none, and twenty minutes of play money tells you how a system feels, not how it ends. That is the lab's job. The practice table is part of the free tier. Spingala is not on the App Store yet, so for now the real app runs in your browser on the Spingala home page. It is play money only, for adults 18 and over.

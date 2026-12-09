@@ -94,7 +94,7 @@ Since every standard bet costs the same per pound, the choice is about the shape
 - On a single number, you win about 2.7 spins in 100, each returning £360. Two wins leaves you £280 down, three wins £80 up, and about three sessions in ten finish £400 or more ahead. One in fifteen wins nothing at all and loses the full £1,000.
 - Dozens and corners sit in between.
 
-Spingala's edges library puts it this way: which box you pick changes the swings, not the cost. The practice table lets you place each of these bets with play money and see the pattern for yourself, and the Systems Lab will run a thousand sessions on any bet type and show the spread of results.
+Spingala's edges library puts it this way: which box you pick changes the swings, not the cost. The [practice table](/features/practice-table-and-coach/) lets you place each of these bets with play money and see the pattern for yourself, and the Systems Lab will run a thousand sessions on any bet type and show the spread of results.
 
 ## Where to go next
 

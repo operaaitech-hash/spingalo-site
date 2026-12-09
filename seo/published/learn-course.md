@@ -29,7 +29,7 @@ The Learn tab is a short course in roulette that assumes nothing and leaves noth
 
 ## The systems, nine lessons
 
-Flat betting, Martingale, Paroli, d'Alembert, Fibonacci, Labouchere, 1-3-2-6, James Bond and Oscar's Grind. Each lesson shows the rule, walks a short run of spins so you see the stakes move, and ends with the honest line on what it changes. Every system lesson is also the "lesson" button on the practice table's coach, so when the coach tells you the next Martingale stake you can tap through to why.
+Flat betting, Martingale, Paroli, d'Alembert, Fibonacci, Labouchere, 1-3-2-6, James Bond and Oscar's Grind. Each lesson shows the rule, walks a short run of spins so you see the stakes move, and ends with the honest line on what it changes. Every system lesson is also the "lesson" button on the [practice table's coach](/features/practice-table-and-coach/), so when the coach tells you the next Martingale stake you can tap through to why. If you are choosing between a course like this and a plain practice wheel, [Spingala vs roulette simulator apps](/compare/spingala-vs-roulette-simulator-apps/) compares them.
 
 ## How a lesson works
 

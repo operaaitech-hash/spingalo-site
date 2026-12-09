@@ -48,7 +48,7 @@ The right-hand column is the whole appeal. However long the run, the first win p
 
 The probability of losing an even-money bet on a European wheel is 19 in 37, because the zero loses too. That is 0.5135. The chance of losing twice in a row is 0.5135 squared, 0.2637. Three in a row, 0.1354. The chance that a sequence ends in a win within four spins is 1 minus 0.5135 to the fourth power, which is 93%.
 
-So nine sequences in ten resolve quickly and pay a unit each. A session of 40 spins at £5 a unit will usually end somewhere between £20 and £60 up. Anyone who has tried it for a night has probably won, and that is why it has survived for three hundred years.
+So nine sequences in ten resolve quickly and pay a unit each. A session of 40 spins at £5 a unit will usually end somewhere between £20 and £60 up. Anyone who has tried it for a night has probably won, and that is why it has survived for three hundred years. It is also why [roulette strategy videos on YouTube](/compare/spingala-vs-strategy-youtube/) so often end up: a filmed session is one of the many short ones.
 
 ## The spin where it falls apart
 

@@ -14,10 +14,13 @@
 - [What Is the House Edge in Roulette? The Arithmetic, Worked Out by Hand](https://spingala.app/guides/what-is-the-house-edge-in-roulette/): Where the 2.70% house edge in European roulette comes from, why American roulette is 5.26%, why la partage halves it, and what the edge means for your money over an hour.
 
 ## Comparisons
+- [Spingala vs Roulette Simulator Apps: Which One Suits Practising a Strategy](https://spingala.app/compare/spingala-vs-roulette-simulator-apps/): Roulette simulator apps compared: plain practice wheels, social casinos, strategy simulators and Spingala. Where each is the better choice, and what none of them can do.
+- [Spingala vs Roulette Strategy YouTube: Why the Videos Always Win and the Arithmetic Never Does](https://spingala.app/compare/spingala-vs-strategy-youtube/): What roulette strategy channels get right and wrong, why their sessions look so good, and how Spingala's lab shows the thousands of sessions the video did not film.
 - [Spingala vs a Spreadsheet: Tracking a Roulette Bankroll by Hand](https://spingala.app/compare/spingala-vs-spreadsheet-tracker/): Keeping a roulette bankroll in a spreadsheet against Spingala's planner, tracker and lab, including where the spreadsheet is the better tool.
 - [Spingala vs Paid Roulette Systems: What £49 Buys You, and What It Cannot](https://spingala.app/compare/spingala-vs-paid-roulette-systems/): How roulette systems sold online compare with Spingala, which teaches the same systems free and shows what each really does to a bankroll.
 
 ## Features
+- [The Practice Table: A Real Roulette Layout, Play Money and a Coach Who Calls the Next Stake](https://spingala.app/features/practice-table-and-coach/): How Spingala's practice table works: £100 of play money, chips placed as at a casino, a 37-pocket wheel in true order, and a system coach for eight betting systems.
 - [The Spingala Course: Sixteen Two-Minute Roulette Lessons in Plain English](https://spingala.app/features/learn-course/): What the Learn tab teaches: seven lessons on the game and nine on betting systems, each with a tap-through demo and a short check.
 - [The Systems Lab: Five Thousand Roulette Sessions in a Second](https://spingala.app/features/systems-lab/): How Spingala's simulator runs any betting system across thousands of sessions and reports how often it ends up, flat or bust.
 

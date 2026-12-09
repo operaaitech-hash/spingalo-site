@@ -96,4 +96,4 @@ The only way the arithmetic above stops holding is if the wheel is not fair: if 
 
 ## Where Spingala comes in
 
-The house edge is the one number worth knowing before you play roulette, and this page is the whole of it. Spingala's Learn tab teaches it in a two-minute lesson with a quiz, the practice table lets you watch it work on play money, and the Systems Lab shows what any staking pattern does to the swings around it. The app will not reduce the edge, because nothing does. It will make sure you never sit down without knowing the price.
+The house edge is the one number worth knowing before you play roulette, and this page is the whole of it. Spingala's Learn tab teaches it in a two-minute lesson with a quiz, the [practice table](/features/practice-table-and-coach/) lets you watch it work on play money, and the Systems Lab shows what any staking pattern does to the swings around it. The app will not reduce the edge, because nothing does. It will make sure you never sit down without knowing the price.

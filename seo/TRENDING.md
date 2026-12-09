@@ -1,0 +1,13 @@
+# Trending UK searches matched to spingala.app
+
+Written by runner/trends/trending.mjs from Google Trends (trending now, GB). Today's block is first; 14 days kept.
+A match is a lead, not an instruction: only write or update a page if the site can answer it honestly from official sources.
+
+## 2026-12-09
+
+- No trending UK searches matched this site today.
+
+## 2026-12-08
+
+- No trending UK searches matched this site today.
+
