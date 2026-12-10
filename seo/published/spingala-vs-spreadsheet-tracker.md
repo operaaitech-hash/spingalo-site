@@ -25,13 +25,13 @@ A spreadsheet is the honest baseline for bankroll control: a column for the date
 ## Where Spingala wins
 
 - **Testing a system before you stake money on it.** The Systems Lab runs Martingale, Fibonacci, Labouchere or any of the others through thousands of sessions with your stake, bankroll and table limit, and shows how often they end up, flat or bust. Doing that in a spreadsheet means writing a Monte Carlo simulation with random draws, staking rules and stop conditions. Possible, but a weekend's work.
-- **Sizing a session from the edge.** The stake calculator turns a stake and a pace into an expected cost per hour (£10 a spin, 40 spins an hour, 2.70% is £10.80), and the planner turns a bankroll into stop-loss and stop-win points. A sheet can do the multiplication; it will not tell you what the swings around that number look like.
+- **Sizing a session from the edge.** The stake calculator turns a stake and a pace into an expected cost per hour (£10 a spin, 40 spins an hour, 2.70% is £10.80), and the planner turns a bankroll into stop-loss and stop-win points. A sheet can do the multiplication; it will not tell you what the swings around that number look like. The [bankroll guide](/guides/how-to-set-a-roulette-bankroll/) works through both sums by hand.
 - **Checking a real wheel.** Log spins from a physical wheel and the bias tracker runs a chi-square test across the pockets and a sector z-test. The answer is "looks fair" or "looks skewed, here is how far". A spreadsheet can run a chi-square, if you know how to set one up and how to read the result.
 - **Learning as you go.** The lessons, the coach on the practice table and the myths screen are not things a spreadsheet does.
 
 ## What neither does
 
-Neither will beat the wheel. The sheet records a house edge you cannot change and the app explains it. If a tool promises more than that, it is the thing the scam detector in Spingala's edges library exists to flag.
+Neither will beat the wheel. The sheet records a house edge you cannot change and the app explains it. If a tool promises more than that, it is the thing the scam detector in Spingala's [edges library](/features/edges-library/) exists to flag.
 
 ## A sensible way to use both
 

@@ -8,6 +8,7 @@
 - [About Oliver Hammond](https://spingala.app/about/oliver-hammond/): who writes the guides
 
 ## Guides
+- [How to Set a Roulette Bankroll: Units, Stop Points and the Cost of an Evening](https://spingala.app/guides/how-to-set-a-roulette-bankroll/): Sizing a roulette bankroll: what a session costs at the house edge, how many units to bring, where to set stops, and what Kelly says.
 - [European vs American Roulette: Why One Extra Pocket Nearly Doubles the Cost](https://spingala.app/guides/european-vs-american-roulette-odds/): Single-zero against double-zero roulette in numbers: the 5.26% edge, the five-number bet, triple-zero wheels, and how to tell which wheel you are at.
 - [Martingale in Roulette, Explained: The Exact Spin Where It Falls Apart](https://spingala.app/guides/martingale-roulette-explained/): How the Martingale system works on a roulette table, the arithmetic of doubling after a loss, and the eight-spin losing run that ends it on any real table.
 - [Roulette Odds and Payouts: Every Bet on the Table, With What It Really Costs](https://spingala.app/guides/roulette-odds-and-payouts-table/): Every roulette bet with the numbers covered, the payout, the true odds on European and American wheels and the house edge on each.
@@ -20,6 +21,8 @@
 - [Spingala vs Paid Roulette Systems: What £49 Buys You, and What It Cannot](https://spingala.app/compare/spingala-vs-paid-roulette-systems/): How roulette systems sold online compare with Spingala, which teaches the same systems free and shows what each really does to a bankroll.
 
 ## Features
+- [Betting Buddies: Play Spingala's Practice Table Alongside Friends With a Six-Letter Code](https://spingala.app/features/betting-buddies/): How Betting Buddies works: share a code, chat while you play on the practice table, send a system to a friend with one tap, no accounts and no real money.
+- [The Edges Library: 34 Rated Entries on What Changes the Cost of Roulette, and What Only Looks Like It Does](https://spingala.app/features/edges-library/): Inside Spingala's edges library: 34 entries on physical edges, house-edge cutters, promotions, bankroll maths, systems and scams, each rated 0 to 5.
 - [The Practice Table: A Real Roulette Layout, Play Money and a Coach Who Calls the Next Stake](https://spingala.app/features/practice-table-and-coach/): How Spingala's practice table works: £100 of play money, chips placed as at a casino, a 37-pocket wheel in true order, and a system coach for eight betting systems.
 - [The Spingala Course: Sixteen Two-Minute Roulette Lessons in Plain English](https://spingala.app/features/learn-course/): What the Learn tab teaches: seven lessons on the game and nine on betting systems, each with a tap-through demo and a short check.
 - [The Systems Lab: Five Thousand Roulette Sessions in a Second](https://spingala.app/features/systems-lab/): How Spingala's simulator runs any betting system across thousands of sessions and reports how often it ends up, flat or bust.

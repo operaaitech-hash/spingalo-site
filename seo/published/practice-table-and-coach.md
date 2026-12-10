@@ -44,6 +44,6 @@ Coaches work on the even-money boxes only: red, black, odd, even, 1 to 18 and 19
 
 ## Why practise at all
 
-Because the first time you see a [Martingale](/guides/martingale-roulette-explained/) stake reach £320 should not be with your own money on the table. From a £5 unit that is six losses in a row away, which happens on about 1.8% of sequences on an even-money bet. Running a system here for twenty minutes teaches more about how it feels than any description, and the [Systems Lab](/features/systems-lab/) can then tell you how it averages out over thousands of sessions.
+Because the first time you see a [Martingale](/guides/martingale-roulette-explained/) stake reach £320 should not be with your own money on the table. From a £5 unit that is six losses in a row away, which happens on about 1.8% of sequences on an even-money bet. Running a system here for twenty minutes teaches more about how it feels than any description, and the [Systems Lab](/features/systems-lab/) can then tell you how it averages out over thousands of sessions. To try a system against a friend's, open a [Betting Buddies](/features/betting-buddies/) table and run both side by side.
 
 The limits, plainly: the table cannot show you a system that wins, because there is none, and twenty minutes of play money tells you how a system feels, not how it ends. That is the lab's job. The practice table is part of the free tier. Spingala is not on the App Store yet, so for now the real app runs in your browser on the Spingala home page. It is play money only, for adults 18 and over.

@@ -65,7 +65,7 @@ The American table also offers one bet that is worse than the rest: the five-num
 
 Expected value = (5/38 × 6) + (33/38 × -1) = (30 - 33)/38 = -3/38 = -7.89%.
 
-Some casinos now run triple-zero wheels with 39 pockets and the same 35 to 1 payout: -3/39 = -7.69% on every bet. The Spingala edges library rates both as bets to avoid.
+Some casinos now run triple-zero wheels with 39 pockets and the same 35 to 1 payout: -3/39 = -7.69% on every bet. The Spingala [edges library](/features/edges-library/) rates both as bets to avoid.
 
 ## La partage: the only rule that cuts the edge
 
@@ -86,7 +86,7 @@ The edge is a rate, so the cost depends on how much you put through the table. M
 | French, even money | £10 | 40 | £10 × 40 × 0.0135 = £5.40 |
 | European | £25 | 60 | £25 × 60 × 0.027 = £40.50 |
 
-That is the average. Any particular hour will land well above or below it, which is the whole reason people keep playing: the swings hide the price. Spingala's stake calculator does this arithmetic for whatever stake and pace you enter, so you can see the hourly cost before you sit down and decide whether it is a price you are happy to pay for the evening.
+That is the average. Any particular hour will land well above or below it, which is the whole reason people keep playing: the swings hide the price. Spingala's stake calculator does this arithmetic for whatever stake and pace you enter, so you can see the hourly cost before you sit down and decide whether it is a price you are happy to pay for the evening. [How to set a roulette bankroll](/guides/how-to-set-a-roulette-bankroll/) turns the same sum into a unit size and stop points.
 
 ## Why systems do not touch it
 

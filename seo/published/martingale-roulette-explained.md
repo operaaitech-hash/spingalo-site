@@ -65,7 +65,7 @@ Keep going and the run you cannot afford arrives. The chance of n losses in a ro
 
 The right-hand column is the one that matters: it counts runs that start after a win, rather than overlapping windows, which is why it is about double the naive figure. A busy table turns over 30 to 50 spins an hour. An eight-spin losing run starts about once every ten hours of continuous play, and a seven-spin run about once every five and a half. In a single 200-spin evening the chance of meeting an eight-run is about 37%; over 500 spins it is about 69%; over 1,000 spins, about 90%.
 
-Two things end the sequence before you can double your way out. The first is the table maximum. A table with a £5 minimum will typically cap even-money bets somewhere between £500 and £2,000. With a £1,000 cap the £1,280 ninth stake is not allowed, so eight losses in a row is the end: you have lost £1,275 and the system has no next move. The second is your own bankroll. If you brought £500, the sixth stake of £160 leaves you £185 short of the seventh, and the run ends at six: £315 lost.
+Two things end the sequence before you can double your way out. The first is the table maximum. A table with a £5 minimum will typically cap even-money bets somewhere between £500 and £2,000. With a £1,000 cap the £1,280 ninth stake is not allowed, so eight losses in a row is the end: you have lost £1,275 and the system has no next move. The second is your own bankroll. If you brought £500, the sixth stake of £160 leaves you £185 short of the seventh, and the run ends at six: £315 lost. Sizing a bankroll for flat betting instead is covered in [how to set a roulette bankroll](/guides/how-to-set-a-roulette-bankroll/).
 
 ## Put the two sides together
 

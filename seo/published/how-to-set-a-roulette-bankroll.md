@@ -4,11 +4,11 @@ slug: how-to-set-a-roulette-bankroll
 description: Sizing a roulette bankroll: what a session costs at the house edge, how many units to bring, where to set stops, and what Kelly says.
 query: roulette bankroll management
 type: guide
-published: 2026-12-07
-modified: 2026-12-07
-related: [what-is-the-house-edge-in-roulette, how-many-spins-until-martingale-busts, roulette-table-limits-explained, best-roulette-bets-by-house-edge, spingala-vs-spreadsheet-tracker]
+published: 2026-12-10
+modified: 2026-12-10
+related: [what-is-the-house-edge-in-roulette, how-many-spins-until-martingale-busts, roulette-table-limits-explained, best-roulette-bets-by-house-edge, spingala-vs-spreadsheet-tracker, martingale-roulette-explained, systems-lab]
 sources:
-  - title: Optimal sports betting strategies in practice: a review of Kelly and fractional Kelly (arXiv 2107.08827)
+  - title: Optimal sports betting strategies in practice: an experimental review (arXiv 2107.08827)
     url: https://arxiv.org/abs/2107.08827
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
     url: https://arxiv.org/abs/2512.20818
@@ -31,7 +31,7 @@ A roulette bankroll is not an investment; it is the price of an evening, decided
 
 ## Step one: the bankroll is what you can lose
 
-Every session can end with the whole bankroll gone. For most bets that is unlikely on any one night, but it is the honest worst case and the number should be chosen as if it will happen. If losing it would hurt beyond the evening, it is too much. A 2021 review of bankroll sizing in the sources covers the Kelly criterion, which sizes stakes in proportion to your edge; with a negative edge, Kelly's answer is to stake nothing. Spingala's edges library has that entry under "Kelly says zero", and it is the right frame: whatever you bring, you are paying for the ride.
+Every session can end with the whole bankroll gone. For most bets that is unlikely on any one night, but it is the honest worst case and the number should be chosen as if it will happen. If losing it would hurt beyond the evening, it is too much. A 2021 experimental review of betting strategies in the sources tests the Kelly criterion, which sizes stakes in proportion to your edge; with a negative edge, Kelly's answer is to stake nothing. Spingala's edges library has that entry under "Kelly says zero", and it is the right frame: whatever you bring, you are paying for the ride.
 
 ## Step two: the unit
 
@@ -43,11 +43,11 @@ The unit is the amount placed on a single spin. The usual guidance:
 | Dozens, columns, lines | 1% | Wins a third or a sixth of the time; swings are bigger |
 | Corners, splits, straight-up | 0.5% or less | Wins rarely; long losing stretches are normal |
 
-With a £300 bankroll that is £3 to £6 on red, £3 on a dozen, £1.50 on a number. Many tables have a £5 minimum, which means £300 is on the small side for inside bets. Either raise the bankroll or stay on the outside boxes.
+With a £300 bankroll that is £3 to £6 on red, £3 on a dozen, £1.50 on a number. If the table minimum is higher than the unit these shares give you, the bankroll is too small for that table: raise it, find a lower-stakes table, or stay on the outside boxes.
 
 ## Step three: the expected cost
 
-Cost per hour = unit × spins per hour × house edge.
+Cost per hour = unit × spins per hour × house edge. The figures below use the edges rounded to 2.70%, 1.35% and 5.26%, as in the house edge guide.
 
 | Unit | Spins per hour | Wheel | Cost per hour |
 | --- | --- | --- | --- |
@@ -61,9 +61,9 @@ That is the average, and no hour lands on the average: the standard deviation of
 
 ## Step four: how long the bankroll lasts
 
-For even-money bets at 1% to 2% units, a session of 100 to 200 spins rarely exhausts the bankroll: 100 units against a drift of about 2.7 units per 100 spins and a standard deviation of about 10 units per 100 spins means a bust needs a run around five standard deviations against you. For inside bets at the same unit it is a different story, because losing stretches of 50 or more spins on a straight-up bet are routine. That is why the unit is smaller.
+For even-money bets at 1% to 2% units, a session of up to 200 spins rarely exhausts the bankroll. Over 200 spins the average drift is about 5.4 units down and the standard deviation about 14 units. At 1% units the bankroll is 100 units, so losing it all needs a run nearly seven standard deviations against you. At 2% units it is 50 units and about three standard deviations: rare, but it does happen. For inside bets at the same unit it is a different story, because losing stretches of 50 or more spins on a straight-up bet are routine. That is why the unit is smaller.
 
-Progressions change this completely. A Martingale from a £5 unit needs £1,275 to survive eight losses; the bankroll guide becomes "whatever eight doubles of your unit come to", and the bust arrives about once every 425 spins however big it is.
+Progressions change this completely. A [Martingale](/guides/martingale-roulette-explained/) from a £5 unit needs £1,275 to survive eight losses, and under a £1,000 table maximum the ninth stake of £1,280 is refused however much you brought. So the bankroll becomes "whatever eight doubles of your unit come to", and an eight-loss run still starts about once every 425 spins.
 
 ## Step five: stops
 
@@ -86,4 +86,6 @@ The expected costs look small because they are: roulette at sensible units is ch
 
 ## What Spingala adds
 
-The stake calculator does the cost-per-hour sum for any unit, pace and wheel. The planner takes a bankroll and gives stop points. The Systems Lab shows the spread of outcomes for your exact plan over a thousand sessions, so you can see how often a £200 even-money night ends £100 up or £200 down before you have one. None of it changes the house edge, which a 2025 paper in the sources shows holds for every staking plan. It makes the price visible, and a visible price is one you can decide about.
+The stake calculator does the cost-per-hour sum for any unit, pace and wheel. The session planner takes a bankroll and sizes the stop-loss and stop-win. The [Systems Lab](/features/systems-lab/) runs your plan for thousands of sessions and shows how often it hit the target, went bust or survived, so you can see how a £200 even-money night with a £100 stop-win tends to end before you have one. You can try the [practice table](/features/practice-table-and-coach/) with £100 of play money to feel the swings first.
+
+The limits, plainly: none of it changes the house edge, which a 2025 paper in the sources shows holds for every staking plan. The calculators and the full Systems Lab are part of Spingala Pro, £4.99 a month after a 7-day free trial; the course and the practice table are free. It is play money only and never links to a casino. What it does is make the price visible, and a visible price is one you can decide about.

@@ -4,8 +4,8 @@ slug: betting-buddies
 description: How Betting Buddies works: share a code, chat while you play on the practice table, send a system to a friend with one tap, no accounts and no real money.
 query: play roulette with friends app
 type: feature
-published: 2026-12-07
-modified: 2026-12-07
+published: 2026-12-10
+modified: 2026-12-10
 related: [practice-table-and-coach, learn-course, systems-lab, gamblers-fallacy-roulette, spingala-vs-roulette-simulator-apps]
 faq:
   - q: Do we need accounts?
@@ -15,7 +15,7 @@ faq:
   - q: Can I send someone a system?
     a: Yes. A system card, say Fibonacci with a £5 unit, can be sent into the table chat and loaded onto the recipient's practice table with one tap.
 ---
-Betting Buddies turns the practice table into something you do with other people. One person creates a table and gets a six-letter code; anyone with the code joins. You play your own spins on your own practice table, with a chat running alongside, and you can send a betting system across the table so a friend can load it and try it. No accounts, no sign-ups and no money, real or otherwise, moves between anyone.
+Betting Buddies turns the [practice table](/features/practice-table-and-coach/) into something you do with other people. One person creates a table and gets a six-letter code; anyone with the code joins. You play your own spins on your own practice table, with a chat running alongside, and you can send a betting system across the table so a friend can load it and try it. No accounts, no sign-ups and no money, real or otherwise, moves between anyone.
 
 ## How a table works
 
@@ -26,8 +26,12 @@ Betting Buddies turns the practice table into something you do with other people
 
 ## Why it exists
 
-Most people learn roulette from a friend who thinks they have a system. Buddies gives that conversation a table where nobody loses anything. Run the friend's system side by side with flat betting for a hundred spins each, then run both through the Systems Lab for a thousand sessions, and the argument settles itself. The table rules, reporting and blocking are set out in the app's terms; tables are moderated, and anything reported is reviewed within 24 hours.
+Most people learn roulette from a friend who thinks they have a system. Buddies gives that conversation a table where nobody loses anything. Run the friend's system side by side with flat betting for a hundred spins each, then run both through the [Systems Lab](/features/systems-lab/) for thousands of sessions, and the argument settles itself.
+
+## Table rules
+
+The rules are in the [terms](/terms.html). Tap the three dots next to any message to report it or block the person who sent it. A reported message is hidden for everyone straight away and reviewed within 24 hours, and blocking hides that person from you at every table.
 
 ## What it is not
 
-It is not a social casino and it is not multiplayer gambling. There is no balance shared between players, no leaderboard with prizes and no way to bet against each other. It is a shared place to learn.
+It is not a social casino and it is not multiplayer gambling. Buddies has no chips to buy, no balance shared between players, no leaderboard with prizes and no way to bet against each other. Buddies itself is free, along with the course and the practice table. It is a shared place to learn, and it is for adults: Spingala is 18+.

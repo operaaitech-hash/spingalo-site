@@ -50,7 +50,7 @@ Spingala's lab runs a fixed set: flat betting, Martingale, Paroli, d'Alembert, F
 - **A coach on the table.** Pick a system and the [practice table](/features/practice-table-and-coach/) announces the next stake after every spin, with a risk label and a link to that system's lesson. You feel what a doubling run is like at £100 of play money before you meet one with real money.
 - **The lab.** The [Systems Lab](/features/systems-lab/) plays the same system through thousands of sessions and shows how many hit the target, how many went bust, the median and mean result, the best and worst night, and a histogram of outcomes.
 - **Tools for real play.** A stake calculator for the expected cost per hour, a session planner for stop points, and a bias tracker that runs a chi-square test on spins you log from a real wheel.
-- **Buddies.** A shared practice table joined with a six-letter code, with chat and one-tap system sharing, and no accounts.
+- **[Buddies](/features/betting-buddies/).** A shared practice table joined with a six-letter code, with chat and one-tap system sharing, and no accounts.
 
 The order matters. Play Martingale on the table for twenty minutes and it feels like a machine for winning £5. Run it in the lab and you see the rare night where the doubling hits the table limit and wipes out weeks of £5 wins. Practising a strategy means seeing both.
 

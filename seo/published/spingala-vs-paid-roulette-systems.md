@@ -6,7 +6,7 @@ query: roulette system that works
 type: comparison
 published: 2026-12-07
 modified: 2026-12-07
-related: [martingale-roulette-explained, systems-lab, is-roulette-rigged, gamblers-fallacy-roulette, spingala-vs-spreadsheet-tracker]
+related: [martingale-roulette-explained, systems-lab, is-roulette-rigged, gamblers-fallacy-roulette, spingala-vs-spreadsheet-tracker, edges-library]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
     url: https://arxiv.org/abs/2512.20818
@@ -31,7 +31,7 @@ Strip away the PDF and the video and nearly every commercial system is one of th
 - a trigger rule (bet after three reds, bet on "sleeping" numbers, bet on the last few numbers to come up);
 - a stop rule (quit when you are a set amount up).
 
-All four are covered in Spingala's course and lab. Progressions change the shape of the swings. Coverage patterns change how often you win and how much, at the same cost per pound. Trigger rules do nothing, because spins are independent: the wheel does not know what came before. Stop rules are sensible bankroll control, and the planner builds them for you.
+All four are covered in Spingala's course and lab. Progressions change the shape of the swings. Coverage patterns change how often you win and how much, at the same cost per pound. Trigger rules do nothing, because spins are independent: the wheel does not know what came before. Stop rules are sensible [bankroll control](/guides/how-to-set-a-roulette-bankroll/), and the planner builds them for you. Most of what paid systems claim is already rated in the [edges library](/features/edges-library/), where every staking system scores zero.
 
 ## The one test for a seller
 
