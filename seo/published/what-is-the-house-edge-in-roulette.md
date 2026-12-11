@@ -73,7 +73,7 @@ Some single-zero tables, usually labelled French roulette, return half of an eve
 
 Expected value = (18/37 × 1) + (18/37 × -1) + (1/37 × -0.5) = -0.5/37 = -1.35%.
 
-Half the edge, on those six bets only. En prison, where the stake is held for the next spin instead of halved, works out the same in expectation. Neither rule applies to inside bets, so a number bet at a French table is still 2.70%. If a casino near you offers la partage, the even-money bets there are the cheapest roulette you can play anywhere.
+Half the edge, on those six bets only. En prison, where the stake is held for the next spin instead of halved, works out the same in expectation. Neither rule applies to inside bets, so a number bet at a French table is still 2.70%. If a casino near you offers la partage, the even-money bets there are the cheapest roulette you can play anywhere. The [best roulette bets ranked by house edge](/guides/best-roulette-bets-by-house-edge/) puts every bet and every kind of table in one list.
 
 ## What the edge means in pounds per hour
 
@@ -90,7 +90,7 @@ That is the average. Any particular hour will land well above or below it, which
 
 ## Why systems do not touch it
 
-Every betting system, Martingale, Fibonacci, d'Alembert and the rest, is a rule for changing the stake from one spin to the next. The edge is charged on each pound staked, so a system cannot avoid it; it can only decide how many pounds pass through. A 2025 analysis of casino games shows that for any staking strategy, profit divided by total staked converges to the house edge as the number of spins grows. Systems that stake heavily in losing runs lose a lot because they stake a lot.
+Every betting system, Martingale, [Fibonacci](/guides/fibonacci-roulette-system/), d'Alembert and the rest, is a rule for changing the stake from one spin to the next. The edge is charged on each pound staked, so a system cannot avoid it; it can only decide how many pounds pass through. A 2025 analysis of casino games shows that for any staking strategy, profit divided by total staked converges to the house edge as the number of spins grows. Systems that stake heavily in losing runs lose a lot because they stake a lot.
 
 The only way the arithmetic above stops holding is if the wheel is not fair: if some pockets come up more often than 1 in 37. That happens on worn or tilted physical wheels, and a 2016 paper in the sources works out how much bias is needed before betting on it turns positive and how big a bankroll it takes. Spingala's bias tracker runs the same statistical tests on spins you log. On an online wheel driven by a random number generator there is no bias to find.
 

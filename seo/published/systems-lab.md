@@ -35,7 +35,7 @@ For every run the lab reports:
 - a histogram in six bands: bust, down more than half, down, flat, up, and up more than half;
 - one sample bankroll path, so you can see what a session actually looks like spin by spin.
 
-The histogram is the part worth staring at. Martingale puts most of its sessions in a thin "up" band and a few in "bust". Flat betting spreads them across the middle. Fibonacci and Labouchere sit between. Same expected cost, different shapes, and the shape is what you are choosing when you pick a system.
+The histogram is the part worth staring at. Martingale puts most of its sessions in a thin "up" band and a few in "bust". Flat betting spreads them across the middle. [Fibonacci](/guides/fibonacci-roulette-system/) and Labouchere sit between. Same expected cost, different shapes, and the shape is what you are choosing when you pick a system.
 
 ## Why a fair simulator is the point
 

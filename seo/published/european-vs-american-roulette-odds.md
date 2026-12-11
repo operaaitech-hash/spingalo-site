@@ -82,7 +82,7 @@ Some casinos, mostly in the United States and in some online lobbies, now run wh
 
 Every bet on that wheel costs nearly three times what it costs on a single-zero wheel. The same warning applies to any layout that pays less than 35 to 1 on a number, or offers bonus side bets at long odds: read the placard, do the sum, and if the edge is above 2.70% find another table.
 
-In the other direction, French roulette is a single-zero wheel with la partage (half an even-money stake returned when zero hits) or en prison (the stake held over for the next spin). Both cut the edge on the six even-money bets to 1.35%, the lowest in the game. The inside bets at a French table are still 2.70%.
+In the other direction, French roulette is a single-zero wheel with la partage (half an even-money stake returned when zero hits) or en prison (the stake held over for the next spin). Both cut the edge on the six even-money bets to 1.35%, the lowest in the game. The inside bets at a French table are still 2.70%. Every one of these tables and bets is ranked side by side in [the best roulette bets by house edge](/guides/best-roulette-bets-by-house-edge/).
 
 ## How to tell which wheel you are at
 

@@ -8,6 +8,9 @@
 - [About Oliver Hammond](https://spingala.app/about/oliver-hammond/): who writes the guides
 
 ## Guides
+- [The Best Roulette Bets by House Edge: Only Three Things on the Table Change the Price](https://spingala.app/guides/best-roulette-bets-by-house-edge/): A ranking of every roulette bet by house edge, from 1.35% at a French table to 7.89% on the five-number bet, and why everything in between costs exactly the same.
+- [The Fibonacci Roulette System: How the Sequence Works, the Recovery Rule, and Where It Runs Out](https://spingala.app/guides/fibonacci-roulette-system/): How Fibonacci staking works on even-money bets, the two-steps-back rule, a worked losing run, and why it costs the same as any other bet.
+- [The Gambler's Fallacy, Explained With Roulette: Why Black Is Never "Due](https://spingala.app/guides/gamblers-fallacy-roulette/): What the gambler's fallacy is, the Monte Carlo night of 1913, why eight reds in a row change nothing, and the hot-number version of the mistake.
 - [How to Set a Roulette Bankroll: Units, Stop Points and the Cost of an Evening](https://spingala.app/guides/how-to-set-a-roulette-bankroll/): Sizing a roulette bankroll: what a session costs at the house edge, how many units to bring, where to set stops, and what Kelly says.
 - [European vs American Roulette: Why One Extra Pocket Nearly Doubles the Cost](https://spingala.app/guides/european-vs-american-roulette-odds/): Single-zero against double-zero roulette in numbers: the 5.26% edge, the five-number bet, triple-zero wheels, and how to tell which wheel you are at.
 - [Martingale in Roulette, Explained: The Exact Spin Where It Falls Apart](https://spingala.app/guides/martingale-roulette-explained/): How the Martingale system works on a roulette table, the arithmetic of doubling after a loss, and the eight-spin losing run that ends it on any real table.

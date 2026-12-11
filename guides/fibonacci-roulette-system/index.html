@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>The Fibonacci Roulette System: How the Sequence Works, the Recovery Rule, and Where It Runs Out · Spingala</title>
+<meta name="description" content="How Fibonacci staking works on even-money bets, the two-steps-back rule, a worked losing run, and why it costs the same as any other bet." />
+<link rel="canonical" href="https://spingala.app/guides/fibonacci-roulette-system/" />
+<meta name="theme-color" content="#050F0B" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Spingala" />
+<meta property="og:title" content="The Fibonacci Roulette System: How the Sequence Works, the Recovery Rule, and Where It Runs Out · Spingala" />
+<meta property="og:description" content="How Fibonacci staking works on even-money bets, the two-steps-back rule, a worked losing run, and why it costs the same as any other bet." />
+<meta property="og:url" content="https://spingala.app/guides/fibonacci-roulette-system/" />
+<meta property="og:image" content="https://spingala.app/assets/og-hero-spingala-v1.jpg" />
+<meta property="og:image:width" content="1800" />
+<meta property="og:image:height" content="945" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://spingala.app/assets/og-hero-spingala-v1.jpg" />
+<link rel="icon" type="image/png" sizes="256x256" href="/assets/favicon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/site.css?v=1795546041" />
+<link rel="stylesheet" href="/seo.css?v=20261211" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Fibonacci Roulette System: How the Sequence Works, the Recovery Rule, and Where It Runs Out","description":"How Fibonacci staking works on even-money bets, the two-steps-back rule, a worked losing run, and why it costs the same as any other bet.","datePublished":"2026-12-11","dateModified":"2026-12-11","mainEntityOfPage":"https://spingala.app/guides/fibonacci-roulette-system/","inLanguage":"en-GB","image":"https://spingala.app/assets/og-hero-spingala-v1.jpg","author":{"@type":"Person","name":"Oliver Hammond","url":"https://spingala.app/about/oliver-hammond/","sameAs":["https://www.linkedin.com/in/oliverhammondopera"]},"publisher":{"@type":"Organization","@id":"https://spingala.app/#organization","name":"Spingala","url":"https://spingala.app/","logo":{"@type":"ImageObject","url":"https://spingala.app/assets/tile-512.png"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Spingala","item":"https://spingala.app/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://spingala.app/guides/"},{"@type":"ListItem","position":3,"name":"The Fibonacci Roulette System: How the Sequence Works, the Recovery Rule, and Where It Runs Out","item":"https://spingala.app/guides/fibonacci-roulette-system/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does the Fibonacci betting system work?","acceptedAnswer":{"@type":"Answer","text":"Stakes follow the sequence 1, 1, 2, 3, 5, 8, 13, 21, 34. After a loss you move one step forward. After a win you move two steps back. A cycle is complete when you are back at the start, and it then shows a profit of one unit."}},{"@type":"Question","name":"Is Fibonacci better than Martingale?","acceptedAnswer":{"@type":"Answer","text":"It climbs more slowly, so it survives longer losing runs before hitting a table limit, and the bust is smaller. In return a single win does not recover the run; it takes several. The long-run cost is identical: the house edge on everything staked."}},{"@type":"Question","name":"Does the Fibonacci roulette system actually work?","acceptedAnswer":{"@type":"Answer","text":"It works as a staking rule, in that most cycles finish one unit up. It does not beat the wheel. Over many spins it loses 2.70% of everything staked on a single-zero wheel, the same as flat betting, and its losing nights are larger."}},{"@type":"Question","name":"Why two steps back after a win?","acceptedAnswer":{"@type":"Answer","text":"Because each Fibonacci number is the sum of the two before it. A win at step n pays back the losses at steps n-1 and n-2 exactly, so those two steps are cleared and you drop back to where they began."}}]}</script>
+</head>
+<body class="page">
+<header class="nav scrolled" id="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Spingala home"><img class="tile" src="/assets/tile-64.png" alt="" width="32" height="32" style="width:32px;height:32px" /><img class="wordmark" src="/assets/wordmark.png" alt="Spingala" width="94" height="26" style="width:auto;height:26px" /></a>
+    <nav class="nav-links" id="links">
+      <a href="/#learn">Learn</a>
+      <a href="/guides/">Guides</a>
+      <a href="/#try">Try it</a>
+      <a href="/#pro">Pro</a>
+      <a class="get" href="/go/app-store/?src=nav">Try it free</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+<main id="top">
+
+<article class="article">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Spingala</a><span>/</span><a href="/guides/">Guides</a><span>/</span><span>The Fibonacci Roulette System: How the Sequence Works, the Recovery Rule, and Where It Runs Out</span></nav>
+    <header class="article-head">
+      <p class="label">Guide</p>
+      <h1>The Fibonacci Roulette System: How the Sequence Works, the Recovery Rule, and Where It Runs Out</h1>
+      <p class="byline">By <a href="/about/oliver-hammond/">Oliver Hammond</a>, Founder, Spingala · 11 December 2026 · 5 min read</p>
+      <p class="notice">This is education, not a way to make money. No betting system beats the house edge in the long run, and nothing here is a tip. Play money only. 18+.</p>
+    </header>
+    <div class="article-grid">
+      <div class="article-body">
+        <p class="answer">The Fibonacci roulette system sets each stake on an even-money bet from the sequence 1, 1, 2, 3, 5, 8, 13, 21, 34, 55: move forward one step after a loss, back two after a win, and a cycle that returns to the start ends one unit up. It climbs more gently than Martingale, so after ten straight losses the next stake is 89 units rather than 1,024, and that is why people choose it. The price is that one win no longer repairs the run; it takes a string of wins to get back to the start, and the stakes along the way are large. Over the long run it loses 2.70% of everything staked, like every other staking plan on a fair wheel.</p>
+<h2 id="the-rule">The rule</h2>
+<ol><li>Write out the sequence: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89. Each number is the sum of the two before it.</li><li>Start at the first 1 and bet one unit on an even-money chance.</li><li>After a loss, move one step to the right and bet that many units.</li><li>After a win, move two steps to the left (or to the start if you are within two of it) and bet that.</li><li>When a win takes you back to the start, the cycle is over and you are one unit up.</li></ol>
+<h2 id="why-two-steps-back-works">Why two steps back works</h2>
+<p>At any step the stake equals the sum of the two previous stakes. So if you have just lost those two and then win this one, the win pays for exactly those two losses. Cross them off and you are back where they started.</p>
+<p>A worked run from a £5 unit, with the stake moving along the sequence:</p>
+<div class="table-wrap"><table><thead><tr><th>Spin</th><th>Sequence value</th><th>Stake</th><th>Result</th><th>Running total</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>£5</td><td>lose</td><td>-£5</td></tr><tr><td>2</td><td>1</td><td>£5</td><td>lose</td><td>-£10</td></tr><tr><td>3</td><td>2</td><td>£10</td><td>lose</td><td>-£20</td></tr><tr><td>4</td><td>3</td><td>£15</td><td>lose</td><td>-£35</td></tr><tr><td>5</td><td>5</td><td>£25</td><td>lose</td><td>-£60</td></tr><tr><td>6</td><td>8</td><td>£40</td><td>win</td><td>-£20</td></tr><tr><td>7</td><td>3</td><td>£15</td><td>win</td><td>-£5</td></tr><tr><td>8</td><td>1</td><td>£5</td><td>win</td><td>£0</td></tr><tr><td>9</td><td>1</td><td>£5</td><td>win</td><td>+£5</td></tr></tbody></table></div>
+<p>Five losses, then four wins to finish one unit ahead. Compare Martingale, where a single win after five losses would have put you one unit ahead at once, at the cost of a £160 sixth stake instead of £40.</p>
+<h2 id="the-arithmetic-of-a-losing-run">The arithmetic of a losing run</h2>
+<p>The sum of the first n Fibonacci numbers is the (n+2)th number minus one. So after a run of n losses:</p>
+<div class="table-wrap"><table><thead><tr><th>Losses in a row</th><th>Next stake (units)</th><th>Total lost (units)</th><th>At £5 a unit</th></tr></thead><tbody><tr><td>4</td><td>5</td><td>7</td><td>£35 down, next bet £25</td></tr><tr><td>6</td><td>13</td><td>20</td><td>£100 down, next bet £65</td></tr><tr><td>8</td><td>34</td><td>54</td><td>£270 down, next bet £170</td></tr><tr><td>10</td><td>89</td><td>143</td><td>£715 down, next bet £445</td></tr><tr><td>12</td><td>233</td><td>376</td><td>£1,880 down, next bet £1,165</td></tr></tbody></table></div>
+<p>A ten-loss run costs £715 and the recovery needs a £445 stake. A £1,000 table limit stops Fibonacci at the thirteenth stake (£1,165), so twelve straight losses is the clean bust. The chance of twelve losses in a row on red is 0.5135^12 = 0.034%, against 0.48% for the eight losses that bust a £5 Martingale at the same limit, and the Fibonacci bust costs £1,880 rather than £1,275. But twelve in a row is not the only way down. After a bad run you are placing stakes of £65 to £445 for a long stretch while you climb back, and a second bad run during that stretch can reach the limit or the bottom of the bankroll without twelve straight losses ever happening.</p>
+<h2 id="what-the-long-run-looks-like">What the long run looks like</h2>
+<p>Each completed cycle is worth one unit. Cycles are short when wins come early and very long when they do not. Over a session, the net result is cycles completed minus the cost of any cycle that is abandoned at the table limit or the bottom of the bankroll. Average over enough sessions and the result is the house edge on total stakes: a 2025 paper in the sources shows that profit over total staked converges to the house edge for every staking strategy, and Fibonacci stakes a lot during its recoveries.</p>
+<p>That is why Spingala labels Fibonacci &quot;High&quot; risk, alongside Labouchere, with d'Alembert at medium and Martingale at very high. The label is about the size and frequency of the bad nights, not the price, which is the same for all of them. Spingala's Systems Lab runs the system for thousands of sessions with your unit, bankroll and table maximum, and reports how often a session hit its target, went bust or survived, plus the median and worst results.</p>
+<h2 id="variants">Variants</h2>
+<ul><li><strong>Start higher.</strong> Some players begin at 2 or 3 in the sequence so that an early win pays more. The run then costs more from the start.</li><li><strong>Reset on any win.</strong> Some guides go back to the start after every win rather than two steps. Losing runs then rarely get cleared: one win after a long run leaves most of the loss on the books, and the one-unit cycle profit is no longer guaranteed.</li><li><strong>Reverse Fibonacci.</strong> Forward after a win, back after a loss. Rides winning streaks, same expectation.</li></ul>
+<h2 id="the-honest-summary">The honest summary</h2>
+<p>So does the Fibonacci system work? It does what it says: most cycles end one unit up, and the climb is gentler than Martingale's. It does not make roulette a winning game, and no staking plan does, because the price is 2.70% of everything staked whatever order the stakes come in. It suits people who want to avoid a sudden cliff and do not mind a long climb back.</p>
+<p>Spingala's Learn tab has a three-minute Fibonacci lesson with a demo and a short quiz, and the practice table's coach will call each Fibonacci stake for you with £100 of play money. Running every system in the Systems Lab is part of Spingala Pro (£4.99 a month after a 7-day free trial); the lesson and the practice table are free.</p>
+        <h2 id="faq">Questions people ask</h2>
+<div class="faq-list"><details open><summary><span>01</span>How does the Fibonacci betting system work?<i>+</i></summary><p>Stakes follow the sequence 1, 1, 2, 3, 5, 8, 13, 21, 34. After a loss you move one step forward. After a win you move two steps back. A cycle is complete when you are back at the start, and it then shows a profit of one unit.</p></details>
+<details><summary><span>02</span>Is Fibonacci better than Martingale?<i>+</i></summary><p>It climbs more slowly, so it survives longer losing runs before hitting a table limit, and the bust is smaller. In return a single win does not recover the run; it takes several. The long-run cost is identical: the house edge on everything staked.</p></details>
+<details><summary><span>03</span>Does the Fibonacci roulette system actually work?<i>+</i></summary><p>It works as a staking rule, in that most cycles finish one unit up. It does not beat the wheel. Over many spins it loses 2.70% of everything staked on a single-zero wheel, the same as flat betting, and its losing nights are larger.</p></details>
+<details><summary><span>04</span>Why two steps back after a win?<i>+</i></summary><p>Because each Fibonacci number is the sum of the two before it. A win at step n pays back the losses at steps n-1 and n-2 exactly, so those two steps are cleared and you drop back to where they began.</p></details></div>
+        <h2 id="sources">Sources</h2>
+<ul class="sources"><li><a href="https://arxiv.org/abs/2512.20818" rel="noopener">Long-term behaviour of casino games (arXiv 2512.20818)</a></li><li><a href="https://www.begambleaware.org" rel="noopener">GambleAware, safer gambling information</a></li></ul>
+        <aside class="cta-block">
+          <img src="/assets/tile-512.png" alt="" />
+          <div>
+            <p class="label">See it for yourself</p>
+            <h3>Know the wheel <em>before</em> you play it.</h3>
+            <p>Spingala runs in your browser right now: a practice table with a system coach and play money. The iPhone app is on its way to the App Store.</p>
+            <a class="cta-btn" href="/go/app-store/?src=fibonacci-roulette-system">Try Spingala in your browser</a>
+            <small>If gambling is a problem, the National Gambling Helpline is free and confidential on <b>0808 8020 133</b>, and <a href="https://www.begambleaware.org" rel="noopener">begambleaware.org</a> has more. 18+.</small>
+          </div>
+        </aside>
+      </div>
+      <aside class="article-side">
+        <div class="side-box"><p class="label">Related reading</p><ul><li><a href="/guides/martingale-roulette-explained/">Martingale in Roulette, Explained: The Exact Spin Where It Falls Apart</a></li><li><a href="/features/systems-lab/">The Systems Lab: Five Thousand Roulette Sessions in a Second</a></li></ul></div>
+        <div class="side-box author-box">
+          <img src="/assets/people/oliver.jpg" alt="Oliver Hammond" />
+          <p class="label">Written by</p>
+          <b>Oliver Hammond</b>
+          <span>Founder, Spingala</span>
+          <a href="/about/oliver-hammond/">About Oliver</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</article>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/" aria-label="Spingala home"><img class="tile" src="/assets/tile-64.png" alt="" width="32" height="32" style="width:32px;height:32px" /><img class="wordmark" src="/assets/wordmark.png" alt="Spingala" width="94" height="26" style="width:auto;height:26px" /></a>
+      <p><b>An education and bankroll tool.</b> Roulette has a built-in house edge and no betting system changes it. The practice table uses play money. There is no real-money gambling in the app, no deposits and no links to gambling operators. 18+.</p>
+      <p>If gambling is a problem, the National Gambling Helpline is free and confidential on <b>0808 8020 133</b>, and <a href="https://www.begambleaware.org" rel="noopener">begambleaware.org</a> has more. 18+.</p>
+    </div>
+    <div>
+      <div class="links"><a href="/guides/">Guides</a><a href="/guides/#compare">Comparisons</a><a href="/about/oliver-hammond/">Author</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms</a></div>
+      <p>2026 Opera AI Limited. Apple, the Apple logo and App Store are trademarks of Apple Inc.</p>
+      <p>Spingala is published by Opera AI Limited, registered in England and Wales, company number 16422655. Registered office: Old Engineering Works, 47 Queens Road, Weybridge, KT13 9UH.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){var t=document.getElementById('menu'),n=document.getElementById('nav');if(t)t.addEventListener('click',function(){n.classList.toggle('open')});})();
+</script>
+</body>
+</html>

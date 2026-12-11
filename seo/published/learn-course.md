@@ -35,7 +35,7 @@ Flat betting, Martingale, Paroli, d'Alembert, Fibonacci, Labouchere, 1-3-2-6, Ja
 
 A lesson is a sequence of short cards: a heading, a few sentences, and where it helps, a demo. The demo for payouts lets you drop a chip on a bet and see the return. The demo for Martingale runs a losing streak and shows the stake double. At the end there is a check of two or three questions. Get one wrong and it tells you why, rather than just marking it.
 
-Progress is saved, and badges mark the basics and the systems track when you finish them. A separate myths screen takes eight common claims, from "black is due after eight reds" to "an AI could crack it", and gives each one its answer.
+Progress is saved, and badges mark the basics and the systems track when you finish them. A separate myths screen takes eight common claims, from "black is due after eight reds" to "an AI could crack it", and gives each one its answer. The first of those is the [gambler's fallacy](/guides/gamblers-fallacy-roulette/), the most common wrong thought at any roulette table.
 
 ## What the course will not do
 

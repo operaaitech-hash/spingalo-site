@@ -48,7 +48,7 @@ The right-hand column is the whole appeal. However long the run, the first win p
 
 The probability of losing an even-money bet on a European wheel is 19 in 37, because the zero loses too. That is 0.5135. The chance of losing twice in a row is 0.5135 squared, 0.2637. Three in a row, 0.1354. The chance that a sequence ends in a win within four spins is 1 minus 0.5135 to the fourth power, which is 93%.
 
-So nine sequences in ten resolve quickly and pay a unit each. A session of 40 spins at £5 a unit will usually end somewhere between £20 and £60 up. Anyone who has tried it for a night has probably won, and that is why it has survived for three hundred years. It is also why [roulette strategy videos on YouTube](/compare/spingala-vs-strategy-youtube/) so often end up: a filmed session is one of the many short ones.
+So nine sequences in ten resolve quickly and pay a unit each. A session of 40 spins at £5 a unit will usually end somewhere between £20 and £60 up. Anyone who has tried it for a night has probably won, and that is why it has survived for three hundred years. Underneath the comfort sits the [gambler's fallacy](/guides/gamblers-fallacy-roulette/): the feeling that a run of losses must be about to end. It will end, but not on any schedule. It is also why [roulette strategy videos on YouTube](/compare/spingala-vs-strategy-youtube/) so often end up: a filmed session is one of the many short ones.
 
 ## The spin where it falls apart
 
@@ -85,7 +85,7 @@ The Grand Martingale doubles and adds a unit after each loss, so the win on each
 
 The Reverse Martingale, better known as Paroli, doubles after wins instead and resets after a loss or a set number of wins. The risk profile is the opposite: many small losses, occasional bigger wins, same expectation.
 
-The Mini Martingale stops after three or four doubles and accepts the loss. That caps the damage at £75 from a £5 unit, which is sensible, but it means a run of four losses costs £75 against sequences that win £5, and four losses in a row happen about 7% of the time. It is flat betting with a different rhythm.
+The Mini Martingale stops after three or four doubles and accepts the loss. That caps the damage at £75 from a £5 unit, which is sensible, but it means a run of four losses costs £75 against sequences that win £5, and four losses in a row happen about 7% of the time. It is flat betting with a different rhythm. If the doubling itself is the problem, the [Fibonacci roulette system](/guides/fibonacci-roulette-system/) climbs far more slowly, at the price of needing several wins to clear a losing run.
 
 ## What to do with this
 
