@@ -92,7 +92,7 @@ That is the average. Any particular hour will land well above or below it, which
 
 Every betting system, Martingale, [Fibonacci](/guides/fibonacci-roulette-system/), d'Alembert and the rest, is a rule for changing the stake from one spin to the next. The edge is charged on each pound staked, so a system cannot avoid it; it can only decide how many pounds pass through. A 2025 analysis of casino games shows that for any staking strategy, profit divided by total staked converges to the house edge as the number of spins grows. Systems that stake heavily in losing runs lose a lot because they stake a lot.
 
-The only way the arithmetic above stops holding is if the wheel is not fair: if some pockets come up more often than 1 in 37. That happens on worn or tilted physical wheels, and a 2016 paper in the sources works out how much bias is needed before betting on it turns positive and how big a bankroll it takes. Spingala's bias tracker runs the same statistical tests on spins you log. On an online wheel driven by a random number generator there is no bias to find.
+The only way the arithmetic above stops holding is if the wheel is not fair: if some pockets come up more often than 1 in 37. That happens on worn or tilted physical wheels, and a 2016 paper in the sources works out how much bias is needed before betting on it turns positive and how big a bankroll it takes. Spingala's bias tracker runs the same statistical tests on spins you log. On an online wheel driven by a random number generator there is no bias to find. Whether a casino would rig a wheel on purpose, and what UK rules require of licensed games, is covered in [is roulette rigged?](/guides/is-roulette-rigged/)
 
 ## Where Spingala comes in
 

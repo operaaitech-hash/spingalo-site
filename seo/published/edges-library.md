@@ -31,7 +31,7 @@ The edges library is 34 short entries on everything that has been claimed to cha
 
 **Systems lab (11 entries).** Martingale, Grand Martingale, Fibonacci, d'Alembert, Labouchere, Paroli, Oscar's Grind, James Bond, 1-3-2-6, hot and cold numbers, and sector bets. Each entry says what the system does to the shape of a session and then sends you to the [Systems Lab](/features/systems-lab/) to run it for thousands of sessions.
 
-**Scam detector (2 entries).** Prediction apps and AI tipsters (a 2024 study found automated betting agents did worse than random picks), and a licence and payout audit check for telling a regulated operator from a fake.
+**Scam detector (2 entries).** Prediction apps and AI tipsters (a 2024 study found automated betting agents did worse than random picks), and a licence and payout audit check for telling a regulated operator from a fake. The tells of an unlicensed site are set out in [is roulette rigged?](/guides/is-roulette-rigged/)
 
 ## How to read a rating
 

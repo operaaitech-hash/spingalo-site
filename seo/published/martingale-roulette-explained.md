@@ -5,7 +5,7 @@ description: How the Martingale system works on a roulette table, the arithmetic
 query: martingale roulette
 type: guide
 published: 2026-12-07
-modified: 2026-12-07
+modified: 2026-12-12
 related: [how-many-spins-until-martingale-busts, what-is-the-house-edge-in-roulette, dalembert-system-explained, roulette-table-limits-explained, how-to-set-a-roulette-bankroll]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
@@ -20,7 +20,7 @@ faq:
   - q: How many losses in a row does it take to bust?
     a: From a £5 unit with a £1,000 table maximum, eight. The ninth stake would be £1,280, which the table will not take, and you are £1,275 down with no way to recover it in one bet.
   - q: What are the odds of eight reds in a row?
-    a: On a single-zero wheel the chance of losing an even-money bet is 19 in 37. Eight in a row is (19/37) to the power of eight, which is 0.48% from any given spin. A fresh run of eight starts, on average, once every 425 spins, which at 40 spins an hour is about once every ten hours at the table. In a 200-spin session the chance of meeting one is about 37%.
+    a: On a single-zero wheel the chance of losing an even-money bet is 19 in 37. Eight in a row is (19/37) to the power of eight, which is 0.48% from any given spin. A fresh run of eight starts, on average, once every 425 spins, which at 40 spins an hour is about once every ten hours at the table. In a 200-spin session the chance of meeting one is about 38%.
   - q: Is there a safer version of Martingale?
     a: The Grand Martingale (double and add a unit) is worse. The Mini Martingale (stop after three or four doubles) is just flat betting with a cap. Nothing changes the expectation, only the shape of the swings.
 ---
@@ -65,7 +65,7 @@ Keep going and the run you cannot afford arrives. The chance of n losses in a ro
 
 The right-hand column is the one that matters: it counts runs that start after a win, rather than overlapping windows, which is why it is about double the naive figure. A busy table turns over 30 to 50 spins an hour. An eight-spin losing run starts about once every ten hours of continuous play, and a seven-spin run about once every five and a half. In a single 200-spin evening the chance of meeting an eight-run is about 37%; over 500 spins it is about 69%; over 1,000 spins, about 90%.
 
-Two things end the sequence before you can double your way out. The first is the table maximum. A table with a £5 minimum will typically cap even-money bets somewhere between £500 and £2,000. With a £1,000 cap the £1,280 ninth stake is not allowed, so eight losses in a row is the end: you have lost £1,275 and the system has no next move. The second is your own bankroll. If you brought £500, the sixth stake of £160 leaves you £185 short of the seventh, and the run ends at six: £315 lost. Sizing a bankroll for flat betting instead is covered in [how to set a roulette bankroll](/guides/how-to-set-a-roulette-bankroll/).
+Two things end the sequence before you can double your way out. The first is the table maximum, which every table sets and which varies from table to table ([how roulette table limits work](/guides/roulette-table-limits-explained/)). With a £1,000 cap the £1,280 ninth stake is not allowed, so eight losses in a row is the end: you have lost £1,275 and the system has no next move. The second is your own bankroll. If you brought £500, the sixth stake of £160 leaves you £185, which is £135 short of the £320 seventh stake, and the run ends at six: £315 lost. The [worked example of how many spins until Martingale busts](/guides/how-many-spins-until-martingale-busts/) turns every bankroll and cap into a chance per session. Sizing a bankroll for flat betting instead is covered in [how to set a roulette bankroll](/guides/how-to-set-a-roulette-bankroll/).
 
 ## Put the two sides together
 

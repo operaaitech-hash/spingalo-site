@@ -22,7 +22,7 @@ The Systems Lab answers the question every betting system raises and no one want
 - **Wheel.** European single zero (2.70%), American double zero (5.26%) or French with la partage (1.35% on even-money bets).
 - **Bet.** Red or black, dozen, corner, split or straight-up. Same cost per pound, very different swings.
 - **System.** Flat, Martingale, Paroli, d'Alembert, Fibonacci, 1-3-2-6, Labouchere or Oscar's Grind.
-- **Unit stake, bankroll and table maximum.** The three numbers that decide where a system stops. A Martingale from £5 with a £1,000 table limit ends at eight losses; with a £500 bankroll it ends at six.
+- **Unit stake, bankroll and table maximum.** The three numbers that decide where a system stops. A Martingale from £5 with a £1,000 table limit ends at eight losses; with a £500 bankroll it ends at six. The [worked example of when Martingale busts](/guides/how-many-spins-until-martingale-busts/) shows the same arithmetic on paper.
 - **Spins per session and target.** How long a night is and when you would stand up.
 
 ## What you get back

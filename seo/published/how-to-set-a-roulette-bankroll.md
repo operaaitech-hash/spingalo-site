@@ -63,7 +63,7 @@ That is the average, and no hour lands on the average: the standard deviation of
 
 For even-money bets at 1% to 2% units, a session of up to 200 spins rarely exhausts the bankroll. Over 200 spins the average drift is about 5.4 units down and the standard deviation about 14 units. At 1% units the bankroll is 100 units, so losing it all needs a run nearly seven standard deviations against you. At 2% units it is 50 units and about three standard deviations: rare, but it does happen. For inside bets at the same unit it is a different story, because losing stretches of 50 or more spins on a straight-up bet are routine. That is why the unit is smaller.
 
-Progressions change this completely. A [Martingale](/guides/martingale-roulette-explained/) from a £5 unit needs £1,275 to survive eight losses, and under a £1,000 table maximum the ninth stake of £1,280 is refused however much you brought. So the bankroll becomes "whatever eight doubles of your unit come to", and an eight-loss run still starts about once every 425 spins.
+Progressions change this completely. A [Martingale](/guides/martingale-roulette-explained/) from a £5 unit needs £1,275 to survive eight losses, and under a £1,000 [table maximum](/guides/roulette-table-limits-explained/) the ninth stake of £1,280 is refused however much you brought. So the bankroll becomes "whatever eight doubles of your unit come to", and an eight-loss run still starts about once every 425 spins ([how many spins until Martingale busts](/guides/how-many-spins-until-martingale-busts/) works it through for every bankroll).
 
 ## Step five: stops
 

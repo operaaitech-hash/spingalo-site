@@ -24,12 +24,14 @@ function parseFrontmatter(src) {
   const lines = m[1].split("\n");
   const data = {};
   let i = 0;
+  // Strip quotes only when they wrap the whole value, so a title ending in "Due" keeps its closing quote.
+  const unquote = (s) => (s.length >= 2 && (s[0] === '"' || s[0] === "'") && s[s.length - 1] === s[0] ? s.slice(1, -1) : s);
   const scalar = (v) => {
     v = v.trim();
-    if (/^\[.*\]$/.test(v)) return v.slice(1, -1).split(",").map((s) => s.trim().replace(/^["']|["']$/g, "")).filter(Boolean);
+    if (/^\[.*\]$/.test(v)) return v.slice(1, -1).split(",").map((s) => unquote(s.trim())).filter(Boolean);
     if (v === "true") return true;
     if (v === "false") return false;
-    return v.replace(/^["']|["']$/g, "");
+    return unquote(v);
   };
   while (i < lines.length) {
     const line = lines[i];

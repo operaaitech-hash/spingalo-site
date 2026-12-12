@@ -64,7 +64,7 @@ The sum of the first n Fibonacci numbers is the (n+2)th number minus one. So aft
 | 10 | 89 | 143 | £715 down, next bet £445 |
 | 12 | 233 | 376 | £1,880 down, next bet £1,165 |
 
-A ten-loss run costs £715 and the recovery needs a £445 stake. A £1,000 table limit stops Fibonacci at the thirteenth stake (£1,165), so twelve straight losses is the clean bust. The chance of twelve losses in a row on red is 0.5135^12 = 0.034%, against 0.48% for the eight losses that bust a £5 Martingale at the same limit, and the Fibonacci bust costs £1,880 rather than £1,275. But twelve in a row is not the only way down. After a bad run you are placing stakes of £65 to £445 for a long stretch while you climb back, and a second bad run during that stretch can reach the limit or the bottom of the bankroll without twelve straight losses ever happening.
+A ten-loss run costs £715 and the recovery needs a £445 stake. A £1,000 [table limit](/guides/roulette-table-limits-explained/) stops Fibonacci at the thirteenth stake (£1,165), so twelve straight losses is the clean bust. The chance of twelve losses in a row on red is 0.5135^12 = 0.034%, against 0.48% for the eight losses that bust a £5 Martingale at the same limit, and the Fibonacci bust costs £1,880 rather than £1,275. But twelve in a row is not the only way down. After a bad run you are placing stakes of £65 to £445 for a long stretch while you climb back, and a second bad run during that stretch can reach the limit or the bottom of the bankroll without twelve straight losses ever happening.
 
 ## What the long run looks like
 
