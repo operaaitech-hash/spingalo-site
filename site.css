@@ -24,6 +24,11 @@ em{font-style:italic;color:var(--gold)}
 .badge img{height:48px;width:auto}
 .badge{display:inline-block;transition:opacity .3s}
 .badge:hover{opacity:.85}
+.stores{display:flex;flex-wrap:wrap;align-items:flex-start;gap:14px 12px}
+.store{display:inline-flex;flex-direction:column;align-items:center;gap:8px;line-height:0}
+span.store:hover{opacity:1}
+.store small{font-size:10px;font-weight:500;line-height:1;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.end .stores{justify-content:center}
 
 /* nav */
 .nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .5s var(--ease),border-color .5s;border-bottom:1px solid transparent}
