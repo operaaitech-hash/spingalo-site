@@ -70,7 +70,7 @@ A ten-loss run costs £715 and the recovery needs a £445 stake. A £1,000 [tabl
 
 Each completed cycle is worth one unit. Cycles are short when wins come early and very long when they do not. Over a session, the net result is cycles completed minus the cost of any cycle that is abandoned at the table limit or the bottom of the bankroll. Average over enough sessions and the result is the house edge on total stakes: a 2025 paper in the sources shows that profit over total staked converges to the house edge for every staking strategy, and Fibonacci stakes a lot during its recoveries.
 
-That is why Spingala labels Fibonacci "High" risk, alongside Labouchere, with d'Alembert at medium and Martingale at very high. The label is about the size and frequency of the bad nights, not the price, which is the same for all of them. Spingala's Systems Lab runs the system for thousands of sessions with your unit, bankroll and table maximum, and reports how often a session hit its target, went bust or survived, plus the median and worst results.
+That is why Spingala labels Fibonacci "High" risk, alongside [Labouchere](/guides/labouchere-system-explained/), with [d'Alembert](/guides/dalembert-system-explained/) at medium and Martingale at very high. The label is about the size and frequency of the bad nights, not the price, which is the same for all of them. Spingala's Systems Lab runs the system for thousands of sessions with your unit, bankroll and table maximum, and reports how often a session hit its target, went bust or survived, plus the median and worst results.
 
 ## Variants
 

@@ -32,12 +32,12 @@ Pick a system and the coach announces the stake for the next spin:
 | System | Risk label | One line |
 | --- | --- | --- |
 | Flat | Low | Same bet every spin |
-| Paroli | Low | Double after a win, reset after three wins or any loss |
+| [Paroli](/guides/paroli-system-explained/) | Low | Double after a win, reset after three wins or any loss |
 | 1-3-2-6 | Low | Bet 1, 3, 2 then 6 units, moving on only after a win |
-| d'Alembert | Medium | One unit up after a loss, one down after a win |
+| [d'Alembert](/guides/dalembert-system-explained/) | Medium | One unit up after a loss, one down after a win |
 | Oscar's Grind | Medium | Aim for one unit of profit per round |
 | Fibonacci | High | Stakes follow 1, 1, 2, 3, 5, 8; two steps back after a win |
-| Labouchere | High | Cross numbers off a list as you win |
+| [Labouchere](/guides/labouchere-system-explained/) | High | Cross numbers off a list as you win |
 | Martingale | Very high | Double after every loss |
 
 Coaches work on the even-money boxes only: red, black, odd, even, 1 to 18 and 19 to 36. Each coach links to the matching lesson in the [Learn tab](/features/learn-course/), so you can read why a system steps the way it does. The risk labels describe the swings, not the cost: every system pays the same house edge on total stakes, and the coach is there to show you the ride, not to find a winner.

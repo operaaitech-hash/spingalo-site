@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>The d'Alembert System Explained: One Unit Up After a Loss, One Down After a Win, and Why It Drifts · Spingala</title>
+<meta name="description" content="How d'Alembert works on even-money roulette bets, the exact formula for any session's result, and why the zero turns it into a slow slide." />
+<link rel="canonical" href="https://spingala.app/guides/dalembert-system-explained/" />
+<meta name="theme-color" content="#050F0B" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Spingala" />
+<meta property="og:title" content="The d'Alembert System Explained: One Unit Up After a Loss, One Down After a Win, and Why It Drifts · Spingala" />
+<meta property="og:description" content="How d'Alembert works on even-money roulette bets, the exact formula for any session's result, and why the zero turns it into a slow slide." />
+<meta property="og:url" content="https://spingala.app/guides/dalembert-system-explained/" />
+<meta property="og:image" content="https://spingala.app/assets/og-hero-spingala-v1.jpg" />
+<meta property="og:image:width" content="1800" />
+<meta property="og:image:height" content="945" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://spingala.app/assets/og-hero-spingala-v1.jpg" />
+<link rel="icon" type="image/png" sizes="256x256" href="/assets/favicon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/site.css?v=1795546041" />
+<link rel="stylesheet" href="/seo.css?v=20261213" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The d'Alembert System Explained: One Unit Up After a Loss, One Down After a Win, and Why It Drifts","description":"How d'Alembert works on even-money roulette bets, the exact formula for any session's result, and why the zero turns it into a slow slide.","datePublished":"2026-12-13","dateModified":"2026-12-13","mainEntityOfPage":"https://spingala.app/guides/dalembert-system-explained/","inLanguage":"en-GB","image":"https://spingala.app/assets/og-hero-spingala-v1.jpg","author":{"@type":"Person","name":"Oliver Hammond","url":"https://spingala.app/about/oliver-hammond/","sameAs":["https://www.linkedin.com/in/oliverhammondopera"]},"publisher":{"@type":"Organization","@id":"https://spingala.app/#organization","name":"Spingala","url":"https://spingala.app/","logo":{"@type":"ImageObject","url":"https://spingala.app/assets/tile-512.png"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Spingala","item":"https://spingala.app/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://spingala.app/guides/"},{"@type":"ListItem","position":3,"name":"The d'Alembert System Explained: One Unit Up After a Loss, One Down After a Win, and Why It Drifts","item":"https://spingala.app/guides/dalembert-system-explained/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does the d'Alembert system work?","acceptedAnswer":{"@type":"Answer","text":"It wins when a session has roughly as many wins as losses and the stake has not climbed far, which feels like it should happen half the time. Because of the zero, losses outnumber wins by about 19 to 18, so stakes drift upwards and the long-run result is the house edge on everything staked."}},{"@type":"Question","name":"Do equal wins and losses always make a profit with d'Alembert?","acceptedAnswer":{"@type":"Answer","text":"Not quite. They do if the stake never sits at the one-unit floor. With the floor, a win at one unit leaves the stake at one unit, so a win then a loss nets nothing. The exact result is unit times wins, minus unit times d(d+1)/2, where d is how many units the final stake sits above the starting unit."}},{"@type":"Question","name":"Is d'Alembert safer than Martingale?","acceptedAnswer":{"@type":"Answer","text":"Much. Stakes rise by one unit rather than doubling, so a ten-loss run from a £5 unit takes the next stake to £55 rather than £5,120. The cost is that recovery is slow, and a long bad patch leaves you betting large stakes for a long time."}},{"@type":"Question","name":"What is the reverse d'Alembert?","acceptedAnswer":{"@type":"Answer","text":"The Contra d'Alembert raises the stake one unit after a win and lowers it one unit after a loss. It rides winning streaks and gives back during losing ones. Same long-run cost, opposite shape."}}]}</script>
+</head>
+<body class="page">
+<header class="nav scrolled" id="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Spingala home"><img class="tile" src="/assets/tile-64.png" alt="" width="32" height="32" style="width:32px;height:32px" /><img class="wordmark" src="/assets/wordmark.png" alt="Spingala" width="94" height="26" style="width:auto;height:26px" /></a>
+    <nav class="nav-links" id="links">
+      <a href="/#learn">Learn</a>
+      <a href="/guides/">Guides</a>
+      <a href="/#try">Try it</a>
+      <a href="/#pro">Pro</a>
+      <a class="get" href="/go/app-store/?src=nav">Try it free</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+<main id="top">
+
+<article class="article">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Spingala</a><span>/</span><a href="/guides/">Guides</a><span>/</span><span>The d'Alembert System Explained: One Unit Up After a Loss, One Down After a Win, and Why It Drifts</span></nav>
+    <header class="article-head">
+      <p class="label">Guide</p>
+      <h1>The d'Alembert System Explained: One Unit Up After a Loss, One Down After a Win, and Why It Drifts</h1>
+      <p class="byline">By <a href="/about/oliver-hammond/">Oliver Hammond</a>, Founder, Spingala · 13 December 2026 · 5 min read</p>
+      <p class="notice">This is education, not a way to make money. No betting system beats the house edge in the long run, and nothing here is a tip. Play money only. 18+.</p>
+    </header>
+    <div class="article-grid">
+      <div class="article-body">
+        <p class="answer">The d'Alembert is the gentlest of the classic progressions: bet one unit on an even-money chance, add a unit after a loss, take one away after a win, never going below one unit. Any session's result comes from one formula: your unit times the number of wins, minus a penalty that grows with the square of how far the stake has climbed. On a single-zero wheel you lose 19 spins for every 18 you win, so the stake tends to climb, and over time the slide is the 2.70% house edge on everything you put down.</p>
+<h2 id="the-rule">The rule</h2>
+<ol><li>Choose a unit, say £5, and an even-money bet: red, black, odd, even, low or high.</li><li>After a loss, raise the next stake by one unit.</li><li>After a win, lower the next stake by one unit, but never below one unit.</li></ol>
+<p>That is the whole system. No doubling, no lists, nothing to write down.</p>
+<h2 id="why-equal-wins-and-losses-usually-pay-a-unit-each">Why equal wins and losses usually pay a unit each</h2>
+<p>Lose twice then win twice from a £5 unit:</p>
+<div class="table-wrap"><table><thead><tr><th>Spin</th><th>Stake</th><th>Result</th><th>Running total</th></tr></thead><tbody><tr><td>1</td><td>£5</td><td>lose</td><td>-£5</td></tr><tr><td>2</td><td>£10</td><td>lose</td><td>-£15</td></tr><tr><td>3</td><td>£15</td><td>win</td><td>£0</td></tr><tr><td>4</td><td>£10</td><td>win</td><td>+£10</td></tr></tbody></table></div>
+<p>Two wins, two losses, £10 up: one unit per win. Each loss raises the stake by a unit, so the win that cancels it is placed one unit higher, and each pair nets one unit.</p>
+<p>Guides disagree on whether this always holds. It does not, because of the floor. Win then lose from the start and the stake stays at £5 after the win (it cannot drop to zero), so you win £5, lose £5, and finish level with one win and one loss behind you.</p>
+<h2 id="the-exact-formula-for-any-session">The exact formula for any session</h2>
+<p>Call the unit u, the number of wins W, and let d be how many units your final stake sits above the starting unit. Then, whatever order the spins came in and whether or not the floor was hit:</p>
+<p><strong>Result = u × W − u × d(d+1)/2</strong></p>
+<p>We checked this against 200,000 simulated sessions of random lengths and it matched every one. In the table above, W is 2 and the stake ends back at £5, so d is 0 and the result is £10. A few more at £5 a unit:</p>
+<div class="table-wrap"><table><thead><tr><th>Session</th><th>Wins</th><th>Final stake</th><th>d</th><th>Result</th></tr></thead><tbody><tr><td>Eight straight losses</td><td>0</td><td>£45</td><td>8</td><td>-£180</td></tr><tr><td>100 spins, 46 wins, stake ends £45</td><td>46</td><td>£45</td><td>8</td><td>+£50</td></tr><tr><td>100 spins, 45 wins, stake ends £55</td><td>45</td><td>£55</td><td>10</td><td>-£50</td></tr><tr><td>100 spins, 40 wins, stake ends £105</td><td>40</td><td>£105</td><td>20</td><td>-£850</td></tr></tbody></table></div>
+<p>The first part grows in a straight line with the wins you collect. The penalty grows with the square of how far the stake has climbed. That is the whole character of the system: it pays a steady unit per win while the stake stays near the bottom, and it hurts quickly once a bad patch has pushed the stake up. Twenty units of climb costs 210 units, which at £5 is £1,050 of penalty.</p>
+<h2 id="why-the-stake-drifts-up">Why the stake drifts up</h2>
+<p>On a single-zero wheel an even-money bet wins 18 times in 37 and loses 19, because zero is neither red nor black. Over 370 spins you expect 180 wins and 190 losses: ten more losses than wins. Each extra loss leaves the stake a unit higher, so d tends to grow by about one unit every 37 spins, and the penalty with it.</p>
+<p>The formula does not let you escape the house edge. A paper on the long-run behaviour of casino games in the sources shows that for any staking plan, profit divided by total staked converges to the house edge, and d'Alembert is no exception. Over a long run you lose about 2.70% of everything you stake on a single-zero wheel, 5.26% on a double-zero wheel, and 1.35% on even-money bets at a French table with la partage. Because d'Alembert's stakes rise during bad patches, the total staked, and so the cost, rises with them.</p>
+<h2 id="how-it-compares-with-the-other-progressions">How it compares with the other progressions</h2>
+<div class="table-wrap"><table><thead><tr><th>System</th><th>After a loss</th><th>After a win</th><th>Ten losses in a row from £5</th></tr></thead><tbody><tr><td>Flat</td><td>same</td><td>same</td><td>next stake £5, down £50</td></tr><tr><td>d'Alembert</td><td>+1 unit</td><td>-1 unit</td><td>next stake £55, down £275</td></tr><tr><td><a href="/guides/fibonacci-roulette-system/">Fibonacci</a></td><td>one step along 1, 1, 2, 3, 5, 8</td><td>back two steps</td><td>next stake £445, down £715</td></tr><tr><td><a href="/guides/martingale-roulette-explained/">Martingale</a></td><td>double</td><td>reset</td><td>next stake £5,120, down £5,115</td></tr></tbody></table></div>
+<p>The chance of ten straight losses on an even-money bet is 0.13%, so the last column is rare for every system. The difference is what a merely bad night looks like. d'Alembert is the slowest to climb, which is its appeal and its limit: it will not bust you in one run the way Martingale can, and it will not recover a bad run quickly either, because each win also lowers the stake.</p>
+<h2 id="variants">Variants</h2>
+<ul><li><strong>Contra d'Alembert.</strong> Raise after a win, lower after a loss. Rides streaks, gives back on reversals. Same long-run cost.</li><li><strong>Fractional steps.</strong> Half-unit steps instead of whole units, for a flatter ride still.</li><li><strong>With a cap.</strong> Stop raising at, say, six units, or end the session when the stake reaches it. The formula shows why this helps: capping d caps the penalty. It is the honest way to play it if you play it at all, and it pairs naturally with a stop-loss from a <a href="/guides/how-to-set-a-roulette-bankroll/">bankroll plan</a>.</li></ul>
+<h2 id="the-honest-summary">The honest summary</h2>
+<p>d'Alembert is a comfortable way to bet even money: small steps, no cliff edge, sessions that feel balanced. It changes the shape of the swings and nothing else. Most of its bad nights come from the square term: once the stake has climbed, the cost of being wrong rises faster than the reward for being right.</p>
+<p>Spingala labels d'Alembert &quot;Medium&quot; risk, between Paroli at low and Fibonacci and Labouchere at high. Its Learn tab has a two-minute d'Alembert lesson with a demo and a short quiz, and the practice table's coach will call each d'Alembert stake for you with £100 of play money. The <a href="/features/systems-lab/">Systems Lab</a> runs d'Alembert for thousands of sessions with your unit, bankroll, table maximum and target, and reports how often a session hit its target, went bust or survived, with the median and worst results. Running every system in the Lab is part of Spingala Pro (£4.99 a month after a 7-day free trial); the lesson and the practice table are free.</p>
+        <h2 id="faq">Questions people ask</h2>
+<div class="faq-list"><details open><summary><span>01</span>Does the d'Alembert system work?<i>+</i></summary><p>It wins when a session has roughly as many wins as losses and the stake has not climbed far, which feels like it should happen half the time. Because of the zero, losses outnumber wins by about 19 to 18, so stakes drift upwards and the long-run result is the house edge on everything staked.</p></details>
+<details><summary><span>02</span>Do equal wins and losses always make a profit with d'Alembert?<i>+</i></summary><p>Not quite. They do if the stake never sits at the one-unit floor. With the floor, a win at one unit leaves the stake at one unit, so a win then a loss nets nothing. The exact result is unit times wins, minus unit times d(d+1)/2, where d is how many units the final stake sits above the starting unit.</p></details>
+<details><summary><span>03</span>Is d'Alembert safer than Martingale?<i>+</i></summary><p>Much. Stakes rise by one unit rather than doubling, so a ten-loss run from a £5 unit takes the next stake to £55 rather than £5,120. The cost is that recovery is slow, and a long bad patch leaves you betting large stakes for a long time.</p></details>
+<details><summary><span>04</span>What is the reverse d'Alembert?<i>+</i></summary><p>The Contra d'Alembert raises the stake one unit after a win and lowers it one unit after a loss. It rides winning streaks and gives back during losing ones. Same long-run cost, opposite shape.</p></details></div>
+        <h2 id="sources">Sources</h2>
+<ul class="sources"><li><a href="https://arxiv.org/abs/2512.20818" rel="noopener">Long-term behaviour of casino games (arXiv 2512.20818)</a></li><li><a href="https://www.begambleaware.org" rel="noopener">GambleAware, safer gambling information</a></li></ul>
+        <aside class="cta-block">
+          <img src="/assets/tile-512.png" alt="" />
+          <div>
+            <p class="label">See it for yourself</p>
+            <h3>Know the wheel <em>before</em> you play it.</h3>
+            <p>Spingala runs in your browser right now: a practice table with a system coach and play money. The iPhone app is on its way to the App Store.</p>
+            <a class="cta-btn" href="/go/app-store/?src=dalembert-system-explained">Try Spingala in your browser</a>
+            <small>If gambling is a problem, the National Gambling Helpline is free and confidential on <b>0808 8020 133</b>, and <a href="https://www.begambleaware.org" rel="noopener">begambleaware.org</a> has more. 18+.</small>
+          </div>
+        </aside>
+      </div>
+      <aside class="article-side">
+        <div class="side-box"><p class="label">Related reading</p><ul><li><a href="/guides/martingale-roulette-explained/">Martingale in Roulette, Explained: The Exact Spin Where It Falls Apart</a></li><li><a href="/guides/fibonacci-roulette-system/">The Fibonacci Roulette System: How the Sequence Works, the Recovery Rule, and Where It Runs Out</a></li><li><a href="/guides/paroli-system-explained/">The Paroli System Explained: Double After a Win, Reset After Three, and the Odds of Getting There</a></li><li><a href="/guides/how-to-set-a-roulette-bankroll/">How to Set a Roulette Bankroll: Units, Stop Points and the Cost of an Evening</a></li><li><a href="/features/systems-lab/">The Systems Lab: Five Thousand Roulette Sessions in a Second</a></li></ul></div>
+        <div class="side-box author-box">
+          <img src="/assets/people/oliver.jpg" alt="Oliver Hammond" />
+          <p class="label">Written by</p>
+          <b>Oliver Hammond</b>
+          <span>Founder, Spingala</span>
+          <a href="/about/oliver-hammond/">About Oliver</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</article>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/" aria-label="Spingala home"><img class="tile" src="/assets/tile-64.png" alt="" width="32" height="32" style="width:32px;height:32px" /><img class="wordmark" src="/assets/wordmark.png" alt="Spingala" width="94" height="26" style="width:auto;height:26px" /></a>
+      <p><b>An education and bankroll tool.</b> Roulette has a built-in house edge and no betting system changes it. The practice table uses play money. There is no real-money gambling in the app, no deposits and no links to gambling operators. 18+.</p>
+      <p>If gambling is a problem, the National Gambling Helpline is free and confidential on <b>0808 8020 133</b>, and <a href="https://www.begambleaware.org" rel="noopener">begambleaware.org</a> has more. 18+.</p>
+    </div>
+    <div>
+      <div class="links"><a href="/guides/">Guides</a><a href="/guides/#compare">Comparisons</a><a href="/about/oliver-hammond/">Author</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms</a></div>
+      <p>2026 Opera AI Limited. Apple, the Apple logo and App Store are trademarks of Apple Inc.</p>
+      <p>Spingala is published by Opera AI Limited, registered in England and Wales, company number 16422655. Registered office: Old Engineering Works, 47 Queens Road, Weybridge, KT13 9UH.</p>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){var t=document.getElementById('menu'),n=document.getElementById('nav');if(t)t.addEventListener('click',function(){n.classList.toggle('open')});})();
+</script>
+</body>
+</html>

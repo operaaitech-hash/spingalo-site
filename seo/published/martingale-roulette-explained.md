@@ -75,7 +75,7 @@ That is not a coincidence of the example. Over any long stretch, the money a sta
 
 ## What Martingale actually changes
 
-It does not change the expected result. It changes the shape of the results. Flat betting £5 a spin gives you lots of small ups and downs and a slow drift down of about 13.5p a spin. Martingale gives you a long run of small, steady wins and then one large loss. The Labouchere paper in the sources describes the same trade for a related system: a higher chance of a small win, bought with a bigger and rarer loss.
+It does not change the expected result. It changes the shape of the results. Flat betting £5 a spin gives you lots of small ups and downs and a slow drift down of about 13.5p a spin. Martingale gives you a long run of small, steady wins and then one large loss. The paper on [Labouchere](/guides/labouchere-system-explained/) in the sources describes the same trade for a related system: a higher chance of a small win, bought with a bigger and rarer loss.
 
 If you enjoy a session that usually ends a little up and you can genuinely afford the occasional big loss, that is a choice you can make with your eyes open. The mistake is thinking you have found a way to beat the wheel. You have found a way to rearrange the same loss.
 
@@ -83,7 +83,7 @@ If you enjoy a session that usually ends a little up and you can genuinely affor
 
 The Grand Martingale doubles and adds a unit after each loss, so the win on each sequence grows. The stakes grow faster too: 5, 15, 35, 75, 155, 315, 635. It hits the table maximum two spins sooner and loses more when it does.
 
-The Reverse Martingale, better known as Paroli, doubles after wins instead and resets after a loss or a set number of wins. The risk profile is the opposite: many small losses, occasional bigger wins, same expectation.
+The Reverse Martingale, better known as [Paroli](/guides/paroli-system-explained/), doubles after wins instead and resets after a loss or a set number of wins. The risk profile is the opposite: many small losses, occasional bigger wins, same expectation.
 
 The Mini Martingale stops after three or four doubles and accepts the loss. That caps the damage at £75 from a £5 unit, which is sensible, but it means a run of four losses costs £75 against sequences that win £5, and four losses in a row happen about 7% of the time. It is flat betting with a different rhythm. If the doubling itself is the problem, the [Fibonacci roulette system](/guides/fibonacci-roulette-system/) climbs far more slowly, at the price of needing several wins to clear a losing run.
 
