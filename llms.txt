@@ -8,6 +8,7 @@
 - [About Oliver](https://spingala.app/about/oliver/): who writes the guides
 
 ## Guides
+- [What Is the James Bond Roulette Strategy? The £200 Spread, Every Outcome, and Its Real Odds](https://spingala.app/guides/james-bond-roulette-strategy/): The James Bond roulette strategy is £140 on high, £50 on the 13 to 18 line and £10 on zero. Every outcome worked through, session odds, and why it still costs 2.70%.
 - [The d'Alembert System Explained: One Unit Up After a Loss, One Down After a Win, and Why It Drifts](https://spingala.app/guides/dalembert-system-explained/): How d'Alembert works on even-money roulette bets, the exact formula for any session's result, and why the zero turns it into a slow slide.
 - [The Labouchere System Explained: The Cancellation List, a Worked Session, and What the Research Says](https://spingala.app/guides/labouchere-system-explained/): How the Labouchere cancellation list works, a worked session, why winning one spin in three is enough to finish, and the price of the sessions that do not.
 - [The Paroli System Explained: Double After a Win, Reset After Three, and the Odds of Getting There](https://spingala.app/guides/paroli-system-explained/): How Paroli works on roulette, the 11.5% chance of three wins in a row, the one-unit cost of a failed cycle, and why it costs the same as flat betting.
