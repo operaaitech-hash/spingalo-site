@@ -43,3 +43,6 @@ Written 2026-12-07 from the app code (~/Desktop/SPINGALA/app: src/data/lessons.t
 ## Positioning rules for every page
 - Spingala never claims a system beats the house. The framing is education and bankroll control: see the ride you are choosing before you choose it.
 - No casino names as recommendations, no affiliate links, no bonus codes, no "win" promises. UK readers: begambleaware.org and 0808 8020 133 in every guide footer.
+
+## Author
+- Every guide is by Oliver, founder of Spingala. First name only since 14 Dec 2026: never write his surname and never link his LinkedIn. Author page /about/oliver/.

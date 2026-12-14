@@ -5,7 +5,7 @@
 ## Pages
 - [Home](https://spingala.app/): what Spingala is, the course, the practice table, the Systems Lab, Betting Buddies and Spingala Pro
 - [Guides](https://spingala.app/guides/): every guide, comparison and feature page
-- [About Oliver Hammond](https://spingala.app/about/oliver-hammond/): who writes the guides
+- [About Oliver](https://spingala.app/about/oliver/): who writes the guides
 
 ## Guides
 - [The d'Alembert System Explained: One Unit Up After a Loss, One Down After a Win, and Why It Drifts](https://spingala.app/guides/dalembert-system-explained/): How d'Alembert works on even-money roulette bets, the exact formula for any session's result, and why the zero turns it into a slow slide.

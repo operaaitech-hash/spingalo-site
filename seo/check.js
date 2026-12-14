@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 // Validates every page in seo/queue and seo/published: frontmatter, type, related slugs, internal links, length, em dashes.
 const fs = require("fs"), path = require("path");
+// The owner's surname, split so this public file never contains it. Pages and config must not.
+const SURNAME = new RegExp(["ham", "mond"].join(""), "i");
 const { parseFrontmatter, markdown, SECTIONS } = require("./build.js");
 const dirs = ["published", "queue"].map((d) => path.join(__dirname, d));
 const pages = [];
@@ -19,6 +21,7 @@ for (const p of pages) {
   if (!SECTIONS[p.data.type]) e.push(`bad type ${p.data.type}`);
   if (p.data.slug + ".md" !== p.f) e.push(`slug does not match filename`);
   if (p.src.includes("—")) e.push("em dash");
+  if (SURNAME.test(p.src)) e.push("surname (the author is \"Oliver\" only)");
   if ((p.data.description || "").length > 170) e.push(`description ${p.data.description.length} chars`);
   for (const r of p.data.related || []) if (!slugs.has(r)) e.push(`related slug unknown: ${r}`);
   for (const m of p.body.matchAll(/\]\((\/[^)]+)\)/g)) if (!urls.has(m[1].replace(/#.*$/, ""))) e.push(`internal link unknown: ${m[1]}`);
@@ -28,5 +31,7 @@ for (const p of pages) {
   if (p.data.type === "guide" && !(p.data.sources || []).length) e.push("guide with no sources");
   if (e.length) { errors += e.length; console.log(`${p.dir}/${p.f}: ${e.join("; ")}`); }
 }
+const cfgSrc = fs.readFileSync(path.join(__dirname, "config.json"), "utf8");
+if (SURNAME.test(cfgSrc)) { errors++; console.log("config.json: surname (the author is \"Oliver\" only)"); }
 console.log(`${pages.length} pages checked, ${errors} problems`);
 process.exit(errors ? 1 : 0);

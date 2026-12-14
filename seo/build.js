@@ -6,6 +6,8 @@ const fs = require("fs");
 const path = require("path");
 
 const ROOT = path.resolve(__dirname, "..");
+// The owner's surname, split so this public file never contains it. Pages, config and built output must not.
+const SURNAME = new RegExp(["ham", "mond"].join(""), "i");
 const CFG = JSON.parse(fs.readFileSync(path.join(__dirname, "config.json"), "utf8"));
 const SITE = `https://${CFG.domain}`;
 const TODAY = new Date().toISOString().slice(0, 10);
@@ -140,6 +142,7 @@ function loadPages() {
   return fs.readdirSync(dir).filter((f) => f.endsWith(".md")).map((f) => {
     const src = fs.readFileSync(path.join(dir, f), "utf8");
     if (src.includes("—")) throw new Error(`em dash in ${f}`);
+    if (SURNAME.test(src)) throw new Error(`surname in ${f}: the author is "Oliver" only`);
     const { data, body } = parseFrontmatter(src);
     const sec = SECTIONS[data.type];
     if (!sec) throw new Error(`unknown type in ${f}`);
@@ -242,7 +245,7 @@ function renderPage(p, all) {
       "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.description,
       datePublished: p.published, dateModified: p.modified || p.published, mainEntityOfPage: p.abs, inLanguage: "en-GB",
       image: `${SITE}/assets/og-hero-spingala-v1.jpg`,
-      author: { "@type": "Person", name: CFG.author.name, url: `${SITE}/about/${CFG.author.slug}/`, sameAs: CFG.author.sameAs },
+      author: { "@type": "Person", name: CFG.author.name, url: `${SITE}/about/${CFG.author.slug}/`, ...(CFG.author.sameAs.length ? { sameAs: CFG.author.sameAs } : {}) },
       publisher: { "@type": "Organization", "@id": `${SITE}/#organization`, name: "Spingala", url: `${SITE}/`, logo: { "@type": "ImageObject", url: `${SITE}/assets/tile-512.png` } },
     },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs },
@@ -330,7 +333,7 @@ function renderAuthor(all) {
       <p class="lede">${esc(a.role)}</p>
       <p>${esc(a.bio)}</p>
       <p>Every guide on this site shows its arithmetic, links to its sources and is updated when something changes. If you spot an error, email <a class="gold" href="mailto:opera@operasolutions.tech">opera@operasolutions.tech</a>.</p>
-      <p>${a.sameAs.map((u) => `<a class="gold" href="${u}" rel="me noopener">${u.replace(/^https?:\/\/(www\.)?/, "")}</a>`).join(" · ")}</p>
+      ${a.sameAs.length ? `<p>${a.sameAs.map((u) => `<a class="gold" href="${u}" rel="me noopener">${u.replace(/^https?:\/\/(www\.)?/, "")}</a>`).join(" · ")}</p>` : ""}
     </div>
   </div>
 </section>
@@ -342,7 +345,7 @@ function renderAuthor(all) {
     </div>
   </div>
 </section>`;
-  const jsonld = [{ "@context": "https://schema.org", "@type": "Person", name: a.name, jobTitle: a.role, url: `${SITE}/about/${a.slug}/`, image: `${SITE}${a.image}`, "@id": `${SITE}/about/${a.slug}/#person`, sameAs: a.sameAs, worksFor: { "@type": "Organization", "@id": `${SITE}/#organization`, name: "Spingala", url: `${SITE}/` } }];
+  const jsonld = [{ "@context": "https://schema.org", "@type": "Person", name: a.name, jobTitle: a.role, url: `${SITE}/about/${a.slug}/`, image: `${SITE}${a.image}`, "@id": `${SITE}/about/${a.slug}/#person`, ...(a.sameAs.length ? { sameAs: a.sameAs } : {}), worksFor: { "@type": "Organization", "@id": `${SITE}/#organization`, name: "Spingala", url: `${SITE}/` } }];
   return shell({ title: `${a.name} · Spingala`, description: a.bio.slice(0, 155), canonical: `${SITE}/about/${a.slug}/`, body, jsonld, ogImage: `${SITE}/assets/og-hero-spingala-v1.jpg` });
 }
 
@@ -413,6 +416,16 @@ function main() {
   }
   llms.push("", "## Legal and support", `- [Privacy policy](${SITE}/privacy.html)`, `- [Support](${SITE}/support.html)`, `- [Terms](${SITE}/terms.html)`);
   writeOut("llms.txt", llms.join("\n") + "\n");
+  // The author is "Oliver" only: fail if the surname reaches any built page.
+  const hits = [];
+  const scan = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+    if (e.name === ".git" || e.name === "seo" || e.name === "node_modules") continue;
+    const f = path.join(d, e.name);
+    if (e.isDirectory()) scan(f);
+    else if (/\.(html|txt|xml|js|json|css)$/.test(e.name) && SURNAME.test(fs.readFileSync(f, "utf8"))) hits.push(path.relative(ROOT, f));
+  } };
+  scan(ROOT);
+  if (hits.length) { console.error(`surname found in built output:\n${hits.join("\n")}`); process.exit(1); }
   console.log(`built ${all.length} pages, sitemap (${urls.length} urls), llms.txt`);
 }
 if (require.main === module) main();

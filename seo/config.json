@@ -8,14 +8,12 @@
   "providerId": "128595248",
   "ctaLabel": "Try Spingala in your browser",
   "author": {
-    "name": "Oliver Hammond",
-    "slug": "oliver-hammond",
+    "name": "Oliver",
+    "slug": "oliver",
     "role": "Founder, Spingala",
-    "bio": "Oliver Hammond is the founder of Spingala, the roulette education and bankroll app. He is not a gambling industry insider and does not sell systems. He writes these guides from the arithmetic in the app's lessons and simulator, and from the published papers the app's library cites, so that anyone can see what each bet and each system really costs before they sit down at a table.",
+    "bio": "Oliver is the founder of Spingala, the roulette education and bankroll app. He is not a gambling industry insider and does not sell systems. He writes these guides from the arithmetic in the app's lessons and simulator, and from the published papers the app's library cites, so that anyone can see what each bet and each system really costs before they sit down at a table.",
     "image": "/assets/people/oliver.jpg",
-    "sameAs": [
-      "https://www.linkedin.com/in/oliverhammondopera"
-    ]
+    "sameAs": []
   },
   "guidesPerDay": 3,
   "mode": "publish"
