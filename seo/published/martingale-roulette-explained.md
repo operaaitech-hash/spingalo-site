@@ -5,7 +5,7 @@ description: How the Martingale system works on a roulette table, the arithmetic
 query: martingale roulette
 type: guide
 published: 2026-12-07
-modified: 2026-12-12
+modified: 2026-12-15
 related: [how-many-spins-until-martingale-busts, what-is-the-house-edge-in-roulette, dalembert-system-explained, roulette-table-limits-explained, how-to-set-a-roulette-bankroll]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
@@ -20,7 +20,7 @@ faq:
   - q: How many losses in a row does it take to bust?
     a: From a £5 unit with a £1,000 table maximum, eight. The ninth stake would be £1,280, which the table will not take, and you are £1,275 down with no way to recover it in one bet.
   - q: What are the odds of eight reds in a row?
-    a: On a single-zero wheel the chance of losing an even-money bet is 19 in 37. Eight in a row is (19/37) to the power of eight, which is 0.48% from any given spin. A fresh run of eight starts, on average, once every 425 spins, which at 40 spins an hour is about once every ten hours at the table. In a 200-spin session the chance of meeting one is about 38%.
+    a: On a single-zero wheel the chance of losing an even-money bet is 19 in 37. Eight in a row is (19/37) to the power of eight, which is 0.48% from any given spin. A fresh run of eight starts, on average, once every 425 spins, which at 40 spins an hour is about once every ten hours at the table. In a 200-spin session the chance of meeting one is about 37%.
   - q: Is there a safer version of Martingale?
     a: The Grand Martingale (double and add a unit) is worse. The Mini Martingale (stop after three or four doubles) is just flat betting with a cap. Nothing changes the expectation, only the shape of the swings.
 ---
@@ -81,7 +81,7 @@ If you enjoy a session that usually ends a little up and you can genuinely affor
 
 ## The variants, briefly
 
-The Grand Martingale doubles and adds a unit after each loss, so the win on each sequence grows. The stakes grow faster too: 5, 15, 35, 75, 155, 315, 635. It hits the table maximum two spins sooner and loses more when it does.
+The Grand Martingale doubles and adds a unit after each loss, so the win on each sequence grows. The stakes grow faster too: 5, 15, 35, 75, 155, 315, 635. With a £1,000 cap the next stake of £1,275 is refused, so the run ends after seven losses instead of eight, with £1,235 gone. That is one spin sooner than Martingale for nearly the same loss, and a seven-loss run is about twice as likely as an eight-loss run (0.94% against 0.48%).
 
 The Reverse Martingale, better known as [Paroli](/guides/paroli-system-explained/), doubles after wins instead and resets after a loss or a set number of wins. The risk profile is the opposite: many small losses, occasional bigger wins, same expectation.
 
@@ -89,4 +89,4 @@ The Mini Martingale stops after three or four doubles and accepts the loss. That
 
 ## What to do with this
 
-If you are going to try Martingale with real money, decide the stop before you start: a unit, a maximum number of doubles, and a loss at which you stand up. Treat the small wins as the price of the big loss you have already agreed to risk, not as evidence that it works. And run it first with play money. Spingala's Systems Lab will play Martingale through five thousand sessions in a second and show you how often the session ends up, how often it ends in a bust, and what the worst one looked like. The Learn tab has a two-minute lesson on it with a demo you tap through. None of that will make the system win. It will show you exactly what you are buying.
+If you are going to try Martingale with real money, decide the stop before you start: a unit, a maximum number of doubles, and a loss at which you stand up. Treat the small wins as the price of the big loss you have already agreed to risk, not as evidence that it works. And run it first with play money. Spingala's Systems Lab will play Martingale through five thousand sessions in a second and show you how often the session ends up, how often it ends in a bust, and what the worst one looked like. The Learn tab has a two-minute lesson on it with a demo you tap through. If you would rather test it somewhere else as well, [the best roulette simulator for each job](/compare/spingala-vs-roulette-simulator-apps/) compares five tools, ours included. None of that will make the system win. It will show you exactly what you are buying.

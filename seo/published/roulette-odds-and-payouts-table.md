@@ -5,7 +5,7 @@ description: Every roulette bet with the numbers covered, the payout, the true o
 query: roulette odds and payouts
 type: guide
 published: 2026-12-07
-modified: 2026-12-07
+modified: 2026-12-15
 related: [what-is-the-house-edge-in-roulette, european-vs-american-roulette-odds, best-roulette-bets-by-house-edge, roulette-table-limits-explained, how-to-set-a-roulette-bankroll]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
@@ -95,7 +95,7 @@ Since every standard bet costs the same per pound, the choice is about the shape
 - Dozens and corners sit in between.
 - Several bets at once just combine these shapes. The [James Bond roulette strategy](/guides/james-bond-roulette-strategy/) puts £140 on high, £50 on the 13 to 18 line and £10 on zero, wins about two spins in three, and still costs 2.70%.
 
-Spingala's edges library puts it this way: which box you pick changes the swings, not the cost. The [practice table](/features/practice-table-and-coach/) lets you place each of these bets with play money and see the pattern for yourself, and the Systems Lab will run a thousand sessions on any bet type and show the spread of results.
+Spingala's edges library puts it this way: which box you pick changes the swings, not the cost. The [practice table](/features/practice-table-and-coach/) lets you place each of these bets with play money and see the pattern for yourself, and the Systems Lab will run thousands of sessions on red or black, a dozen, a corner, a split or a single number and show the spread of results. If you want a different kind of tool for the job, [the best roulette simulator apps compared](/compare/spingala-vs-roulette-simulator-apps/) sets out five and what each is for.
 
 ## Where to go next
 
