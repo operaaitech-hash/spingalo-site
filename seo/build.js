@@ -179,7 +179,7 @@ ${CFG.appLive ? `<meta name="apple-itunes-app" content="app-id=${CFG.appStoreId}
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/site.css?v=1795546041" />
+<link rel="stylesheet" href="/site.css?v=1797370000" />
 <link rel="stylesheet" href="/seo.css?v=${TODAY.replace(/-/g, "")}" />
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join("\n")}
 </head>
