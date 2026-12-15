@@ -208,7 +208,7 @@ ${body}
       <p>${HELP}</p>
     </div>
     <div>
-      <div class="links"><a href="/guides/">Guides</a><a href="/guides/#compare">Comparisons</a><a href="/about/${CFG.author.slug}/">Author</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms</a><a href="https://www.tiktok.com/@spingala" rel="me noopener" target="_blank">TikTok</a></div>
+      <div class="links"><a href="/guides/">Guides</a><a href="/guides/#compare">Comparisons</a><a href="/about/${CFG.author.slug}/">Author</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms</a><a href="https://www.tiktok.com/@spingala" rel="me noopener" target="_blank">TikTok</a><a href="https://www.facebook.com/profile.php?id=61597522924824" rel="me noopener" target="_blank">Facebook</a></div>
       <p>${TODAY.slice(0, 4)} Opera AI Limited. Apple, the Apple logo and App Store are trademarks of Apple Inc.</p>
       <p>Spingala is published by Opera AI Limited, registered in England and Wales, company number 16422655. Registered office: Old Engineering Works, 47 Queens Road, Weybridge, KT13 9UH.</p>
     </div>
@@ -246,7 +246,7 @@ function renderPage(p, all) {
       datePublished: p.published, dateModified: p.modified || p.published, mainEntityOfPage: p.abs, inLanguage: "en-GB",
       image: `${SITE}/assets/og-hero-spingala-v1.jpg`,
       author: { "@type": "Person", name: CFG.author.name, url: `${SITE}/about/${CFG.author.slug}/`, ...(CFG.author.sameAs.length ? { sameAs: CFG.author.sameAs } : {}) },
-      publisher: { "@type": "Organization", "@id": `${SITE}/#organization`, name: "Spingala", url: `${SITE}/`, sameAs: ["https://www.tiktok.com/@spingala"], logo: { "@type": "ImageObject", url: `${SITE}/assets/tile-512.png` } },
+      publisher: { "@type": "Organization", "@id": `${SITE}/#organization`, name: "Spingala", url: `${SITE}/`, sameAs: ["https://www.tiktok.com/@spingala", "https://www.facebook.com/profile.php?id=61597522924824"], logo: { "@type": "ImageObject", url: `${SITE}/assets/tile-512.png` } },
     },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs },
   ];
