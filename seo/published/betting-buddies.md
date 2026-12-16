@@ -21,7 +21,7 @@ Betting Buddies turns the [practice table](/features/practice-table-and-coach/) 
 
 - **Create or join.** Tap Buddies, create a table, and share the code through the normal share sheet (Messages, WhatsApp, whatever you use). Friends enter the code to join.
 - **Chat.** A live chat sits beside your table. It refreshes every few seconds while the screen is open.
-- **Share a system.** Pick a system and a unit and send it as a card. The recipient taps it and their coach switches to that system. It is the quickest way to settle an argument about whether d'Alembert is any good: both run it for fifty spins and compare.
+- **Share a system.** Pick a system and a unit and send it as a card. The recipient taps it and their coach switches to that system. It is the quickest way to settle an argument about whether d'Alembert is any good: both run it for fifty spins and compare, with [how the d'Alembert system works](/guides/dalembert-system-explained/) open for the arithmetic.
 - **Phone-only mode.** If the connection is unavailable the table keeps working locally and the chat pauses.
 
 ## Why it exists
