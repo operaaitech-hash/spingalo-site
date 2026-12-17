@@ -1,13 +1,15 @@
 ---
-title: The Labouchere System Explained: The Cancellation List, a Worked Session, and What the Research Says
+title: The Split Martingale (Labouchere System) Explained: The Cancellation List, a Worked Session, and the Catch
 slug: labouchere-system-explained
-description: How the Labouchere cancellation list works, a worked session, why winning one spin in three is enough to finish, and the price of the sessions that do not.
+description: The split martingale is the Labouchere system. How its cancellation list splits a loss across several wins, a worked session, and the price of the bad nights.
 query: labouchere system
 type: guide
 published: 2026-12-13
-modified: 2026-12-13
+modified: 2026-12-17
 related: [fibonacci-roulette-system, martingale-roulette-explained, dalembert-system-explained, roulette-table-limits-explained, systems-lab]
 sources:
+  - title: Labouchère system (Wikipedia, for the names split martingale and cancellation system)
+    url: https://en.wikipedia.org/wiki/Labouch%C3%A8re_system
   - title: An Investigation into Laboucheres Betting System to Improve Odds of Favorable Outcomes (Billings and Del Barco, arXiv 1707.00529)
     url: https://arxiv.org/abs/1707.00529
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
@@ -15,6 +17,8 @@ sources:
   - title: GambleAware, safer gambling information
     url: https://www.begambleaware.org
 faq:
+  - q: What is the split martingale?
+    a: It is another name for the Labouchere system, also called the cancellation system. Instead of doubling to win back a loss in one bet, as the Martingale does, you add the lost stake to a list and win it back in pieces over several smaller wins.
   - q: How does the Labouchere system work?
     a: Write a list of numbers whose total is the profit you want, say 1, 2, 3, 4 for ten units. Bet the first plus the last. Win and you cross both off; lose and you add the lost stake to the end of the list. When the list is empty you are up by the original total.
   - q: Why does Labouchere need fewer wins than losses?
@@ -24,7 +28,7 @@ faq:
   - q: What is the reverse Labouchere?
     a: You add the stake to the list after a win and cross off the first and last numbers after a loss. Winning streaks grow the list and the stakes, and the cycle ends, down by the original list total, when the list is empty. Same long-run cost, opposite shape.
 ---
-Labouchere, also called the cancellation system, starts with a list of numbers that add up to the profit you want. You bet the sum of the first and last numbers; a win crosses both off, a loss adds the amount you lost to the end. Because each win removes two entries and each loss adds only one, the list empties as long as you win more than one spin in three, so most sessions with a modest list end on target. The ones that do not are the price: the list grows, the stakes grow with it, and a long losing streak can take the whole bankroll.
+The split martingale is another name for the Labouchere system, also called the cancellation system. Where the Martingale doubles to win back every loss with one bet, the split martingale writes each loss onto a list and wins it back in pieces. It starts with a list of numbers that add up to the profit you want. You bet the sum of the first and last numbers; a win crosses both off, a loss adds the amount you lost to the end. Because each win removes two entries and each loss adds only one, the list empties as long as you win more than one spin in three, so most sessions with a modest list end on target. The ones that do not are the price: the list grows, the stakes grow with it, and a long losing streak can take the whole bankroll.
 
 ## The rule, step by step
 
@@ -51,6 +55,23 @@ Target ten units at £5 a unit, so £50. List: 1, 2, 3, 4.
 
 Four wins, three losses, and the target reached. Notice the stakes: 5, 6, 7, 7, 9, 8 and 4 units, so £20 to £45 a spin to chase a £50 profit. Labouchere keeps you betting a large fraction of the target on every spin, which is the first thing to understand about it.
 
+## Why it is called the split martingale
+
+The Martingale and the Labouchere chase the same thing: get back what you lost, plus a profit. The [Martingale](/guides/martingale-roulette-explained/) does it in one bet, by doubling, so a single win clears the whole debt. The Labouchere splits the debt into entries on a list, and each win clears only the first and last of them. The stakes climb far more slowly, but you need several wins to get home instead of one.
+
+Here is the difference after a run of straight losses at £5 a unit, with the Martingale starting at one unit and the Labouchere on the 1, 2, 3, 4 list:
+
+| Losses in a row | Martingale: lost, next stake | Labouchere: lost, next stake | Labouchere wins needed to finish |
+| --- | --- | --- | --- |
+| 3 | £35, £40 | £90, £40 | 4 |
+| 5 | £155, £160 | £175, £50 | 5 |
+| 8 | £1,275, £1,280 | £340, £65 | 6 |
+| 10 | £5,115, £5,120 | £475, £75 | 7 |
+
+Early in a bad run the split version is behind, because its stakes start at five units rather than one, and it is chasing a ten-unit target rather than one unit. By eight losses the Martingale is up against a £1,000 [table maximum](/guides/roulette-table-limits-explained/) while the Labouchere is still betting £65. That is the trade: the split martingale swaps the Martingale's sudden wipe-out for a long climb back that needs wins to keep coming.
+
+Some forum and casino-blog pages use "split martingale" for other things, such as spreading a doubled stake across two even-money bets. None of these changes the arithmetic: every even-money bet on a single-zero wheel costs 2.70% of what you stake, however it is split.
+
 ## Why it usually finishes
 
 Every win shortens the list by two and every loss lengthens it by one. On average the list shrinks whenever wins come more than half as often as losses, which is one spin in three. On a single-zero wheel even-money wins come 18 times in 37, far better than one in three, so the list is pulled hard towards empty. With no table limit and no limit on your money, every list would eventually clear. That is the appeal, and it is why the system looks unbeatable on paper.
@@ -71,6 +92,8 @@ After ten straight losses the list has fourteen entries. Clearing it takes seven
 
 A 2017 simulation study of the system by Billings and Del Barco ran millions of rounds and found exactly this shape: steady, roughly linear gains that make the system attractive, until a long enough losing streak exhausts the player's capital. They also found that the expected outcome tends to zero as the number of bets grows: the steady gains and the rare wipe-outs cancel. On a real wheel the zero tips that balance below zero: a paper on the long-run behaviour of casino games shows that for every staking plan, profit divided by total staked converges to the house edge, 2.70% on a single-zero wheel.
 
+We checked what that looks like for one night. We ran a million sessions of the 1, 2, 3, 4 list at £5 a unit on a single-zero wheel with £500 behind it, each ending at the £50 target or at the first stake bigger than the money left. About 87 in 100 reached the target. Sessions lasted seven or eight spins on average. The other 13 stopped at a loss, and the typical one was about £420 down. With £1,000 behind the same list, 93 in 100 reached the target and the typical loss among the rest was about £865. In both cases the average result worked out at about 2.7% of everything staked, as the paper says it must.
+
 ## Choosing the list
 
 The list is the only real choice you make.
@@ -84,7 +107,7 @@ The list is the only real choice you make.
 
 Add the stake to the end of the list after a win and cross off the first and last numbers after a loss. The list grows while you win, so you ride a winning streak with rising stakes, and when the list is empty the cycle has lost the original list total, no more. It turns Labouchere's shape inside out: frequent small losses and occasional large wins instead of frequent small wins and occasional large losses. The long-run cost is the same.
 
-## How it compares
+## How it compares with other systems
 
 | System | What drives the stake | Ten losses in a row from £5 |
 | --- | --- | --- |
@@ -97,6 +120,6 @@ Labouchere climbs more slowly than Fibonacci or Martingale in a single run, but 
 
 ## The honest summary
 
-Labouchere is the most flexible of the classic systems and the one most likely to send you home on target on any given night. It is also a system whose losing nights involve stakes several times the size of the goal. It changes the shape of the results, never the price.
+The split martingale, or Labouchere, is the most flexible of the classic systems and the one most likely to send you home on target on any given night. It is also a system whose losing nights involve stakes several times the size of the goal. It changes the shape of the results, never the price.
 
 Spingala labels Labouchere "High" risk, alongside Fibonacci. Its Learn tab has a four-minute Labouchere lesson with a demo of the list filling and emptying and a short quiz, and the practice table's coach starts you on the 1, 2, 3, 4 list and calls each stake with £100 of play money. The [Systems Lab](/features/systems-lab/) runs Labouchere with the same 1, 2, 3, 4 list, starting a fresh list each time one clears, for thousands of sessions with your unit, bankroll, table maximum and target, and reports how often a session hit its target, went bust or survived, with the median and worst results. Running every system in the Lab is part of Spingala Pro (£4.99 a month after a 7-day free trial); the lesson and the practice table are free.

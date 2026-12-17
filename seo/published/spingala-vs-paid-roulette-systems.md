@@ -26,7 +26,7 @@ Roulette systems are sold online for anywhere from £20 to several hundred pound
 
 Strip away the PDF and the video and nearly every commercial system is one of the following, sometimes two combined:
 
-- a progression on even-money bets (Martingale, Fibonacci, d'Alembert, Labouchere, or a variant with a different step pattern);
+- a progression on even-money bets (Martingale, Fibonacci, d'Alembert, [Labouchere, also called the split martingale](/guides/labouchere-system-explained/), or a variant with a different step pattern);
 - a coverage pattern on the inside bets (several dozens, columns or corners placed together, often called "the 3/2 system" or similar);
 - a trigger rule (bet after three reds, bet on "sleeping" numbers, bet on the last few numbers to come up);
 - a stop rule (quit when you are a set amount up).

@@ -5,7 +5,7 @@ description: The exact arithmetic of when a Martingale sequence hits the table l
 query: how many spins until martingale fails
 type: guide
 published: 2026-12-12
-modified: 2026-12-12
+modified: 2026-12-17
 related: [martingale-roulette-explained, roulette-table-limits-explained, how-to-set-a-roulette-bankroll, systems-lab, gamblers-fallacy-roulette]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
@@ -94,6 +94,7 @@ The average amount staked in one sequence works out at £44.00, and 2.70% of £4
 - **Smaller unit.** Fits more stakes under the same cap. £1 units under a £1,000 maximum allow ten stakes (£1 to £512), so the bust run is ten losses, about once every 1,610 spins. But each sequence now wins £1, so those 1,610 spins earn about £785 and the bust costs £1,023. Same 2.70%, more slowly.
 - **Bigger bankroll.** Each extra stake roughly halves how often you bust and doubles the bust. The expected loss per pound staked does not move.
 - **Stop-loss.** Deciding to stop a sequence after four losses turns Martingale into a capped system: you lose £75 when a four-loss run comes, about once every 30 spins, and win £5 on most of the short sequences in between. It is an honest way to play and it still costs 2.70%.
+- **Split the loss instead of doubling.** The [split martingale, better known as the Labouchere](/guides/labouchere-system-explained/), adds each lost stake to a list and wins it back over several wins. Its stakes climb slowly (eight losses from the 1, 2, 3, 4 list at £5 a unit leave a next stake of £65, not £1,280), so the table maximum rarely stops it, but a long losing patch still empties the bankroll and the cost is still 2.70%.
 - **Quit while ahead.** Leaving at a set profit makes most sessions winners. It does nothing for the night the long run comes before the target. The [bankroll guide](/guides/how-to-set-a-roulette-bankroll/) covers stop-win and stop-loss sizing.
 
 ## Try it before you believe it

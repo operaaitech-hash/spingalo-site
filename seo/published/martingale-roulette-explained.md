@@ -5,7 +5,7 @@ description: How the Martingale system works on a roulette table, the arithmetic
 query: martingale roulette
 type: guide
 published: 2026-12-07
-modified: 2026-12-15
+modified: 2026-12-17
 related: [how-many-spins-until-martingale-busts, what-is-the-house-edge-in-roulette, dalembert-system-explained, roulette-table-limits-explained, how-to-set-a-roulette-bankroll]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
@@ -82,6 +82,8 @@ If you enjoy a session that usually ends a little up and you can genuinely affor
 ## The variants, briefly
 
 The Grand Martingale doubles and adds a unit after each loss, so the win on each sequence grows. The stakes grow faster too: 5, 15, 35, 75, 155, 315, 635. With a £1,000 cap the next stake of £1,275 is refused, so the run ends after seven losses instead of eight, with £1,235 gone. That is one spin sooner than Martingale for nearly the same loss, and a seven-loss run is about twice as likely as an eight-loss run (0.94% against 0.48%).
+
+The split martingale is not a Martingale at all in the doubling sense. It is another name for the [Labouchere system](/guides/labouchere-system-explained/): instead of winning a loss back with one doubled bet, you add it to a list and win it back in pieces over several smaller wins. From the 1, 2, 3, 4 list at £5 a unit, eight losses in a row leave you £340 down with a next stake of £65, where the Martingale is £1,275 down and facing a refused £1,280. The price is that it needs a run of wins to finish, and it costs the same 2.70% of everything staked.
 
 The Reverse Martingale, better known as [Paroli](/guides/paroli-system-explained/), doubles after wins instead and resets after a loss or a set number of wins. The risk profile is the opposite: many small losses, occasional bigger wins, same expectation.
 
