@@ -208,7 +208,7 @@ ${body}
       <p>${HELP}</p>
     </div>
     <div>
-      <div class="links"><a href="/guides/">Guides</a><a href="/guides/#compare">Comparisons</a><a href="/about/${CFG.author.slug}/">Author</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms</a><a href="https://www.tiktok.com/@spingala" rel="me noopener" target="_blank">TikTok</a><a href="https://www.facebook.com/profile.php?id=61597522924824" rel="me noopener" target="_blank">Facebook</a></div>
+      <div class="links"><a href="/guides/">Guides</a><a href="/guides/#compare">Comparisons</a><a href="/about/${CFG.author.slug}/">Author</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms</a><a href="https://www.tiktok.com/@spingala" rel="me noopener" target="_blank">TikTok</a><a href="https://www.facebook.com/profile.php?id=61597522924824" rel="me noopener" target="_blank">Facebook</a><a href="https://operasolutions.tech/portfolio/spingala/">Made by Opera Solutions</a></div>
       <p>${TODAY.slice(0, 4)} Opera AI Limited. Apple, the Apple logo and App Store are trademarks of Apple Inc.</p>
       <p>Spingala is published by Opera AI Limited, registered in England and Wales, company number 16422655. Registered office: Old Engineering Works, 47 Queens Road, Weybridge, KT13 9UH.</p>
     </div>

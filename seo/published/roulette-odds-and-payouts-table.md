@@ -1,15 +1,17 @@
 ---
-title: Roulette Odds and Payouts: Every Bet on the Table, With What It Really Costs
+title: "Roulette Odds: Every Bet's Win Chance and Payout"
 slug: roulette-odds-and-payouts-table
-description: Every roulette bet with the numbers covered, the payout, the true odds on European and American wheels and the house edge on each.
-query: roulette odds and payouts
+description: A single number wins 1 in 37 (2.70%) and pays 35 to 1; red wins 48.65% at 1 to 1. Every bet's chance, true odds, payout and RTP on each wheel.
+query: roulette odds
 type: guide
 published: 2026-12-07
-modified: 2026-12-15
+modified: 2026-12-17
 related: [what-is-the-house-edge-in-roulette, european-vs-american-roulette-odds, best-roulette-bets-by-house-edge, roulette-table-limits-explained, how-to-set-a-roulette-bankroll]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
     url: https://arxiv.org/abs/2512.20818
+  - title: Roulette rules, odds and house edge by variation (Wizard of Odds)
+    url: https://wizardofodds.com/games/roulette/
   - title: GambleAware, safer gambling information
     url: https://www.begambleaware.org
 howto:
@@ -24,10 +26,22 @@ faq:
     a: 18 of 37 pockets are red on a European wheel, so 48.6%. It pays 1 to 1. On an American wheel it is 18 of 38, 47.4%.
   - q: What is the best paying bet in roulette?
     a: Straight-up at 35 to 1 pays the most per chip. It also wins least often. Every bet on a single-zero wheel costs the same 2.70% on average, so "best paying" and "best value" are different questions.
+  - q: What are the odds of winning at roulette?
+    a: It depends on the bet. On a European wheel a single number wins 1 time in 37 (2.70%), a dozen 12 in 37 (32.43%) and red or black 18 in 37 (48.65%). No bet wins more often than it loses, and every one returns 97.30% of the stake on average.
+  - q: What are the odds on a roulette wheel?
+    a: A European wheel has 37 pockets (0 to 36), so each number has a 1 in 37 chance on every spin. An American wheel has 38 (0, 00 and 1 to 36), so each number is 1 in 38. Earlier spins do not change those odds.
+  - q: What does 00 pay in roulette?
+    a: 00 is a single number on an American wheel, so it pays 35 to 1, the same as any other number. The chance of it coming up is 1 in 38, or 2.63%. A split bet across 0 and 00 pays 17 to 1.
+  - q: What is the payout percentage of roulette?
+    a: 97.30% on a European single-zero wheel, 94.74% on an American double-zero wheel and 98.65% on even-money bets at a French table with la partage. It is 100% minus the house edge, and it is an average over a very long run, not a promise for one session.
+  - q: Are roulette odds different in the UK?
+    a: The odds are set by the wheel, not the country. A single-zero wheel has 37 pockets wherever it spins and costs 2.70% on every standard bet. Before you play, check the placard or the game's rules screen for how many zeros it has and whether la partage applies.
   - q: Is a dozen bet better than a column bet?
     a: They are identical in odds and payout: 12 numbers, pays 2 to 1, 32.4% chance on a European wheel. The dozen covers 1 to 12, 13 to 24 or 25 to 36; a column covers one of the three vertical rows of the layout.
 ---
-Every bet in roulette is priced the same way: the payout is set as if the wheel had 36 numbers, and the wheel actually has 37 or 38. So a single number pays 35 to 1 against true odds of 36 to 1 on a European wheel, and red pays even money on a 48.6% chance. The table below lists every bet, the numbers it covers, what it pays and the real chance of winning. On a single-zero wheel every one of them costs 2.70% of the stake on average; on a double-zero wheel, 5.26%. The bets differ in how often they win and how much, not in what they cost.
+Roulette odds depend on how many numbers your bet covers. On a European wheel a single number wins 1 spin in 37 (2.70%) and pays 35 to 1. Red or black wins 18 spins in 37 (48.65%) and pays 1 to 1. A dozen wins 12 in 37 (32.43%) and pays 2 to 1. On an American wheel, divide by 38 instead of 37.
+
+Every payout is set as if the wheel had 36 numbers, and the wheel actually has 37 or 38. So a single number pays 35 to 1 against true odds of 36 to 1 on a European wheel, and red pays even money on a 48.65% chance. The table below lists every bet, the numbers it covers, what it pays and the real chance of winning. On a single-zero wheel every one of them costs 2.70% of the stake on average; on a double-zero wheel, 5.26%. The bets differ in how often they win and how much, not in what they cost.
 
 ## The full table
 
@@ -48,6 +62,56 @@ Chance of winning is numbers covered divided by pockets on the wheel: 37 for Eur
 | Low (1 to 18) or high (19 to 36) | 18 | 1 to 1 | 48.65% | 47.37% | 2.70% / 5.26% |
 
 At a French table with la partage, the six even-money bets in the last three rows have half the stake returned when zero hits, which brings their edge down to 1.35%. Nothing else changes. For every bet sorted by what it costs rather than what it pays, see [the best roulette bets by house edge](/guides/best-roulette-bets-by-house-edge/).
+
+## The odds of winning each bet, written three ways
+
+The same chance can be written as a percentage, as "1 in" a number of spins, or as odds against. The last column is what the bet would pay if the casino took nothing. The gap between it and the real payout is the house edge. Figures are for a European wheel.
+
+| Bet | Chance of winning | Wins about 1 spin in | True odds against | Actually pays |
+| --- | --- | --- | --- | --- |
+| Straight-up (1 number) | 2.70% | 37 | 36 to 1 | 35 to 1 |
+| Split (2) | 5.41% | 18.5 | 17.5 to 1 | 17 to 1 |
+| Street (3) | 8.11% | 12.3 | 11.33 to 1 | 11 to 1 |
+| Corner (4) | 10.81% | 9.25 | 8.25 to 1 | 8 to 1 |
+| Line (6) | 16.22% | 6.2 | 5.17 to 1 | 5 to 1 |
+| Dozen or column (12) | 32.43% | 3.1 | 2.08 to 1 | 2 to 1 |
+| Red, black, odd, even, low, high (18) | 48.65% | 2.06 | 1.06 to 1 | 1 to 1 |
+
+On an American wheel each true-odds figure grows: a single number is 37 to 1 against and still pays 35 to 1, a dozen is 2.17 to 1 against and still pays 2 to 1. No bet on either wheel wins more often than it loses. Red, at 48.65%, is the closest.
+
+## Roulette wheel odds: zero, double zero and green
+
+A European wheel has 37 pockets: 1 to 36, half red and half black, plus one green zero. An American wheel has 38, adding a green 00. Green is where the house edge lives, because no outside bet covers it.
+
+- **Zero on a European wheel**: 1 in 37, 2.70%. A chip on 0 is a straight-up bet and pays 35 to 1, like any other number.
+- **00 on an American wheel**: also a single number, 1 in 38, 2.63%, and pays 35 to 1. A split across 0 and 00 pays 17 to 1.
+- **Any green on an American wheel**: 2 pockets in 38, 5.26%. That is how often every outside bet on that wheel loses to a zero.
+- **Triple-zero wheels**: 39 pockets with 0, 00 and 000. A single number still pays 35 to 1, so the edge rises to 3/39, 7.69%.
+
+## Payout percentage (RTP) by wheel
+
+The payout percentage, often called RTP (return to player), is the share of every pound staked that comes back on average over a very long run. It is 100% minus the house edge, and it is the same for every standard bet on a given wheel.
+
+| Wheel | House edge | Payout percentage (RTP) | Average cost of 100 spins at £10 |
+| --- | --- | --- | --- |
+| French, la partage (even-money bets) | 1.35% | 98.65% | £13.51 |
+| European, single zero | 2.70% | 97.30% | £27.03 |
+| American, double zero | 5.26% | 94.74% | £52.63 |
+| American five-number bet | 7.89% | 92.11% | £78.95 |
+| Triple zero | 7.69% | 92.31% | £76.92 |
+
+The average is only the centre of the spread. Any one night can finish well above or below it, which the section on picking a bet below shows in numbers. Over a very long run the result per pound staked settles on the house edge whatever staking plan you use, which is the finding of the long-run paper listed under Sources.
+
+## Roulette odds over many spins
+
+Odds for one spin are easy to misread over a session, in both directions.
+
+- **A single number over 37 spins.** It turns up at least once only 63.7% of the time. Over 100 spins, 93.5%. So about one 100-spin session in fifteen (6.5%) never sees your number at all.
+- **Missing numbers are normal.** In any 37 spins, about 13 of the 37 numbers do not appear, on average. A number that has not come up for a while is not "due" and not "cold". The wheel has no memory, which is the whole subject of the [gambler's fallacy guide](/guides/gamblers-fallacy-roulette/).
+- **Red several times in a row.** Two reds in a row happen 23.7% of the time, three 11.5%, five 2.72%, seven 0.64% and ten 0.07%, about once in 1,350 tries. After five reds, the next spin is still 48.65% red.
+- **The same number twice running.** Whatever number has just come up, the chance of it repeating next spin is 1 in 37, the same as any other number.
+
+Losing streaks on an even-money bet are slightly more likely than winning ones, because zero counts against you: eight losses in a row happen 0.48% of the time on a European wheel. That figure is why doubling systems eventually break, as the [Martingale guide](/guides/martingale-roulette-explained/) works through.
 
 ## How "pays 35 to 1" works
 

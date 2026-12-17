@@ -30,7 +30,7 @@ The gambler's fallacy is the feeling that the wheel owes you something: that aft
 
 Before any spins, the chance of nine reds in a row on a single-zero wheel is (18/37) to the ninth power: 0.0015, or about one sequence in 655.
 
-After eight reds have happened, the chance of a ninth red is 18/37 = 0.486, exactly as it was for the first.
+After eight reds have happened, the chance of a ninth red is 18/37 = 0.486, exactly as it was for the first. For how often a number goes missing over 37 or 100 spins, and how likely each length of red streak is, see [roulette odds for every bet](/guides/roulette-odds-and-payouts-table/).
 
 The two numbers describe different questions. The first asks about a sequence that has not begun. The second asks about one spin, with the sequence already in the past. People feel the first number when they are looking at the second spin, and that is the fallacy in one sentence.
 
