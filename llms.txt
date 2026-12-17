@@ -5,6 +5,7 @@
 ## Pages
 - [Home](https://spingala.app/): what Spingala is, the course, the practice table, the Systems Lab, Betting Buddies and Spingala Pro
 - [Guides](https://spingala.app/guides/): every guide, comparison and feature page
+- [Seen Spingala on TikTok?](https://spingala.app/tiktok/): what the app is, how to try it, and the questions new viewers ask
 - [About Oliver](https://spingala.app/about/oliver/): who writes the guides
 
 ## Guides

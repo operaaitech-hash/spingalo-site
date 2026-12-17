@@ -75,6 +75,17 @@ body.page{padding-top:78px}
 .author-page img{width:180px;height:180px;border-radius:50%;object-fit:cover}
 .author-page p{margin:0 0 16px;color:var(--ivory-2)}
 .author-page .lede{margin-bottom:22px}
+/* /tiktok/ landing page: badge above the fold on a 390px phone */
+.tiktok{padding:clamp(28px,5vw,72px) 0 clamp(28px,4vw,48px)}
+.tiktok .label{margin-bottom:14px}
+.tiktok h1{font-size:clamp(38px,5.4vw,76px);line-height:1.06;margin-bottom:20px;text-wrap:balance}
+.tiktok .lede{max-width:36em;margin-bottom:12px}
+.tiktok-ctas{display:flex;align-items:flex-start;gap:16px 24px;flex-wrap:wrap;margin-top:24px}
+.tiktok-ctas .cta-btn{margin-top:2px}
+.tiktok-small{margin-top:22px;font-size:13px;color:var(--muted-2);letter-spacing:.02em}
+.tiktok-more{padding:0 0 clamp(56px,7vw,96px)}
+.tiktok-more .article-body{max-width:820px}
+.tiktok-more .article-body h2:first-child{margin-top:12px}
 @media (max-width:900px){
   body.page{padding-top:68px}
   .article-grid{grid-template-columns:1fr;gap:40px}

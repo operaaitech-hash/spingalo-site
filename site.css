@@ -51,6 +51,7 @@ span.store:hover{opacity:1}
 .hero .wrap{display:grid;grid-template-columns:1fr;z-index:2}
 .hero-copy{max-width:560px}
 .hero h1{margin-bottom:30px}
+.hero h1 .kicker{display:block;margin-bottom:22px;font-family:var(--sans);font-size:12px;font-weight:500;line-height:1.4;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
 .hero .lede{margin-bottom:44px}
 .hero-ctas{display:flex;align-items:center;gap:30px;flex-wrap:wrap}
 .hero-small{margin-top:56px;font-size:13px;color:var(--muted-2);letter-spacing:.02em}

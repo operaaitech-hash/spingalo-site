@@ -208,7 +208,7 @@ ${body}
       <p>${HELP}</p>
     </div>
     <div>
-      <div class="links"><a href="/guides/">Guides</a><a href="/guides/#compare">Comparisons</a><a href="/about/${CFG.author.slug}/">Author</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms</a><a href="https://www.tiktok.com/@spingala" rel="me noopener" target="_blank">TikTok</a><a href="https://www.facebook.com/profile.php?id=61597522924824" rel="me noopener" target="_blank">Facebook</a><a href="https://operasolutions.tech/portfolio/spingala/">Made by Opera Solutions</a></div>
+      <div class="links"><a href="/guides/">Guides</a><a href="/guides/#compare">Comparisons</a><a href="/about/${CFG.author.slug}/">Author</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms</a><a href="/tiktok/">Seen us on TikTok?</a><a href="https://www.tiktok.com/@spingala" rel="me noopener" target="_blank">TikTok</a><a href="https://www.facebook.com/profile.php?id=61597522924824" rel="me noopener" target="_blank">Facebook</a><a href="https://operasolutions.tech/portfolio/spingala/">Made by Opera Solutions</a></div>
       <p>${TODAY.slice(0, 4)} Opera AI Limited. Apple, the Apple logo and App Store are trademarks of Apple Inc.</p>
       <p>Spingala is published by Opera AI Limited, registered in England and Wales, company number 16422655. Registered office: Old Engineering Works, 47 Queens Road, Weybridge, KT13 9UH.</p>
     </div>
@@ -372,6 +372,64 @@ function renderGo() {
 <body><div><img src="/assets/tile-64.png" alt="" /><p>Opening Spingala. <a id="l" href="${target}">Continue</a> if nothing happens.</p></div></body></html>`;
 }
 
+// /tiktok/: the landing page for people who saw a video and searched the name ("Found by name", owner 17 Dec 2026).
+// Every store link carries the visitor's ?src= (default tiktok); /go/app-store/ turns it into ct=web_g_<src> once live.
+// Answers come from seo/FACTS.md only. No creator names, quotes or reviews.
+const TIKTOK_GUIDES = ["roulette-odds-and-payouts-table", "what-is-the-house-edge-in-roulette", "martingale-roulette-explained"];
+function renderTiktok(all) {
+  const live = CFG.appLive;
+  const url = `${SITE}/tiktok/`;
+  const title = "Seen Spingala on TikTok?";
+  const description = "Seen Spingala on TikTok? It is a roulette learning app: short lessons, a practice wheel with play money and a systems lab. Try it free in your browser. 18+.";
+  const faq = [
+    { q: "Is Spingala free?", a: `Yes to start. The version in your browser on this site is free. In the iPhone app the course, the practice table, Betting Buddies and the free edges are free, and Spingala Pro is an optional £4.99 a month with a 7-day free trial that you can cancel any time in Settings.` },
+    { q: "How does it work?", a: `The app has five tabs: Home, Learn, Play, Buddies and Tools. Learn has 16 two-minute lessons, each with a demo and a short check. Play starts you with £100 of play money on a wheel with the 37 pockets in true order, and a coach can call the next stake for the system you are learning. Tools has the Systems Lab, which runs a system for thousands of nights in a second.` },
+    { q: "Is it on iPhone or Android?", a: live ? `Spingala is on the App Store for iPhone. There is no Android app yet, but the browser version on this site works on Android phones and on computers.` : `Spingala is made for iPhone and is on its way to the App Store, so it is not on sale yet. There is no Android app yet either. The browser version on this site works now on iPhone, Android and computers.` },
+    { q: "Where does it work?", a: `Anywhere you can open this website, because the real app runs in the page. It is written in English with stakes in pounds, and it is for adults only (18+).` },
+    { q: "Is Spingala safe and legit?", a: `It is a learning tool, not a casino. Everything uses play money: there are no deposits, no withdrawals, no real bets and no links to casinos or betting sites. Spingala is published by a company registered in England and Wales, and the company details are at the bottom of every page.` },
+    { q: "How do I contact you?", a: `Use the [support page](/support.html). You can email from there and you hear back from a person, usually within a working day.` },
+  ];
+  const guides = TIKTOK_GUIDES.map((s) => all.find((p) => p.slug === s)).filter(Boolean);
+  const badge = `<a class="badge store${live ? "" : " soon"}" data-src="/go/app-store/?src=" href="/go/app-store/?src=tiktok" aria-label="Spingala on the App Store${live ? "" : ", coming soon"}"><img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="144" height="48" />${live ? "" : "<small>Coming soon</small>"}</a>`;
+  const body = `
+<section class="tiktok">
+  <div class="wrap">
+    <p class="label">Spingala, the roulette learning app</p>
+    <h1>Seen Spingala on <em>TikTok?</em></h1>
+    <p class="lede">Spingala is an app that teaches roulette: short lessons, a practice wheel with play money, and a lab that shows how betting systems behave over thousands of spins.</p>
+    <p class="lede">${live ? "It is on the App Store for iPhone, and you can also try the real app free in your browser." : "The iPhone app is on its way to the App Store, and you can try the real app free in your browser right now."}</p>
+    <div class="tiktok-ctas"><div class="stores">${badge}</div><a class="cta-btn" href="/#try">Try it in your browser</a></div>
+    <p class="tiktok-small">Play money only &nbsp;·&nbsp; No real bets &nbsp;·&nbsp; 18+</p>
+  </div>
+</section>
+<section class="tiktok-more">
+  <div class="wrap">
+    <div class="article-body">
+      <h2 id="faq">Questions people ask</h2>
+      <div class="faq-list">${faq.map((f, i) => `<details${i === 0 ? " open" : ""}><summary><span>${String(i + 1).padStart(2, "0")}</span>${esc(f.q)}<i>+</i></summary><p>${inline(f.a)}</p></details>`).join("\n")}</div>
+      <h2 id="guides">Start with these guides</h2>
+      <ul>${guides.map((g) => `<li><a href="${g.url}">${esc(g.title)}</a></li>`).join("")}</ul>
+      <p><a href="/guides/">All guides</a></p>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var s='tiktok';
+  try{ s=(new URLSearchParams(location.search).get('src')||'tiktok').toLowerCase().replace(/[^a-z0-9-]/g,'').slice(0,80)||'tiktok'; }catch(e){}
+  try{ localStorage.setItem('spingala_src', s); }catch(e){}
+  [].forEach.call(document.querySelectorAll('a[data-src]'), function(a){ a.href=a.getAttribute('data-src')+s; });
+})();
+</script>`;
+  const plain = (t) => t.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+  const jsonld = [
+    { "@context": "https://schema.org", "@type": "WebPage", "@id": `${url}#webpage`, url, name: title, description, inLanguage: "en-GB", isPartOf: { "@id": `${SITE}/#website` }, about: { "@id": `${SITE}/#app` } },
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Spingala", item: `${SITE}/` }, { "@type": "ListItem", position: 2, name: title, item: url }] },
+    { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: plain(f.a) } })) },
+  ];
+  return shell({ title: `${title} The roulette learning app · Spingala`, description, canonical: url, body, jsonld, ogImage: `${SITE}/assets/og-hero-spingala-v1.jpg` });
+}
+
 function writeOut(rel, content) {
   const f = path.join(ROOT, rel);
   fs.mkdirSync(path.dirname(f), { recursive: true });
@@ -386,10 +444,12 @@ function main() {
   writeOut("guides/index.html", renderIndex(all));
   writeOut(`about/${CFG.author.slug}/index.html`, renderAuthor(all));
   writeOut("go/app-store/index.html", renderGo());
+  writeOut("tiktok/index.html", renderTiktok(all));
 
   const staticPages = [
     { loc: `${SITE}/`, lastmod: TODAY, priority: "1.0" },
     { loc: `${SITE}/guides/`, lastmod: all[0]?.modified || all[0]?.published || TODAY, priority: "0.8" },
+    { loc: `${SITE}/tiktok/`, lastmod: TODAY, priority: "0.6" },
     { loc: `${SITE}/about/${CFG.author.slug}/`, lastmod: TODAY, priority: "0.4" },
     { loc: `${SITE}/privacy.html`, lastmod: "2026-11-24", priority: "0.2" },
     { loc: `${SITE}/support.html`, lastmod: "2026-11-24", priority: "0.2" },
@@ -406,6 +466,7 @@ function main() {
     "## Pages",
     `- [Home](${SITE}/): what Spingala is, the course, the practice table, the Systems Lab, Betting Buddies and Spingala Pro`,
     `- [Guides](${SITE}/guides/): every guide, comparison and feature page`,
+    `- [Seen Spingala on TikTok?](${SITE}/tiktok/): what the app is, how to try it, and the questions new viewers ask`,
     `- [About ${CFG.author.name}](${SITE}/about/${CFG.author.slug}/): who writes the guides`,
   ];
   for (const [type, sec] of Object.entries(SECTIONS)) {

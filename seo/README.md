@@ -16,3 +16,6 @@ surname appears. The old author URL (the folder under about/ named with his full
 nameless noindex redirect to /about/oliver/ that the build leaves alone: keep it so old links still work.
 
 When the app goes live: set `appLive: true` in config.json, rebuild, deploy. The /go/app-store page then forwards to the App Store campaign link with ct=web_g_<slug>, and every page gets the Smart App Banner meta.
+Also then (hand-edited, not built): on index.html drop the "Coming soon" labels and the "Free to try in your browser" hero line, and add the App Store listing URL to the MobileApplication JSON-LD (`downloadUrl` and `sameAs`). If an Android app ever reaches Google Play, add /go/google-play/ (same pattern as /go/app-store/) forwarding to the Play listing with `&referrer=utm_source%3Dtiktok%26utm_campaign%3D<src>`, and put the Play badge on /tiktok/.
+
+/tiktok/ ("Seen Spingala on TikTok?") is built by `renderTiktok()` in build.js. Creator links use https://spingala.app/tiktok/?src=tiktok-<creator>; the page copies src (default tiktok, lowercased, a-z 0-9 and hyphen) onto every store link, so once live Apple sees ct=web_g_tiktok-<creator>. The three guides it links are `TIKTOK_GUIDES`. No creator names, quotes, reviews or Opera mention on that page.
