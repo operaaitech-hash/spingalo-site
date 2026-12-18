@@ -79,7 +79,7 @@ The table below is worked out exactly from the binomial distribution for 100 spi
 
 The expected result in every row is the same £27 down (2.70% of £1,000). The straight-up row looks odd at first: about half of sessions finish ahead, because three hits in 100 spins puts you £80 up. The other half pays for it, and one session in 15 has no hits at all and loses the full £1,000. Spingala's edges library has an entry called "pick your variance on purpose" that walks through this, and the Systems Lab runs red or black, a dozen, a corner, a split or a straight-up for thousands of sessions with your own stake, bankroll and table limit, so you can see the spread rather than take it on trust. The full lab is part of Spingala Pro (£4.99 a month after a 7-day free trial); the course and practice table are free.
 
-Spreading chips across several bets at once does not change the price either. The [James Bond roulette strategy](/guides/james-bond-roulette-strategy/) covers 25 of the 37 numbers with three bets and wins about two spins in three, and it still costs exactly 2.70% of what it stakes.
+Spreading chips across several bets at once does not change the price either. The [James Bond roulette strategy](/guides/james-bond-roulette-strategy/) covers 25 of the 37 numbers with three bets and wins about two spins in three, and it still costs exactly 2.70% of what it stakes. Doubling after losses does not change it either: the [Martingale roulette system](/guides/martingale-roulette-explained/) turns the same 2.70% into many small wins and a rare £1,275 loss from a £5 unit.
 
 ## The honest summary
 

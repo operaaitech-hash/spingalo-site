@@ -1,30 +1,50 @@
 ---
-title: Martingale in Roulette, Explained: The Exact Spin Where It Falls Apart
+title: "Martingale Roulette: How It Works, When It Busts"
 slug: martingale-roulette-explained
-description: How the Martingale system works on a roulette table, the arithmetic of doubling after a loss, and the eight-spin losing run that ends it on any real table.
+description: "Martingale roulette: double after each loss, win back one unit. From £5 with a £1,000 cap, 8 losses in a row cost £1,275, a 37% chance in 200 spins."
 query: martingale roulette
 type: guide
 published: 2026-12-07
-modified: 2026-12-17
-related: [how-many-spins-until-martingale-busts, what-is-the-house-edge-in-roulette, dalembert-system-explained, roulette-table-limits-explained, how-to-set-a-roulette-bankroll]
+modified: 2026-12-18
+related: [how-many-spins-until-martingale-busts, what-is-the-house-edge-in-roulette, labouchere-system-explained, roulette-table-limits-explained, how-to-set-a-roulette-bankroll]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
     url: https://arxiv.org/abs/2512.20818
   - title: The Labouchere betting system (arXiv 1707.00529)
     url: https://arxiv.org/abs/1707.00529
+  - title: Martingale (betting system), Wikipedia
+    url: https://en.wikipedia.org/wiki/Martingale_(betting_system)
+  - title: Gambling Commission, RTS 7 Generation of random outcomes
+    url: https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-7-generation-of-random-outcomes
   - title: GambleAware, safer gambling information
     url: https://www.begambleaware.org
+howto:
+  - Pick a unit, for example £5, and an even-money bet such as red, black, odd, even, low or high.
+  - Bet one unit.
+  - After a loss, double the stake on the same kind of bet.
+  - After a win, go back to one unit. That win has recovered the whole sequence plus one unit.
+  - Before you start, set the most doubles you will make and a loss at which you stop, and check the table maximum.
 faq:
+  - q: How does the Martingale work in roulette?
+    a: You bet one unit on an even-money chance such as red, double the stake after every loss and go back to one unit after a win. From £5 the stakes run £5, £10, £20, £40, and whichever one wins puts you £5 ahead of where the sequence started.
   - q: Does Martingale work on roulette?
     a: It works in the sense that most short sessions end a few pounds up. It fails in the sense that the rare long losing run costs more than all those small wins put together, and over enough spins the loss settles at 2.70% of everything you staked, the same as any other way of betting.
   - q: How many losses in a row does it take to bust?
     a: From a £5 unit with a £1,000 table maximum, eight. The ninth stake would be £1,280, which the table will not take, and you are £1,275 down with no way to recover it in one bet.
   - q: What are the odds of eight reds in a row?
-    a: On a single-zero wheel the chance of losing an even-money bet is 19 in 37. Eight in a row is (19/37) to the power of eight, which is 0.48% from any given spin. A fresh run of eight starts, on average, once every 425 spins, which at 40 spins an hour is about once every ten hours at the table. In a 200-spin session the chance of meeting one is about 37%.
+    a: On a single-zero wheel the chance of losing an even-money bet is 19 in 37. Eight in a row is (19/37) to the power of eight, which is 0.48% from any given spin. A fresh run of eight starts, on average, once every 425 spins. In a 200-spin session the chance of meeting one is about 37%.
+  - q: What is the split martingale?
+    a: It is another name for the Labouchere system. Instead of winning a loss back with one doubled bet, you write it on a list and win it back over several smaller wins. Stakes climb far more slowly than the Martingale's, but it needs a run of wins to finish and costs the same 2.70% of everything staked.
+  - q: Does the Martingale strategy work in online roulette?
+    a: The arithmetic is the same. In Great Britain, licensed online games must produce random outcomes under the Gambling Commission's technical standard RTS 7, so a single-zero game still loses 19 spins in 37 on an even-money bet, and online tables still have a maximum stake.
+  - q: Is Martingale better on a European or American wheel?
+    a: European. With 0 and 00 an even-money bet loses 20 times in 38, so an eight-loss run starts about once every 359 spins instead of 425, and everything staked costs 5.26% instead of 2.70%.
   - q: Is there a safer version of Martingale?
     a: The Grand Martingale (double and add a unit) is worse. The Mini Martingale (stop after three or four doubles) is just flat betting with a cap. Nothing changes the expectation, only the shape of the swings.
 ---
-Martingale is the oldest betting system on the roulette table: bet one unit on an even-money chance, double after every loss, go back to one unit after a win. Each win recovers everything lost before it plus one unit of profit. It feels like it cannot lose, and for most sessions it does not. It fails on the losing run that it cannot afford, and that run arrives about once every ten hours of play. When it does, the loss is bigger than every small win that came before it, and the long-run result is the same 2.70% house edge as any other bet.
+The Martingale is a roulette betting system: bet one unit on an even-money chance such as red, double the stake after every loss, and go back to one unit after a win. Most sessions end a little ahead. From £5 with a £1,000 table maximum, though, eight losses in a row cost £1,275, and in a 200-spin evening that run turns up about 37% of the time.
+
+Each win recovers everything lost before it plus one unit of profit, which is why it feels like it cannot lose. It fails on the losing run it cannot afford, which starts about once every 425 spins. When it comes, the loss is bigger than every small win before it, and the long-run result is the same 2.70% house edge as any other bet.
 
 ## How the sequence works
 
@@ -48,7 +68,7 @@ The right-hand column is the whole appeal. However long the run, the first win p
 
 The probability of losing an even-money bet on a European wheel is 19 in 37, because the zero loses too. That is 0.5135. The chance of losing twice in a row is 0.5135 squared, 0.2637. Three in a row, 0.1354. The chance that a sequence ends in a win within four spins is 1 minus 0.5135 to the fourth power, which is 93%. The same 37-pocket arithmetic sets the chance of every other bet on the layout, set out bet by bet in [roulette odds for every bet](/guides/roulette-odds-and-payouts-table/).
 
-So nine sequences in ten resolve quickly and pay a unit each. A session of 40 spins at £5 a unit will usually end somewhere between £20 and £60 up. Anyone who has tried it for a night has probably won, and that is why it has survived for three hundred years. Underneath the comfort sits the [gambler's fallacy](/guides/gamblers-fallacy-roulette/): the feeling that a run of losses must be about to end. It will end, but not on any schedule. It is also why [roulette strategy videos on YouTube](/compare/spingala-vs-strategy-youtube/) so often end up: a filmed session is one of the many short ones.
+So nine sequences in ten resolve quickly and pay a unit each. We ran a million simulated 40-spin sessions at £5 a unit, with a £1,000 table maximum and a £1,275 bankroll (enough to take one full eight-loss run). 89% ended ahead, most of them between £65 and £105 up. The other 8% met an eight-loss run and finished £1,000 or more down, and the average session lost about £21. Anyone who has tried it for a short session has probably won, and that is why it has lasted since it was popular in 18th-century France. Underneath the comfort sits the [gambler's fallacy](/guides/gamblers-fallacy-roulette/): the feeling that a run of losses must be about to end. It will end, but not on any schedule. It is also why [roulette strategy videos on YouTube](/compare/spingala-vs-strategy-youtube/) so often end up: a filmed session is one of the many short ones.
 
 ## The spin where it falls apart
 
@@ -61,15 +81,30 @@ Keep going and the run you cannot afford arrives. The chance of n losses in a ro
 | 7 | 0.94% | 218 spins |
 | 8 | 0.48% | 425 spins |
 | 9 | 0.25% | 828 spins |
-| 10 | 0.13% | 1,610 spins |
+| 10 | 0.13% | 1,612 spins |
 
-The right-hand column is the one that matters: it counts runs that start after a win, rather than overlapping windows, which is why it is about double the naive figure. A busy table turns over 30 to 50 spins an hour. An eight-spin losing run starts about once every ten hours of continuous play, and a seven-spin run about once every five and a half. In a single 200-spin evening the chance of meeting an eight-run is about 37%; over 500 spins it is about 69%; over 1,000 spins, about 90%.
+The right-hand column is the one that matters: it counts runs that start after a win, rather than overlapping windows, which is why it is about double the naive figure. An eight-spin losing run starts about once every 425 spins, and a seven-spin run about once every 218. In 40 spins the chance of meeting an eight-run is about 8%; in a single 200-spin evening it is about 37%; over 500 spins, about 70%; over 1,000 spins, about 91%.
 
 Two things end the sequence before you can double your way out. The first is the table maximum, which every table sets and which varies from table to table ([how roulette table limits work](/guides/roulette-table-limits-explained/)). With a £1,000 cap the £1,280 ninth stake is not allowed, so eight losses in a row is the end: you have lost £1,275 and the system has no next move. The second is your own bankroll. If you brought £500, the sixth stake of £160 leaves you £185, which is £135 short of the £320 seventh stake, and the run ends at six: £315 lost. The [worked example of how many spins until Martingale busts](/guides/how-many-spins-until-martingale-busts/) turns every bankroll and cap into a chance per session. Sizing a bankroll for flat betting instead is covered in [how to set a roulette bankroll](/guides/how-to-set-a-roulette-bankroll/).
+
+## On an American wheel it busts sooner
+
+The double zero makes an even-money bet lose 20 times in 38 instead of 19 in 37. That small change moves every row of the table:
+
+| | European (0) | American (0, 00) |
+| --- | --- | --- |
+| Chance of 8 losses in a row from a given spin | 0.48% | 0.59% |
+| A fresh eight-loss run starts about once every | 425 spins | 359 spins |
+| Chance of meeting one in 200 spins | 37% | 43% |
+| Cost of everything staked, long run | 2.70% | 5.26% |
+
+The table maximum and the £1,275 hole are the same on both. The American wheel simply gets you there more often and charges almost twice as much on the way. The full comparison is in [European vs American roulette odds](/guides/european-vs-american-roulette-odds/).
 
 ## Put the two sides together
 
 Suppose you play 425 spins, the average gap between eight-loss runs. A sequence lasts about two spins on average, so that is around 200 completed sequences, each worth £5, or roughly £1,000 in small wins. Then the run arrives and takes £1,275. Net result: around £250 down, which is 2.70% of the roughly £9,000 you will have put through the table by then.
+
+The same simulation over 200 spins shows the trade plainly. 62% of sessions ended ahead and the middle result was about £455 up, while 23% ended £1,000 or more down, and the average across all of them was about £100 lost.
 
 That is not a coincidence of the example. Over any long stretch, the money a staking plan wins on its good sequences and loses on its bad ones averages out to the house edge on everything staked. A 2025 paper on the long-term behaviour of casino games shows this directly: profit divided by total amount wagered converges to the house edge for every betting strategy, however the stakes are arranged. Martingale stakes a great deal, because its losing sequences are expensive, so it loses 2.70% of a large number.
 

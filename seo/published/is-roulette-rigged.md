@@ -59,7 +59,7 @@ The catch is scale. Telling a pocket that comes up 1 time in 34 from one that co
 
 ## Why losing streaks are not evidence
 
-Ten losses in a row on red has a 0.13% chance from any spin, and a fresh run of ten starts about once every 1,600 spins. Twenty tables at 40 spins an hour for eight hours is 6,400 spins, so a casino of that size would expect around four such runs on red alone in a night. Thirty spins without your number coming up is routine: the chance of 30 misses on a straight-up bet is (36/37) to the power 30, about 44%. These feel as though the wheel is against you. They are what a fair wheel does. The [gambler's fallacy guide](/guides/gamblers-fallacy-roulette/) covers the mirror image, the feeling that a win is owed.
+Ten losses in a row on red has a 0.13% chance from any spin, and a fresh run of ten starts about once every 1,600 spins. Twenty tables at 40 spins an hour for eight hours is 6,400 spins, so a casino of that size would expect around four such runs on red alone in a night. Thirty spins without your number coming up is routine: the chance of 30 misses on a straight-up bet is (36/37) to the power 30, about 44%. These feel as though the wheel is against you. They are what a fair wheel does, and they are what ends the [Martingale roulette system](/guides/martingale-roulette-explained/): from a £5 unit with a £1,000 table maximum, eight even-money losses in a row cost £1,275, and a run that long starts about once every 425 spins. The [gambler's fallacy guide](/guides/gamblers-fallacy-roulette/) covers the mirror image, the feeling that a win is owed.
 
 ## Live-dealer roulette
 

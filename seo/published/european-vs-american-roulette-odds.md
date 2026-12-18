@@ -64,7 +64,7 @@ Multiply the edge by the money that goes through the table.
 | 100 spins at £10 | £27.00 | £52.60 |
 | 100 spins at £25 | £67.50 | £131.50 |
 
-These are averages, and no session lands on the average. But the swings on the two wheels are almost identical, so you are paying twice as much for the same ride.
+These are averages, and no session lands on the average. But the swings on the two wheels are almost identical, so you are paying twice as much for the same ride. Staking systems feel the extra pocket too: a player using the [Martingale roulette system](/guides/martingale-roulette-explained/) meets an eight-loss run about once every 359 spins on an American wheel, against once every 425 on a European one.
 
 ## The five-number bet
 
