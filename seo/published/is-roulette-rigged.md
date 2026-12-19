@@ -55,7 +55,7 @@ If you play online, the licence check is the protection that matters.
 
 A physical wheel can be unfair without anyone intending it. Pocket dividers wear, a wheel can sit slightly off level, and some numbers then come up more often than 1 in 37. This is the documented way a physical wheel can be beaten, and it is the subject of two papers in the sources. Small and Tse, writing in the journal Chaos in 2012, modelled a real European wheel and reported an expected return of at least 18% from physics-based prediction using a simple count of rotations, against minus 2.7% for a random bet, and found that even a slight tilt of the table produces a pronounced bias. A 2020 statistics paper by Mardia and Sriram uses logged roulette spins, from online and casino wheels, to test whether the results are uniform, that is, unbiased.
 
-The catch is scale. Telling a pocket that comes up 1 time in 34 from one that comes up 1 in 37 takes thousands of recorded spins of the same wheel, far more than a player sees in a night. Online wheels driven by a random number generator have no physical parts to wear, so this kind of bias does not apply to them.
+The catch is scale. Telling a pocket that comes up 1 time in 34 from one that comes up 1 in 37 takes thousands of recorded spins of the same wheel, far more than a player sees in a night. The one widely reported exception, [Niko Tosa's £1.3 million at the Ritz in 2004](/guides/niko-tosa-roulette-strategy/), came from watching the ball on a single old wheel, which the casino then replaced. Online wheels driven by a random number generator have no physical parts to wear, so this kind of bias does not apply to them.
 
 ## Why losing streaks are not evidence
 

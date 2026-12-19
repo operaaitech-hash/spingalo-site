@@ -48,6 +48,8 @@ The same mistake runs the other way. "Hot" numbers (the ones on the display boar
 
 There is one real exception, and it is the subject of two papers in the sources. A physical wheel that is worn or tilted can genuinely favour some pockets, and then the recent history does carry information, because it is evidence of the bias. The 2016 paper models a wheel whose pockets come up with slightly unequal chances and finds the critical amount of unevenness above which betting on recently drawn numbers has a positive expectation, along with an estimate of the starting capital needed; the 2020 paper develops statistical tests for uniformity, that is for an unbiased wheel, and applies them to roulette spin data. The catch is sample size: distinguishing a pocket that comes up 1 time in 34 from one that comes up 1 in 37 takes thousands of spins of the same wheel, not a display board showing the last twenty. Spingala's bias tracker runs this kind of check on spins you log, a chi-square test across the pockets and a z-test on sectors, and tells you whether the results look biased or are just noise. With a short log the honest answer is nearly always that there is not enough evidence either way.
 
+The best-known player to beat a wheel did not use the board at all. [Niko Tosa's roulette strategy](/guides/niko-tosa-roulette-strategy/) at the Ritz in 2004 was to watch the spin in front of him on one flawed wheel, the opposite of reading the past.
+
 Online roulette has no such exception. A random number generator has no wear and no tilt. Hot and cold numbers on an online board are pure fallacy.
 
 ## How the fallacy costs money
