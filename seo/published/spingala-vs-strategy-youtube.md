@@ -5,7 +5,7 @@ description: What roulette strategy channels get right and wrong, why their sess
 query: roulette strategy youtube
 type: comparison
 published: 2026-12-09
-modified: 2026-12-09
+modified: 2026-12-20
 related: [martingale-roulette-explained, gamblers-fallacy-roulette, systems-lab, spingala-vs-paid-roulette-systems, is-roulette-rigged]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
@@ -34,13 +34,13 @@ No roulette strategy on YouTube wins in the long run, however good the session o
 
 **The long run.** A 2025 paper in the sources shows that for any staking strategy, profit divided by total staked converges to the [house edge](/guides/what-is-the-house-edge-in-roulette/). A video is one sample from a distribution whose average is a loss. Drawing confidence from one good sample is a close cousin of the gambler's fallacy.
 
-**Who pays.** If a channel carries casino sign-up links or bonus codes, it earns when you join, whatever happens to you at the table. That does not make the session fake, but it is worth knowing who gains from the video.
+**Who pays.** If a channel carries casino sign-up links or bonus codes, it earns when you join, whatever happens to you at the table. That does not make the session fake, but it is worth knowing who gains from the video. Casino-sponsored livestreams are the extreme case, where the stake may not even be the streamer's own money: see [what Drake's roulette strategy really costs](/guides/drake-roulette-strategy/).
 
 ## What Spingala does instead
 
 The [Systems Lab](/features/systems-lab/) is the thousands of videos no one films. Set the system, the unit, the bankroll and the table limit from the video you just watched, run it, and look at the histogram: the share of sessions that end up, the share that end bust, and the single worst night. Then look at the mean, which drifts to 2.70% of everything staked however the sessions are arranged. The [practice table](/features/practice-table-and-coach/) lets you run the same system with play money and the coach calling each stake, and the [Learn tab](/features/learn-course/) has the two-minute lesson on why the long run looks the way it does.
 
-The limits, plainly: the lab runs a fixed set of eight systems, not a system of your own invention. Flat betting and Martingale are free in the lab; the other six are part of Spingala Pro, at £4.99 a month after a 7-day free trial. Spingala is not on the App Store yet, so for now the app runs in your browser on the home page. It is play money only, for adults 18 and over.
+The limits, plainly: the lab runs a fixed set of nine systems, not a system of your own invention. Flat betting and Martingale are free in the lab; the other seven are part of Spingala Pro, at £4.99 a month after a 7-day free trial. Spingala is not on the App Store yet, so for now the app runs in your browser on the home page. It is play money only, for adults 18 and over.
 
 ## A fair way to use both
 

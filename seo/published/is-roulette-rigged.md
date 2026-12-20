@@ -49,7 +49,7 @@ Sites that operate without a licence, often from outside any regulator's reach, 
 - Bonuses with wagering terms that make a withdrawal practically impossible.
 - Payouts that differ from the standard table: 35 to 1 on a number, 1 to 1 on red. A table that pays "35 for 1" is paying 34 to 1, and that changes the price. The [odds and payouts table](/guides/roulette-odds-and-payouts-table/) has the standard figures to check against.
 
-If you play online, the licence check is the protection that matters.
+If you play online, the licence check is the protection that matters. That goes for sites seen on celebrity streams too: Stake, the casino behind [Drake's roulette streams](/guides/drake-roulette-strategy/), closed its licensed British site in March 2025, the Gambling Commission said.
 
 ## Biased wheels: the real thing
 
