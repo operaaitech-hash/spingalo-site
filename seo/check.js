@@ -13,7 +13,7 @@ for (const d of dirs) for (const f of fs.readdirSync(d).filter((f) => f.endsWith
 }
 const slugs = new Set(pages.map((p) => p.data.slug));
 const urlOf = (p) => `/${SECTIONS[p.data.type].dir}/${p.data.slug}/`;
-const urls = new Set(pages.map(urlOf).concat(["/", "/guides/", "/privacy.html", "/terms.html", "/support.html", "/#try", "/#learn", "/#pro"]));
+const urls = new Set(pages.map(urlOf).concat(["/", "/guides/", "/privacy.html", "/terms.html", "/support.html", "/#try", "/#learn", "/#pro", "/app/play"]));
 let errors = 0;
 for (const p of pages) {
   const e = [];

@@ -225,7 +225,7 @@ const prettyDate = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB",
 const ctaHref = (slug) => (CFG.appLive ? `/go/app-store/?src=${slug}` : `/go/app-store/?src=${slug}`);
 
 function dropDeadLinks(html, all) {
-  const known = new Set(all.map((q) => q.url).concat(["/", "/guides/", "/privacy.html", "/terms.html", `/about/${CFG.author.slug}/`]));
+  const known = new Set(all.map((q) => q.url).concat(["/", "/guides/", "/privacy.html", "/terms.html", `/about/${CFG.author.slug}/`, "/app/play"]));
   return html.replace(/<a href="(\/[^"]*)">([^<]*)<\/a>/g, (m, href, text) => (known.has(href.replace(/#.*$/, "")) ? m : text));
 }
 
@@ -399,6 +399,7 @@ function renderTiktok(all) {
     <p class="lede">Spingala is an app that teaches roulette: short lessons, a practice wheel with play money, and a lab that shows how betting systems behave over thousands of spins.</p>
     <p class="lede">${live ? "It is on the App Store for iPhone, and you can also try the real app free in your browser." : "The iPhone app is on its way to the App Store, and you can try the real app free in your browser right now."}</p>
     <div class="tiktok-ctas"><div class="stores">${badge}</div><a class="cta-btn" href="/#try">Try it in your browser</a></div>
+    <p class="tiktok-full"><a href="/app/play">Open the Spingala practice table full screen</a></p>
     <p class="tiktok-small">Play money only &nbsp;·&nbsp; No real bets &nbsp;·&nbsp; 18+</p>
   </div>
 </section>
@@ -430,6 +431,50 @@ function renderTiktok(all) {
   return shell({ title: `${title} The roulette learning app · Spingala`, description, canonical: url, body, jsonld, ogImage: `${SITE}/assets/og-hero-spingala-v1.jpg` });
 }
 
+// The embedded app (/app/, an Expo web export copied in by hand) ships with no <title>, description or
+// canonical, so Google writes its own snippet when it shows /app/play. Stamp brand-first head tags into
+// each exported page on every build, so they survive a re-export. Not in the sitemap: the home page is
+// the page we want found; these are the iframe's screens.
+const APP_HEAD = {
+  "play.html": { path: "/app/play", title: "Spingala app: free roulette practice table in your browser", description: "Spingala's practice table: £100 of play money, a European single-zero wheel and a coach for eight betting systems. Free in your browser. 18+." },
+  "index.html": { path: "/app/", title: "Spingala app: learn roulette, free in your browser", description: "Spingala is a roulette learning app: plain-English lessons, a practice table with play money and a lab for betting systems. Free in your browser. 18+." },
+  "learn.html": { path: "/app/learn", title: "Spingala app: 16 two-minute roulette lessons", description: "Spingala's roulette course: 16 two-minute lessons, 7 on the basics and 9 on betting systems, each with a demo and a short check. Try it in your browser. 18+." },
+  "lab.html": { path: "/app/lab", title: "Spingala app: Systems Lab, test a betting system", description: "Spingala's Systems Lab runs a betting system for thousands of sessions and shows how often it hits its target or busts. Flat and Martingale are free. 18+." },
+  "planner.html": { path: "/app/planner", title: "Spingala app: roulette session planner", description: "Spingala's session planner: what a roulette session costs per hour, stop-loss and stop-win sizing and what a bonus is worth. Try it in your browser. 18+." },
+  "edges.html": { path: "/app/edges", title: "Spingala app: the roulette edges library", description: "Spingala's edges library rates 34 claimed roulette edges from 0 to 5, from wheel bias to prediction apps, and says which are real. 12 are free. 18+." },
+  "buddies.html": { path: "/app/buddies", title: "Spingala app: Betting Buddies, play money with friends", description: "Spingala's Betting Buddies: join a play-money roulette table with a six-letter code, chat while you play, no accounts. Free in your browser. 18+." },
+  "tools.html": { path: "/app/tools", title: "Spingala app: roulette tools, lab, planner and tracker", description: "Spingala's roulette tools: the Systems Lab, the session planner, the edges library and a wheel-bias tracker, in one place. Try them in your browser. 18+." },
+  "tracker.html": { path: "/app/tracker", title: "Spingala app: roulette wheel-bias tracker", description: "Spingala's bias tracker: log real roulette spins and a chi-square test says whether the results look biased or are just noise. In your browser. 18+." },
+};
+// Paywall, onboarding, Expo's route list and duplicate route files: keep them out of the index.
+const APP_NOINDEX = ["_sitemap.html", "+not-found.html", "subscribe.html", "welcome.html"];
+function tagAppShell() {
+  const dir = path.join(ROOT, "app");
+  if (!fs.existsSync(dir)) return 0;
+  let n = 0;
+  const files = fs.readdirSync(dir).filter((x) => x.endsWith(".html"));
+  for (const sub of ["(tabs)", "edge", "lesson"]) {
+    const d = path.join(dir, sub);
+    if (fs.existsSync(d)) for (const x of fs.readdirSync(d).filter((y) => y.endsWith(".html"))) { files.push(`${sub}/${x}`); APP_NOINDEX.push(`${sub}/${x}`); }
+  }
+  for (const f of files) {
+    const file = path.join(dir, f);
+    let html = fs.readFileSync(file, "utf8").replace(/<!--spingala-head-->[\s\S]*?<!--\/spingala-head-->/, "");
+    let tags = "";
+    if (APP_HEAD[f]) {
+      const m = APP_HEAD[f];
+      tags = `<title>${esc(m.title)}</title><meta name="description" content="${esc(m.description)}"/><link rel="canonical" href="${SITE}${m.path}"/><meta property="og:title" content="${esc(m.title)}"/><meta property="og:description" content="${esc(m.description)}"/><meta property="og:url" content="${SITE}${m.path}"/><meta property="og:site_name" content="Spingala"/><meta property="og:image" content="${SITE}/assets/tile-512.png"/>`;
+    } else if (APP_NOINDEX.includes(f)) {
+      tags = `<meta name="robots" content="noindex"/>`;
+    } else continue;
+    html = html.replace(/<meta charSet="utf-8"\/>/, (m) => `${m}<!--spingala-head-->${tags}<!--/spingala-head-->`);
+    if (!html.includes("<!--spingala-head-->")) { console.error(`app head: no charset meta in app/${f}`); process.exit(1); }
+    fs.writeFileSync(file, html);
+    n++;
+  }
+  return n;
+}
+
 function writeOut(rel, content) {
   const f = path.join(ROOT, rel);
   fs.mkdirSync(path.dirname(f), { recursive: true });
@@ -445,6 +490,7 @@ function main() {
   writeOut(`about/${CFG.author.slug}/index.html`, renderAuthor(all));
   writeOut("go/app-store/index.html", renderGo());
   writeOut("tiktok/index.html", renderTiktok(all));
+  const appTagged = tagAppShell();
 
   const staticPages = [
     { loc: `${SITE}/`, lastmod: TODAY, priority: "1.0" },
@@ -487,7 +533,7 @@ function main() {
   } };
   scan(ROOT);
   if (hits.length) { console.error(`surname found in built output:\n${hits.join("\n")}`); process.exit(1); }
-  console.log(`built ${all.length} pages, sitemap (${urls.length} urls), llms.txt`);
+  console.log(`built ${all.length} pages, sitemap (${urls.length} urls), llms.txt, app head tags on ${appTagged} files`);
 }
 if (require.main === module) main();
 module.exports = { parseFrontmatter, markdown, SECTIONS };
