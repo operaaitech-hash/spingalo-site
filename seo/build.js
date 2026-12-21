@@ -386,7 +386,7 @@ function renderTiktok(all) {
     { q: "How does it work?", a: `The app has five tabs: Home, Learn, Play, Buddies and Tools. Learn has 16 two-minute lessons, each with a demo and a short check. Play starts you with £100 of play money on a wheel with the 37 pockets in true order, and a coach can call the next stake for the system you are learning. Tools has the Systems Lab, which runs a system for thousands of nights in a second.` },
     { q: "Is it on iPhone or Android?", a: live ? `Spingala is on the App Store for iPhone. There is no Android app yet, but the browser version on this site works on Android phones and on computers.` : `Spingala is made for iPhone and is on its way to the App Store, so it is not on sale yet. There is no Android app yet either. The browser version on this site works now on iPhone, Android and computers.` },
     { q: "Where does it work?", a: `Anywhere you can open this website, because the real app runs in the page. It is written in English with stakes in pounds, and it is for adults only (18+).` },
-    { q: "Is Spingala safe and legit?", a: `It is a learning tool, not a casino. Everything uses play money: there are no deposits, no withdrawals, no real bets and no links to casinos or betting sites. Spingala is published by a company registered in England and Wales, and the company details are at the bottom of every page.` },
+    { q: "Is Spingala safe and legit?", a: `It is a learning tool, not a casino. Everything uses play money: there are no deposits, no withdrawals, no real bets and no links to casinos or betting sites. Spingala is published by a company registered in England and Wales, and the company details are at the bottom of every page. The [Spingala privacy policy](/privacy.html) sets out what the app stores: your progress stays on your phone, and there is no tracking, no advertising and no account to create.` },
     { q: "How do I contact you?", a: `Use the [support page](/support.html). You can email from there and you hear back from a person, usually within a working day.` },
   ];
   const guides = TIKTOK_GUIDES.map((s) => all.find((p) => p.slug === s)).filter(Boolean);
@@ -497,9 +497,9 @@ function main() {
     { loc: `${SITE}/guides/`, lastmod: all[0]?.modified || all[0]?.published || TODAY, priority: "0.8" },
     { loc: `${SITE}/tiktok/`, lastmod: TODAY, priority: "0.6" },
     { loc: `${SITE}/about/${CFG.author.slug}/`, lastmod: TODAY, priority: "0.4" },
-    { loc: `${SITE}/privacy.html`, lastmod: "2026-11-24", priority: "0.2" },
-    { loc: `${SITE}/support.html`, lastmod: "2026-11-24", priority: "0.2" },
-    { loc: `${SITE}/terms.html`, lastmod: "2026-11-25", priority: "0.2" },
+    { loc: `${SITE}/privacy.html`, lastmod: "2026-12-21", priority: "0.2" },
+    { loc: `${SITE}/support.html`, lastmod: "2026-12-21", priority: "0.2" },
+    { loc: `${SITE}/terms.html`, lastmod: "2026-12-21", priority: "0.2" },
   ];
   const urls = staticPages.concat(all.map((p) => ({ loc: p.abs, lastmod: p.modified || p.published, priority: "0.7" })));
   writeOut("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod><priority>${u.priority}</priority></url>`).join("\n")}\n</urlset>\n`);

@@ -5,7 +5,7 @@ description: "Martingale roulette: double after each loss, win back one unit. Fr
 query: martingale roulette
 type: guide
 published: 2026-12-07
-modified: 2026-12-18
+modified: 2026-12-21
 related: [how-many-spins-until-martingale-busts, what-is-the-house-edge-in-roulette, labouchere-system-explained, roulette-table-limits-explained, how-to-set-a-roulette-bankroll]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
@@ -121,6 +121,8 @@ The Grand Martingale doubles and adds a unit after each loss, so the win on each
 The split martingale is not a Martingale at all in the doubling sense. It is another name for the [Labouchere system](/guides/labouchere-system-explained/): instead of winning a loss back with one doubled bet, you add it to a list and win it back in pieces over several smaller wins. From the 1, 2, 3, 4 list at £5 a unit, eight losses in a row leave you £340 down with a next stake of £65, where the Martingale is £1,275 down and facing a refused £1,280. The price is that it needs a run of wins to finish, and it costs the same 2.70% of everything staked.
 
 The Reverse Martingale, better known as [Paroli](/guides/paroli-system-explained/), doubles after wins instead and resets after a loss or a set number of wins. The risk profile is the opposite: many small losses, occasional bigger wins, same expectation.
+
+Oscar's Grind is the slow alternative people reach for after a Martingale crash: the stake stays level after a loss and rises one unit after a win, for one unit of profit a series. After ten straight losses from £5 its stake is still £5. It has its own way of emptying a bankroll, which [how Oscar's Grind works and how often it busts](/guides/oscars-grind-roulette-system/) sets out.
 
 The Mini Martingale stops after three or four doubles and accepts the loss. That caps the damage at £75 from a £5 unit, which is sensible, but it means a run of four losses costs £75 against sequences that win £5, and four losses in a row happen about 7% of the time. It is flat betting with a different rhythm. If the doubling itself is the problem, the [Fibonacci roulette system](/guides/fibonacci-roulette-system/) climbs far more slowly, at the price of needing several wins to clear a losing run.
 

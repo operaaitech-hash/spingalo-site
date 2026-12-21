@@ -5,7 +5,7 @@ description: What the Learn tab teaches: seven lessons on the game and nine on b
 query: learn roulette app
 type: feature
 published: 2026-12-07
-modified: 2026-12-07
+modified: 2026-12-21
 related: [systems-lab, practice-table-and-coach, what-is-the-house-edge-in-roulette, martingale-roulette-explained, roulette-odds-and-payouts-table]
 faq:
   - q: How long does the course take?
@@ -29,13 +29,13 @@ The Learn tab is a short course in roulette that assumes nothing and leaves noth
 
 ## The systems, nine lessons
 
-Flat betting, Martingale, Paroli, d'Alembert, Fibonacci, Labouchere, 1-3-2-6, [James Bond](/guides/james-bond-roulette-strategy/) and Oscar's Grind. Each lesson shows the rule, walks a short run of spins so you see the stakes move, and ends with the honest line on what it changes. Every system lesson is also the "lesson" button on the [practice table's coach](/features/practice-table-and-coach/), so when the coach tells you the next Martingale stake you can tap through to why. If you are choosing between a course like this and a plain practice wheel, [Spingala vs roulette simulator apps](/compare/spingala-vs-roulette-simulator-apps/) compares them.
+Flat betting, Martingale, Paroli, d'Alembert, Fibonacci, Labouchere, 1-3-2-6, [James Bond](/guides/james-bond-roulette-strategy/) and [Oscar's Grind](/guides/oscars-grind-roulette-system/). Each lesson shows the rule, walks a short run of spins so you see the stakes move, and ends with the honest line on what it changes. Every system lesson is also the "lesson" button on the [practice table's coach](/features/practice-table-and-coach/), so when the coach tells you the next Martingale stake you can tap through to why. If you are choosing between a course like this and a plain practice wheel, [Spingala vs roulette simulator apps](/compare/spingala-vs-roulette-simulator-apps/) compares them.
 
 ## How a lesson works
 
 A lesson is a sequence of short cards: a heading, a few sentences, and where it helps, a demo. The demo for payouts lets you drop a chip on a bet and see the return. The demo for Martingale runs a losing streak and shows the stake double. At the end there is a check of two or three questions. Get one wrong and it tells you why, rather than just marking it.
 
-Progress is saved, and badges mark the basics and the systems track when you finish them. A separate myths screen takes eight common claims, from "black is due after eight reds" to "an AI could crack it", and gives each one its answer. The first of those is the [gambler's fallacy](/guides/gamblers-fallacy-roulette/), the most common wrong thought at any roulette table.
+Progress is saved on your own device and nowhere else, as the [Spingala privacy policy](/privacy.html) sets out, and badges mark the basics and the systems track when you finish them. A separate myths screen takes eight common claims, from "black is due after eight reds" to "an AI could crack it", and gives each one its answer. The first of those is the [gambler's fallacy](/guides/gamblers-fallacy-roulette/), the most common wrong thought at any roulette table.
 
 ## What the course will not do
 

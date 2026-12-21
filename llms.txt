@@ -9,6 +9,7 @@
 - [About Oliver](https://spingala.app/about/oliver/): who writes the guides
 
 ## Guides
+- [Oscar's Grind Roulette System: How It Works, When It Busts](https://spingala.app/guides/oscars-grind-roulette-system/): Oscar's Grind: same stake after a loss, one unit more after a win, one unit of profit a series. At £5 from £500, 30% of 200-spin sessions go bust.
 - [Drake's Roulette Strategy: What He Bets and What It Costs](https://spingala.app/guides/drake-roulette-strategy/): Drake's roulette strategy is a stack of inside bets around 11. It covers 9 numbers, loses on the other 28 and costs 2.70% a spin like any other bet.
 - [Niko Tosa's Roulette Strategy: How He Beat the Ritz](https://spingala.app/guides/niko-tosa-roulette-strategy/): Niko Tosa won about £1.3m at the Ritz in 2004 by reading the ball on one flawed wheel, not with a betting system. What he did, and why it can't be copied.
 - [What Is the James Bond Roulette Strategy? The £200 Spread, Every Outcome, and Its Real Odds](https://spingala.app/guides/james-bond-roulette-strategy/): The James Bond roulette strategy is £140 on high, £50 on the 13 to 18 line and £10 on zero. Every outcome worked through, session odds, and why it still costs 2.70%.

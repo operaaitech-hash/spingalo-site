@@ -5,7 +5,7 @@ description: How Spingala's practice table works: £100 of play money, chips pla
 query: roulette practice app
 type: feature
 published: 2026-12-09
-modified: 2026-12-09
+modified: 2026-12-21
 related: [learn-course, systems-lab, roulette-odds-and-payouts-table, martingale-roulette-explained, betting-buddies]
 faq:
   - q: Is the practice table real money?
@@ -35,7 +35,7 @@ Pick a system and the coach announces the stake for the next spin:
 | [Paroli](/guides/paroli-system-explained/) | Low | Double after a win, reset after three wins or any loss |
 | 1-3-2-6 | Low | Bet 1, 3, 2 then 6 units, moving on only after a win |
 | [d'Alembert](/guides/dalembert-system-explained/) | Medium | One unit up after a loss, one down after a win |
-| Oscar's Grind | Medium | Aim for one unit of profit per round |
+| [Oscar's Grind](/guides/oscars-grind-roulette-system/) | Medium | Aim for one unit of profit per round |
 | Fibonacci | High | Stakes follow 1, 1, 2, 3, 5, 8; two steps back after a win |
 | [Labouchere](/guides/labouchere-system-explained/) | High | Cross numbers off a list as you win |
 | Martingale | Very high | Double after every loss |

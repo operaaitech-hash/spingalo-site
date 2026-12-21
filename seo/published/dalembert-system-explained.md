@@ -5,7 +5,7 @@ description: How the d'Alembert system works on even-money roulette bets, a ten-
 query: how does the d'alembert system work
 type: guide
 published: 2026-12-13
-modified: 2026-12-16
+modified: 2026-12-21
 related: [martingale-roulette-explained, fibonacci-roulette-system, paroli-system-explained, how-to-set-a-roulette-bankroll, systems-lab]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
@@ -114,6 +114,7 @@ The chance of ten straight losses on an even-money bet is 0.13%, so the last col
 ## Variants
 
 - **Contra d'Alembert.** Raise after a win, lower after a loss. Rides streaks, gives back on reversals. Same long-run cost.
+- **Oscar's Grind.** A close cousin: hold the stake after a loss, raise it one unit after a win, and stop each series at one unit of profit. The [Oscar's Grind guide](/guides/oscars-grind-roulette-system/) has the rule and the bust rates.
 - **Fractional steps.** Half-unit steps instead of whole units, for a flatter ride still.
 - **With a cap.** Stop raising at, say, six units, or end the session when the stake reaches it. The formula shows why this helps: capping d caps the penalty. It is the honest way to play it if you play it at all, and it pairs naturally with a stop-loss from a [bankroll plan](/guides/how-to-set-a-roulette-bankroll/).
 

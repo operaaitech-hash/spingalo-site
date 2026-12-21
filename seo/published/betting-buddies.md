@@ -5,7 +5,7 @@ description: How Betting Buddies works: share a code, chat while you play on the
 query: play roulette with friends app
 type: feature
 published: 2026-12-10
-modified: 2026-12-10
+modified: 2026-12-21
 related: [practice-table-and-coach, learn-course, systems-lab, gamblers-fallacy-roulette, spingala-vs-roulette-simulator-apps]
 faq:
   - q: Do we need accounts?
@@ -30,7 +30,7 @@ Most people learn roulette from a friend who thinks they have a system. Buddies 
 
 ## Table rules
 
-The rules are in the [terms](/terms.html). Tap the three dots next to any message to report it or block the person who sent it. A reported message is hidden for everyone straight away and reviewed within 24 hours, and blocking hides that person from you at every table.
+The rules are in the [terms](/terms.html), and the [Spingala privacy policy](/privacy.html) says exactly what a table stores: the messages you send, the plans you share, your table code and a random install ID, and nothing else from the app. Tap the three dots next to any message to report it or block the person who sent it. A reported message is hidden for everyone straight away and reviewed within 24 hours, and blocking hides that person from you at every table.
 
 ## What it is not
 
