@@ -233,6 +233,12 @@ function dropDeadLinks(html, all) {
   return html.replace(/<a href="(\/[^"]*)">([^<]*)<\/a>/g, (m, href, text) => (known.has(href.replace(/#.*$/, "")) ? m : text));
 }
 
+// Google Play: live since 22 Dec 2026 (com.spingala.app, UK). Every Play badge goes through /go/google-play/,
+// which forwards to the listing with a referrer carrying the ?src= (utm_campaign) so Play Console can split installs.
+const PLAY_ID = "com.spingala.app";
+const PLAY_URL = `https://play.google.com/store/apps/details?id=${PLAY_ID}`;
+const playBadge = (href, dataSrc) => `<a class="badge store" href="${href}"${dataSrc ? ` data-src="${dataSrc}"` : ""} aria-label="Get Spingala on Google Play"><img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="161" height="48" /></a>`;
+
 // Next step (owner, 21 Dec 2026): one short line and one button row straight after the opening answer on
 // every guide, comparison and feature page. Same store badges and links as the home page; while the app is
 // not on the App Store the row also carries the browser try button, since that is the action that works today.
@@ -241,10 +247,10 @@ function nextStep(slug) {
   const live = CFG.appLive;
   const href = `/go/app-store/?src=${slug}-top`;
   const apple = `<a class="badge store${live ? "" : " soon"}" href="${href}" aria-label="Spingala on the App Store${live ? "" : ", coming soon"}"><img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="144" height="48" />${live ? "" : "<small>Coming soon</small>"}</a>`;
-  const play = `<span class="badge store soon" aria-label="Spingala on Google Play, coming soon"><img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="161" height="48" /><small>Coming soon</small></span>`;
+  const play = playBadge(`/go/google-play/?src=${slug}-top`);
   const line = live
-    ? "Try it on a wheel with play money: Spingala is free on iPhone."
-    : "Try it on a wheel with play money: Spingala's practice table runs free in your browser now, and the iPhone app is on its way.";
+    ? "Try it on a wheel with play money: Spingala is free on iPhone and Android."
+    : "Try it on a wheel with play money: Spingala is free on Android now, the iPhone app is on its way, and the practice table runs free in your browser.";
   return `<div class="next-step"><p>${line}</p><div class="next-step-row"><div class="stores">${apple}${play}</div>${live ? "" : `<a class="cta-btn" href="${href}">${esc(CFG.ctaLabel)}</a>`}</div></div>`;
 }
 
@@ -395,6 +401,26 @@ ${GO_TAG}
 </body></html>`;
 }
 
+function renderGoPlay() {
+  return `<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Opening Spingala</title><meta name="robots" content="noindex, nofollow" /><meta name="theme-color" content="#050F0B" />
+<link rel="icon" type="image/png" href="/assets/favicon.png" />
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#050F0B;color:#F3EEE2;font-family:Inter,system-ui,sans-serif;text-align:center}a{color:#D4AA52}img{width:56px;display:block;margin:0 auto 16px;border-radius:12px}</style>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search), src=(q.get('src')||'direct').replace(/[^a-z0-9-]/gi,'').slice(0,80);
+  var url=${JSON.stringify(PLAY_URL)} + '&referrer=' + encodeURIComponent('utm_source=spingala.app&utm_medium=web&utm_campaign=' + src);
+  try{ localStorage.setItem('spingala_src', src); }catch(e){}
+  document.addEventListener('DOMContentLoaded',function(){ var a=document.getElementById('l'); if(a) a.href=url; });
+  setTimeout(function(){ location.replace(url); }, 60);
+})();
+</script></head>
+<body><div><img src="/assets/tile-64.png" alt="" /><p>Opening Spingala. <a id="l" href="${PLAY_URL}">Continue</a> if nothing happens.</p></div>
+${GO_TAG}
+</body></html>`;
+}
+
 // /tiktok/: the landing page for people who saw a video and searched the name ("Found by name", owner 17 Dec 2026).
 // Every store link carries the visitor's ?src= (default tiktok); /go/app-store/ turns it into ct=web_g_<src> once live.
 // Answers come from seo/FACTS.md only. No creator names, quotes or reviews.
@@ -407,7 +433,7 @@ function renderTiktok(all) {
   const faq = [
     { q: "Is Spingala free?", a: `Yes to start. The version in your browser on this site is free. In the iPhone app the course, the practice table, Betting Buddies and the free edges are free, and Spingala Pro is an optional £4.99 a month with a 7-day free trial that you can cancel any time in Settings.` },
     { q: "How does it work?", a: `The app has five tabs: Home, Learn, Play, Buddies and Tools. Learn has 16 two-minute lessons, each with a demo and a short check. Play starts you with £100 of play money on a wheel with the 37 pockets in true order, and a coach can call the next stake for the system you are learning. Tools has the Systems Lab, which runs a system for thousands of nights in a second.` },
-    { q: "Is it on iPhone or Android?", a: live ? `Spingala is on the App Store for iPhone. There is no Android app yet, but the browser version on this site works on Android phones and on computers.` : `Spingala is made for iPhone and is on its way to the App Store, so it is not on sale yet. There is no Android app yet either. The browser version on this site works now on iPhone, Android and computers.` },
+    { q: "Is it on iPhone or Android?", a: live ? `Both. Spingala is on the App Store for iPhone and on Google Play for Android, and the browser version on this site works on computers too.` : `Spingala is on Google Play for Android now. The iPhone app is on its way to the App Store, and until then the browser version on this site works on iPhone, Android and computers.` },
     { q: "Where does it work?", a: `Anywhere you can open this website, because the real app runs in the page. It is written in English with stakes in pounds, and it is for adults only (18+).` },
     { q: "Is Spingala safe and legit?", a: `It is a learning tool, not a casino. Everything uses play money: there are no deposits, no withdrawals, no real bets and no links to casinos or betting sites. Spingala is published by a company registered in England and Wales, and the company details are at the bottom of every page. The [Spingala privacy policy](/privacy.html) sets out what the app stores: your progress stays on your phone, and there is no tracking, no advertising and no account to create.` },
     { q: "How do I contact you?", a: `Use the [support page](/support.html). You can email from there and you hear back from a person, usually within a working day.` },
@@ -420,8 +446,8 @@ function renderTiktok(all) {
     <p class="label">Spingala, the roulette learning app</p>
     <h1>Seen Spingala on <em>TikTok?</em></h1>
     <p class="lede">Spingala is an app that teaches roulette: short lessons, a practice wheel with play money, and a lab that shows how betting systems behave over thousands of spins.</p>
-    <p class="lede">${live ? "It is on the App Store for iPhone, and you can also try the real app free in your browser." : "The iPhone app is on its way to the App Store, and you can try the real app free in your browser right now."}</p>
-    <div class="tiktok-ctas"><div class="stores">${badge}</div><a class="cta-btn" href="/#try">Try it in your browser</a></div>
+    <p class="lede">${live ? "It is on the App Store for iPhone and Google Play for Android, and you can also try the real app free in your browser." : "It is on Google Play for Android now, the iPhone app is on its way to the App Store, and you can try the real app free in your browser right now."}</p>
+    <div class="tiktok-ctas"><div class="stores">${badge}${playBadge("/go/google-play/?src=tiktok", "/go/google-play/?src=")}</div><a class="cta-btn" href="/#try">Try it in your browser</a></div>
     <p class="tiktok-full"><a href="/app/play">Open the Spingala practice table full screen</a></p>
     <p class="tiktok-small">Play money only &nbsp;·&nbsp; No real bets &nbsp;·&nbsp; 18+</p>
   </div>
@@ -517,6 +543,7 @@ function main() {
   writeOut("guides/index.html", renderIndex(all));
   writeOut(`about/${CFG.author.slug}/index.html`, renderAuthor(all));
   writeOut("go/app-store/index.html", renderGo());
+  writeOut("go/google-play/index.html", renderGoPlay());
   writeOut("tiktok/index.html", renderTiktok(all));
   const appTagged = tagAppShell();
 
