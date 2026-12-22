@@ -153,6 +153,9 @@ function loadPages() {
 
 // ---------- layout ----------
 const brand = () => `<a class="brand" href="/" aria-label="Spingala home"><img class="tile" src="/assets/tile-64.png" alt="" width="32" height="32" style="width:32px;height:32px" /><img class="wordmark" src="/assets/wordmark.png" alt="Spingala" width="94" height="26" style="width:auto;height:26px" /></a>`;
+// Conversion tracking (owner, 21 Dec 2026): every page loads the shared click tagger once, just before </body>.
+// /go.js is a byte-for-byte copy of seo-playbook-vaultaire/runner/assets/go.js; never edit it here.
+const GO_TAG = `<script src="/go.js" data-site="spingala" defer></script>`;
 const HELP = `If gambling is a problem, the National Gambling Helpline is free and confidential on <b>0808 8020 133</b>, and <a href="https://www.begambleaware.org" rel="noopener">begambleaware.org</a> has more. 18+.`;
 function shell({ title, description, canonical, body, jsonld, ogImage, extraHead = "" }) {
   return `<!doctype html>
@@ -217,6 +220,7 @@ ${body}
 <script>
 (function(){var t=document.getElementById('menu'),n=document.getElementById('nav');if(t)t.addEventListener('click',function(){n.classList.toggle('open')});})();
 </script>
+${GO_TAG}
 </body>
 </html>`;
 }
@@ -229,8 +233,25 @@ function dropDeadLinks(html, all) {
   return html.replace(/<a href="(\/[^"]*)">([^<]*)<\/a>/g, (m, href, text) => (known.has(href.replace(/#.*$/, "")) ? m : text));
 }
 
+// Next step (owner, 21 Dec 2026): one short line and one button row straight after the opening answer on
+// every guide, comparison and feature page. Same store badges and links as the home page; while the app is
+// not on the App Store the row also carries the browser try button, since that is the action that works today.
+// The bottom cta-block stays. ?src=<slug>-top keeps these clicks apart from the bottom CTA's ?src=<slug>.
+function nextStep(slug) {
+  const live = CFG.appLive;
+  const href = `/go/app-store/?src=${slug}-top`;
+  const apple = `<a class="badge store${live ? "" : " soon"}" href="${href}" aria-label="Spingala on the App Store${live ? "" : ", coming soon"}"><img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="144" height="48" />${live ? "" : "<small>Coming soon</small>"}</a>`;
+  const play = `<span class="badge store soon" aria-label="Spingala on Google Play, coming soon"><img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="161" height="48" /><small>Coming soon</small></span>`;
+  const line = live
+    ? "Try it on a wheel with play money: Spingala is free on iPhone."
+    : "Try it on a wheel with play money: Spingala's practice table runs free in your browser now, and the iPhone app is on its way.";
+  return `<div class="next-step"><p>${line}</p><div class="next-step-row"><div class="stores">${apple}${play}</div>${live ? "" : `<a class="cta-btn" href="${href}">${esc(CFG.ctaLabel)}</a>`}</div></div>`;
+}
+
 function renderPage(p, all) {
   p = { ...p, body: dropDeadLinks(p.body, all) };
+  if (!p.body.includes('<p class="answer">')) throw new Error(`no opening answer paragraph in ${p.file}`);
+  p.body = p.body.replace(/(<p class="answer">[\s\S]*?<\/p>)/, (m) => `${m}\n${nextStep(p.slug)}`);
   const related = (p.related || []).map((s) => all.find((q) => q.slug === s)).filter(Boolean);
   const faq = p.faq || [];
   const sources = p.sources || [];
@@ -369,7 +390,9 @@ function renderGo() {
   setTimeout(function(){ location.replace(url); }, 60);
 })();
 </script></head>
-<body><div><img src="/assets/tile-64.png" alt="" /><p>Opening Spingala. <a id="l" href="${target}">Continue</a> if nothing happens.</p></div></body></html>`;
+<body><div><img src="/assets/tile-64.png" alt="" /><p>Opening Spingala. <a id="l" href="${target}">Continue</a> if nothing happens.</p></div>
+${GO_TAG}
+</body></html>`;
 }
 
 // /tiktok/: the landing page for people who saw a video and searched the name ("Found by name", owner 17 Dec 2026).
@@ -459,16 +482,21 @@ function tagAppShell() {
   }
   for (const f of files) {
     const file = path.join(dir, f);
-    let html = fs.readFileSync(file, "utf8").replace(/<!--spingala-head-->[\s\S]*?<!--\/spingala-head-->/, "");
+    let html = fs.readFileSync(file, "utf8").replace(/<!--spingala-head-->[\s\S]*?<!--\/spingala-head-->/, "").replace(/<!--spingala-go-->[\s\S]*?<!--\/spingala-go-->/, "");
+    // Every app screen loads the shared click tagger too (conversion tracking, owner 21 Dec 2026).
+    html = html.replace(/<\/body>/, `<!--spingala-go-->${GO_TAG}<!--/spingala-go--></body>`);
     let tags = "";
     if (APP_HEAD[f]) {
       const m = APP_HEAD[f];
       tags = `<title>${esc(m.title)}</title><meta name="description" content="${esc(m.description)}"/><link rel="canonical" href="${SITE}${m.path}"/><meta property="og:title" content="${esc(m.title)}"/><meta property="og:description" content="${esc(m.description)}"/><meta property="og:url" content="${SITE}${m.path}"/><meta property="og:site_name" content="Spingala"/><meta property="og:image" content="${SITE}/assets/tile-512.png"/>`;
     } else if (APP_NOINDEX.includes(f)) {
       tags = `<meta name="robots" content="noindex"/>`;
-    } else continue;
-    html = html.replace(/<meta charSet="utf-8"\/>/, (m) => `${m}<!--spingala-head-->${tags}<!--/spingala-head-->`);
-    if (!html.includes("<!--spingala-head-->")) { console.error(`app head: no charset meta in app/${f}`); process.exit(1); }
+    }
+    if (!html.includes("<!--spingala-go-->")) { console.error(`app go.js: no </body> in app/${f}`); process.exit(1); }
+    if (tags) {
+      html = html.replace(/<meta charSet="utf-8"\/>/, (m) => `${m}<!--spingala-head-->${tags}<!--/spingala-head-->`);
+      if (!html.includes("<!--spingala-head-->")) { console.error(`app head: no charset meta in app/${f}`); process.exit(1); }
+    }
     fs.writeFileSync(file, html);
     n++;
   }
@@ -533,6 +561,21 @@ function main() {
   } };
   scan(ROOT);
   if (hits.length) { console.error(`surname found in built output:\n${hits.join("\n")}`); process.exit(1); }
+  // Conversion tracking: /go.js must match the runner's copy and every page (built or hand-made) must load it.
+  const RUNNER_GO = "/Users/clawd/Desktop/seo-playbook-vaultaire/runner/assets/go.js";
+  if (!fs.existsSync(path.join(ROOT, "go.js"))) { console.error("go.js missing at the site root"); process.exit(1); }
+  if (fs.existsSync(RUNNER_GO) && !fs.readFileSync(RUNNER_GO).equals(fs.readFileSync(path.join(ROOT, "go.js")))) {
+    console.error("go.js differs from the runner's copy: cp " + RUNNER_GO + " go.js"); process.exit(1);
+  }
+  const noGo = [];
+  const scanGo = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+    if (e.name === ".git" || e.name === "seo" || e.name === "node_modules" || e.name === "_expo" || e.name === "assets") continue;
+    const f = path.join(d, e.name);
+    if (e.isDirectory()) scanGo(f);
+    else if (e.name.endsWith(".html") && (fs.readFileSync(f, "utf8").match(/src="\/go\.js"/g) || []).length !== 1) noGo.push(path.relative(ROOT, f));
+  } };
+  scanGo(ROOT);
+  if (noGo.length) { console.error(`pages without exactly one go.js tag:\n${noGo.join("\n")}`); process.exit(1); }
   console.log(`built ${all.length} pages, sitemap (${urls.length} urls), llms.txt, app head tags on ${appTagged} files`);
 }
 if (require.main === module) main();

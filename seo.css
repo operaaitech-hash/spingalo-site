@@ -16,6 +16,12 @@ body.page{padding-top:78px}
 .article-body{min-width:0;font-size:17px;line-height:1.75;color:var(--ivory-2)}
 .article-body p{margin:0 0 22px}
 .article-body p.answer{font-size:clamp(19px,1.5vw,22px);line-height:1.6;color:var(--ivory);padding:4px 0 10px;border-bottom:1px solid var(--line);margin-bottom:34px}
+/* next step straight after the opening answer (one line, one button row) */
+.article-body p.answer:has(+ .next-step){border-bottom:0;margin-bottom:14px}
+.next-step{margin:0 0 38px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.article-body .next-step p{margin:0 0 16px;font-size:15px;color:var(--ivory-2)}
+.next-step-row{display:flex;align-items:flex-start;gap:16px 24px;flex-wrap:wrap}
+.next-step-row .cta-btn{margin-top:2px}
 .article-body h2{font-size:clamp(26px,2.6vw,36px);line-height:1.15;margin:46px 0 18px;color:var(--ivory)}
 .article-body h3{font-size:clamp(21px,1.8vw,26px);line-height:1.2;margin:34px 0 14px;color:var(--ivory)}
 .article-body a{color:var(--gold);border-bottom:1px solid rgba(212,170,82,.35)}
