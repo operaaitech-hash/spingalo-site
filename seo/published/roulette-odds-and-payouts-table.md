@@ -111,7 +111,7 @@ Odds for one spin are easy to misread over a session, in both directions.
 - **Red several times in a row.** Two reds in a row happen 23.7% of the time, three 11.5%, five 2.72%, seven 0.64% and ten 0.07%, about once in 1,350 tries. After five reds, the next spin is still 48.65% red.
 - **The same number twice running.** Whatever number has just come up, the chance of it repeating next spin is 1 in 37, the same as any other number.
 
-Losing streaks on an even-money bet are slightly more likely than winning ones, because zero counts against you: eight losses in a row happen 0.48% of the time on a European wheel. That figure is why doubling systems eventually break, as the [Martingale guide](/guides/martingale-roulette-explained/) works through.
+Losing streaks on an even-money bet are slightly more likely than winning ones, because zero counts against you: eight losses in a row happen 0.48% of the time on a European wheel. That figure is why doubling systems eventually break, as the [Martingale guide](/guides/martingale-roulette-explained/) works through. The [Fibonacci roulette system](/guides/fibonacci-roulette-system/) climbs more slowly and breaks later.
 
 ## How "pays 35 to 1" works
 
@@ -157,6 +157,7 @@ Since every standard bet costs the same per pound, the choice is about the shape
 - On red, you win about 49 of the 100 spins and the balance moves in £10 steps. A typical session finishes somewhere between £100 down and £50 up.
 - On a single number, you win about 2.7 spins in 100, each returning £360. Two wins leaves you £280 down, three wins £80 up, and about three sessions in ten finish £400 or more ahead. One in fifteen wins nothing at all and loses the full £1,000.
 - Dozens and corners sit in between.
+- [How much to bet on roulette](/guides/how-to-set-a-roulette-bankroll/) is a separate question: about 1% to 2% of your bankroll a spin on red.
 - Several bets at once just combine these shapes. The [James Bond roulette strategy](/guides/james-bond-roulette-strategy/) puts £140 on high, £50 on the 13 to 18 line and £10 on zero, wins about two spins in three, and still costs 2.70%.
 
 Spingala's edges library puts it this way: which box you pick changes the swings, not the cost. The [practice table](/features/practice-table-and-coach/) lets you place each of these bets with play money and see the pattern for yourself, and the Systems Lab will run thousands of sessions on red or black, a dozen, a corner, a split or a single number and show the spread of results. If you want a different kind of tool for the job, [the best roulette simulator apps compared](/compare/spingala-vs-roulette-simulator-apps/) sets out five and what each is for.

@@ -410,7 +410,9 @@ function renderGoPlay() {
 <script>
 (function(){
   var q=new URLSearchParams(location.search), src=(q.get('src')||'direct').replace(/[^a-z0-9-]/gi,'').slice(0,80);
-  var url=${JSON.stringify(PLAY_URL)} + '&referrer=' + encodeURIComponent('utm_source=spingala.app&utm_medium=web&utm_campaign=' + src);
+  // Creator links (src=tiktok or tiktok-<creator>) reach Play as utm_source=tiktok (standing requirement 3).
+  var source=/^tiktok/i.test(src)?'tiktok':'spingala.app';
+  var url=${JSON.stringify(PLAY_URL)} + '&referrer=' + encodeURIComponent('utm_source=' + source + '&utm_medium=web&utm_campaign=' + src);
   try{ localStorage.setItem('spingala_src', src); }catch(e){}
   document.addEventListener('DOMContentLoaded',function(){ var a=document.getElementById('l'); if(a) a.href=url; });
   setTimeout(function(){ location.replace(url); }, 60);

@@ -97,7 +97,7 @@ Because every failed cycle costs exactly one unit, a Paroli session has a natura
 | Flat betting | -1 unit | +1 unit | 48.6% |
 | Martingale (eight doubles) | -255 units | +1 unit | 99.5% |
 
-Read the table as four ways of cutting the same cake. Paroli puts the big number on the winning side and keeps the losing side small and frequent. Martingale does the opposite. Flat betting has no big number at all. Each one costs 2.70% of what you stake on a single-zero wheel.
+Read the table as four ways of cutting the same cake. Paroli puts the big number on the winning side and keeps the losing side small and frequent. Martingale does the opposite. Flat betting has no big number at all. Each one costs 2.70% of what you stake on a single-zero wheel. The [Fibonacci roulette system](/guides/fibonacci-roulette-system/) sits between Martingale and flat betting: it also raises the stake after a loss, but along 1, 1, 2, 3, 5, 8 rather than by doubling, so its crashes come later and are slower to repair.
 
 ## The honest summary
 
