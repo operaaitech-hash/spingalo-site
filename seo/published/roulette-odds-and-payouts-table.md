@@ -100,7 +100,7 @@ The payout percentage, often called RTP (return to player), is the share of ever
 | American five-number bet | 7.89% | 92.11% | £78.95 |
 | Triple zero | 7.69% | 92.31% | £76.92 |
 
-The average is only the centre of the spread. Any one night can finish well above or below it, which the section on picking a bet below shows in numbers. Over a very long run the result per pound staked settles on the house edge whatever staking plan you use, which is the finding of the long-run paper listed under Sources.
+The average is only the centre of the spread. Any one night can finish well above or below it, which the section on picking a bet below shows in numbers. Over a very long run the result per pound staked settles on the house edge whatever staking plan you use, which is the finding of the long-run paper listed under Sources. The [maximum stake on a roulette machine](/guides/roulette-table-limits-explained/) in a betting shop is £2; the RTP is the same.
 
 ## Roulette odds over many spins
 
@@ -108,7 +108,7 @@ Odds for one spin are easy to misread over a session, in both directions.
 
 - **A single number over 37 spins.** It turns up at least once only 63.7% of the time. Over 100 spins, 93.5%. So about one 100-spin session in fifteen (6.5%) never sees your number at all.
 - **Missing numbers are normal.** In any 37 spins, about 13 of the 37 numbers do not appear, on average. A number that has not come up for a while is not "due" and not "cold". The wheel has no memory, which is the whole subject of the [gambler's fallacy guide](/guides/gamblers-fallacy-roulette/).
-- **Red several times in a row.** Two reds in a row happen 23.7% of the time, three 11.5%, five 2.72%, seven 0.64% and ten 0.07%, about once in 1,350 tries. After five reds, the next spin is still 48.65% red.
+- **Red several times in a row.** Two reds in a row happen 23.7% of the time, three 11.5%, four 5.6% (what the [1-3-2-6 betting system](/guides/1-3-2-6-betting-system/) needs), five 2.72%, seven 0.64% and ten 0.07%, about once in 1,350 tries. After five reds, the next spin is still 48.65% red.
 - **The same number twice running.** Whatever number has just come up, the chance of it repeating next spin is 1 in 37, the same as any other number.
 
 Losing streaks on an even-money bet are slightly more likely than winning ones, because zero counts against you: eight losses in a row happen 0.48% of the time on a European wheel. That figure is why doubling systems eventually break, as the [Martingale guide](/guides/martingale-roulette-explained/) works through. The [Fibonacci roulette system](/guides/fibonacci-roulette-system/) climbs more slowly and breaks later.

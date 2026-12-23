@@ -33,7 +33,7 @@ Pick a system and the coach announces the stake for the next spin:
 | --- | --- | --- |
 | Flat | Low | Same bet every spin |
 | [Paroli](/guides/paroli-system-explained/) | Low | Double after a win, reset after three wins or any loss |
-| 1-3-2-6 | Low | Bet 1, 3, 2 then 6 units, moving on only after a win |
+| [1-3-2-6](/guides/1-3-2-6-betting-system/) | Low | Bet 1, 3, 2 then 6 units, moving on only after a win |
 | [d'Alembert](/guides/dalembert-system-explained/) | Medium | One unit up after a loss, one down after a win |
 | [Oscar's Grind](/guides/oscars-grind-roulette-system/) | Medium | Aim for one unit of profit per round |
 | Fibonacci | High | Stakes follow 1, 1, 2, 3, 5, 8; two steps back after a win |

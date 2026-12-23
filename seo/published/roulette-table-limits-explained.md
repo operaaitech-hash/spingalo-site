@@ -1,13 +1,23 @@
 ---
-title: Roulette Table Limits Explained: Minimums, Maximums, and Why the Cap Is the End of Every Progression
+title: Maximum Stake on a Roulette Machine, and Table Limits
 slug: roulette-table-limits-explained
-description: What roulette minimums and maximums mean, how to read the placard, and why the maximum bet is where Martingale and every doubling system stops.
-query: roulette table limits
+description: A betting-shop roulette machine takes £2 a spin at most, since April 2019, and no UK machine takes over £5. Live and online tables set their own limits.
+query: what is the maximum stake on a roulette machine
 type: guide
 published: 2026-12-12
-modified: 2026-12-12
+modified: 2026-12-23
 related: [how-many-spins-until-martingale-busts, martingale-roulette-explained, how-to-set-a-roulette-bankroll, roulette-odds-and-payouts-table, fibonacci-roulette-system]
 sources:
+  - title: Gaming machine categories (Gambling Commission)
+    url: https://www.gamblingcommission.gov.uk/public-and-players/guide/gaming-machine-categories
+  - title: The Gaming Machine (Miscellaneous Amendments and Revocation) Regulations 2018 (legislation.gov.uk)
+    url: https://www.legislation.gov.uk/uksi/2018/1402/made
+  - title: Guidance to licensing authorities, Part 16, machines other than gaming machines (Gambling Commission)
+    url: https://www.gamblingcommission.gov.uk/guidance/guidance-to-licensing-authorities/part-16-machines-other-than-gaming-machines-in-gambling-premises
+  - title: Online slots stake limit guidance (Gambling Commission)
+    url: https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/online-slots-stake-limit-guidance
+  - title: Fixed odds betting terminal (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Fixed_odds_betting_terminal
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
     url: https://arxiv.org/abs/2512.20818
   - title: The Labouchere betting system (arXiv 1707.00529)
@@ -15,6 +25,14 @@ sources:
   - title: GambleAware, safer gambling information
     url: https://www.begambleaware.org
 faq:
+  - q: What is the maximum stake on a roulette machine?
+    a: In Great Britain, £2 a game on the roulette machines in betting shops (category B2, often called fixed-odds betting terminals), down from £100 since 1 April 2019. No category of gaming machine takes more than £5 a stake, and that £5 category (B1) is only allowed in casinos.
+  - q: What is the maximum bet on roulette in a betting shop?
+    a: £2 a spin. Roulette in a British betting shop is played on gaming machines, and the B2 and B3 categories allowed there both cap the stake at £2, with a maximum prize of £500.
+  - q: Is there a maximum stake on online roulette in the UK?
+    a: Not by law. The £5 limit (£2 for under-25s) that came in during 2025 covers online slots only, and the Gambling Commission says it does not apply to roulette or blackjack. Each online roulette game sets its own maximum, shown on its rules or limits screen.
+  - q: What is the maximum bet on electronic roulette in a casino?
+    a: Whatever the casino sets. Terminals that bet on a real wheel spun at the table, or on a fully automated real wheel, are not gaming machines under the Gambling Act, so the machine caps do not apply and the casino's own limits are shown on the screen. A terminal with a computer-drawn wheel is a gaming machine, and the category caps do apply.
   - q: What is a table limit in roulette?
     a: The smallest and largest bet the table accepts. Most tables set separate limits for inside bets on the numbers and outside bets such as red, black and the dozens. The figures differ from casino to casino and table to table, so read the placard or the game's information panel before you play.
   - q: Why do casinos have maximum bets?
@@ -24,7 +42,29 @@ faq:
   - q: Does a higher table maximum make Martingale safe?
     a: No. A higher cap makes the bust rarer and bigger. From a £5 unit, a £5,000 maximum lets Martingale survive ten losses instead of eight, but the bust then costs £5,115 instead of £1,275, and the expected loss is still 2.70% of everything staked.
 ---
+The maximum stake on a roulette machine in a British betting shop is £2 a spin. It was £100 until 1 April 2019. No gaming machine in Great Britain takes more than £5 a stake. Roulette on a real casino wheel, including the electronic terminals that bet on one, and online roulette have no legal cap: the table's own limits apply, and those are set by the casino.
+
 A roulette table's limits are the smallest and largest bets it takes, usually set separately for inside bets on the numbers and outside bets on red, black, dozens and the rest. The maximum exists to cap what the casino can lose on a single spin. It has a second effect that matters far more to anyone running a betting system: it is the exact point at which every doubling progression fails, because the next stake is not allowed. From a £5 unit under a £1,000 maximum, a [Martingale](/guides/martingale-roulette-explained/) ends after eight losses, £1,275 down.
+
+## Roulette machines: the legal maximum stake
+
+Roulette in a betting shop is played on gaming machines, usually the category B2 terminals often called fixed-odds betting terminals. The Gambling Commission sets a maximum stake and prize for each category, and the figures below are from its list:
+
+| Machine category | Maximum stake | Maximum prize | Where it is allowed |
+| --- | --- | --- | --- |
+| B1 | £5 | £10,000 (£20,000 on a linked progressive jackpot) | Casinos only |
+| B2 | £2 | £500 | Casinos, betting shops, tracks with pool betting |
+| B3 | £2 | £500 | Casinos, betting shops, tracks, bingo halls, adult gaming centres |
+| C | £1 | £100 | Pubs, family entertainment centres and most of the above |
+
+The B2 cap fell from £100 to £2 a game on 1 April 2019, under regulations made in 2018 (linked in the sources). At the old limit a single game could cost £100; now it is £2, and the most a B2 game can pay out is £500. At £2 a spin the house edge on a single-zero wheel works out at about 5.4p a spin on average (£2 × 2.70%), whatever you bet on.
+
+Two kinds of roulette are not gaming machines at all, so none of these caps applies:
+
+- **Electronic terminals on a real wheel.** In a casino, a screen that lets you bet on a live wheel spun at a table, or on a real wheel spun automatically by an air blower, counts as live gaming, not a gaming machine. The Gambling Commission's guidance says this holds only inside a casino and only for a real wheel: if the result is drawn by a computer, the terminal is a gaming machine and the category caps return.
+- **Online roulette.** The £5 online stake limit introduced on 9 April 2025 (and £2 for under-25s from 21 May 2025) is for slots only. The Gambling Commission says plainly that it does not apply to roulette or blackjack. Each online game sets its own maximum, shown on its rules or limits screen.
+
+So the honest answer depends on the machine. A betting-shop terminal stops you at £2; a casino terminal on a real wheel and an online table stop you wherever their placard says. The rest of this guide is about that placard.
 
 ## Reading the placard
 

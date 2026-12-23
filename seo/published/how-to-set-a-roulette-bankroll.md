@@ -52,7 +52,7 @@ A roulette bankroll is not an investment; it is the price of an evening, decided
 | £500 | £5 to £10 | £5 | £2.50 |
 | £1,000 | £10 to £20 | £10 | £5 |
 
-If the table minimum is higher than the figure in your row, the bankroll is too small for that table: bring more only if you can afford to lose it, find a lower-stakes table, or stay on the outside boxes. Roulette in a British betting shop is played on gaming machines (category B2, often called fixed-odds betting terminals), and the most one of them will take on a single game has been £2 since 1 April 2019, down from £100 (the regulations and a summary are in the sources).
+If the table minimum is higher than the figure in your row, the bankroll is too small for that table: bring more only if you can afford to lose it, find a lower-stakes table, or stay on the outside boxes. Roulette in a British betting shop is played on gaming machines (category B2, often called fixed-odds betting terminals), and the [maximum stake on a roulette machine](/guides/roulette-table-limits-explained/) there has been £2 a game since 1 April 2019, down from £100 (the regulations and a summary are in the sources).
 
 ## Step one: the bankroll is what you can lose
 

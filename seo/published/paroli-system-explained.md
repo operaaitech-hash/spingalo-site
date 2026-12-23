@@ -78,7 +78,7 @@ You need 13 or more completed cycles to finish ahead, and the chance of that is 
 
 - **Two-win Paroli.** Reset after two wins: a 23.7% chance of success per cycle, +3 units when it comes, -1 otherwise. Expected result per cycle: (0.237 × 3) - 0.763 = -0.053 units on 1.97 units staked, still 2.70%.
 - **Four-win Paroli.** A 5.6% chance per cycle, +15 units when it comes. Rarer, bigger, same price.
-- **1-3-2-6.** A cousin that bets 1, 3, 2 then 6 units, moving on only after a win, and banks part of the profit on the way. Losing the second bet costs two units, so its worst cycle is slightly worse than Paroli's. Spingala's coach runs it alongside Paroli.
+- **[1-3-2-6](/guides/1-3-2-6-betting-system/).** A cousin that bets 1, 3, 2 then 6 units, moving on only after a win, and banks part of the profit on the way. Losing the second bet costs two units, so its worst cycle is slightly worse than Paroli's. Spingala's coach runs it alongside Paroli.
 
 ## Paroli on a double-zero wheel and at a French table
 

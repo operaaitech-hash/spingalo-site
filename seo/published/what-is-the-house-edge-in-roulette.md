@@ -86,7 +86,7 @@ The edge is a rate, so the cost depends on how much you put through the table. M
 | French, even money | £10 | 40 | £10 × 40 × 0.0135 = £5.40 |
 | European | £25 | 60 | £25 × 60 × 0.027 = £40.50 |
 
-That is the average. Any particular hour will land well above or below it, which is the whole reason people keep playing: the swings hide the price. Spingala's stake calculator does this arithmetic for whatever stake and pace you enter, so you can see the hourly cost before you sit down and decide whether it is a price you are happy to pay for the evening. [How to set a roulette bankroll](/guides/how-to-set-a-roulette-bankroll/) turns the same sum into a unit size and stop points.
+That is the average. Any particular hour will land well above or below it, which is the whole reason people keep playing: the swings hide the price. Spingala's stake calculator does this arithmetic for whatever stake and pace you enter, so you can see the hourly cost before you sit down and decide whether it is a price you are happy to pay for the evening. [How to set a roulette bankroll](/guides/how-to-set-a-roulette-bankroll/) turns the same sum into a unit size and stop points. On a betting-shop terminal the stake column cannot go above £2, because that is the [maximum stake on a roulette machine](/guides/roulette-table-limits-explained/) in Great Britain; at £2 a spin the edge costs about 5.4p a spin on a single-zero wheel.
 
 ## Why systems do not touch it
 
