@@ -27,7 +27,7 @@ Written 2026-12-07 from the app code (~/Desktop/SPINGALA/app: src/data/lessons.t
 - Session planner and stake calculator: expected cost per hour, stop-loss and stop-win sizing, what a bonus is really worth.
 
 ## Betting Buddies
-- Create or join a table with a six-letter code, invite through the share sheet, chat while playing, send a system across with one tap. No accounts and no sign-ups. Falls back to phone-only mode if the API is unreachable.
+- Create or join a table with a six-character code (letters and numbers, like K7MQ2X, per the app's Buddies screen; joining needs a connection; a shared plan card has a "Load on my table" button that sets it up with the first chip already down), invite through the share sheet, chat while playing, send a system across with one tap. No accounts and no sign-ups. Falls back to phone-only mode if the API is unreachable.
 
 ## Spingala Pro
 - £4.99 a month, 7-day free trial, cancel any time in Settings (App Store subscription spingala_pro_monthly). Unlocks the full edges library, every system in the Systems Lab, the bias tracker, the calculators, and monthly new edges and studio notes. Free tier includes the course, the practice table, Buddies and the free edges.

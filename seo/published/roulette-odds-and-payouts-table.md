@@ -160,7 +160,7 @@ Since every standard bet costs the same per pound, the choice is about the shape
 - [How much to bet on roulette](/guides/how-to-set-a-roulette-bankroll/) is a separate question: about 1% to 2% of your bankroll a spin on red.
 - Several bets at once just combine these shapes. The [James Bond roulette strategy](/guides/james-bond-roulette-strategy/) puts £140 on high, £50 on the 13 to 18 line and £10 on zero, wins about two spins in three, and still costs 2.70%.
 
-Spingala's edges library puts it this way: which box you pick changes the swings, not the cost. The [practice table](/features/practice-table-and-coach/) lets you place each of these bets with play money and see the pattern for yourself, and the Systems Lab will run thousands of sessions on red or black, a dozen, a corner, a split or a single number and show the spread of results. If you want a different kind of tool for the job, [the best roulette simulator apps compared](/compare/spingala-vs-roulette-simulator-apps/) sets out five and what each is for.
+Spingala's edges library puts it this way: which box you pick changes the swings, not the cost. The same goes for staking plans, as [the best roulette betting system test](/guides/best-roulette-betting-system/) shows with nine of them. The [practice table](/features/practice-table-and-coach/) lets you place each of these bets with play money, alone or when you [play roulette with friends](/features/betting-buddies/), and the Systems Lab shows the spread of thousands of sessions on any of them. For other tools, [the best roulette simulator apps compared](/compare/spingala-vs-roulette-simulator-apps/) sets out five.
 
 ## Where to go next
 
