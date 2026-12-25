@@ -44,7 +44,7 @@ faq:
 ---
 The Martingale is a roulette betting system: bet one unit on an even-money chance such as red, double the stake after every loss, and go back to one unit after a win. Most sessions end a little ahead. From £5 with a £1,000 table maximum, though, eight losses in a row cost £1,275, and in a 200-spin evening that run turns up about 37% of the time.
 
-Each win recovers everything lost before it plus one unit of profit, which is why it feels like it cannot lose. It fails on the losing run it cannot afford, which starts about once every 425 spins. When it comes, the loss is bigger than every small win before it, and the long-run result is the same 2.70% house edge as any other bet.
+Each win recovers everything lost before it plus one unit of profit, which is why it feels like it cannot lose. It fails on the losing run it cannot afford, which starts about once every 425 spins. When it comes, the loss is bigger than every small win before it, and the long-run result is the same [2.70% roulette house edge](/guides/what-is-the-house-edge-in-roulette/) as any other bet.
 
 ## How the sequence works
 
