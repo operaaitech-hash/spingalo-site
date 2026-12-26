@@ -88,7 +88,7 @@ Every doubling or climbing system assumes you can always place the next, larger 
 | System | Stakes (£) | Losses in a row until the cap is hit | Lost at that point |
 | --- | --- | --- | --- |
 | Martingale | 5, 10, 20, 40, 80, 160, 320, 640, then 1,280 refused | 8 | £1,275 |
-| Grand Martingale (double plus one unit) | 5, 15, 35, 75, 155, 315, 635, then 1,275 refused | 7 | £1,235 |
+| [Grand Martingale](/guides/grand-martingale-vs-martingale/) (double plus one unit) | 5, 15, 35, 75, 155, 315, 635, then 1,275 refused | 7 | £1,235 |
 | Fibonacci | 5, 5, 10, 15, 25, 40, 65, 105, 170, 275, 445, 720, then 1,165 refused | 12 | £1,880 |
 | [Labouchere (split martingale)](/guides/labouchere-system-explained/) from 1, 2, 3, 4 | 25, 30, 35, 40 ... rising £5 a loss | far away; after 12 losses the list has 16 entries and the next stake is £85 | £630 after 12 losses, and the list keeps growing |
 | [d'Alembert](/guides/dalembert-system-explained/) | 5, 10, 15, 20 ... rising £5 a loss | 200 | the cap is not what stops it |

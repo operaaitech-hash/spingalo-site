@@ -48,7 +48,7 @@ Every figure here comes from the stake rules in Spingala's Systems Lab, run 200,
 - The night ends when the bankroll reaches £600 (the +£100 target), when it runs out, or after 200 spins.
 - If a system asks for more than the bankroll or the table allows, the stake is cut to what is left, as at a real table.
 
-The systems are flat betting (the same £10 every spin), [Martingale](/guides/martingale-roulette-explained/) (double after a loss), Grand Martingale (double and add one unit after a loss), [Fibonacci](/guides/fibonacci-roulette-system/), [d'Alembert](/guides/dalembert-system-explained/), [Labouchere](/guides/labouchere-system-explained/) (a 1-2-3-4 list), [Paroli](/guides/paroli-system-explained/) (double after a win, three wins then reset), [Oscar's Grind](/guides/oscars-grind-roulette-system/) and [1-3-2-6](/guides/1-3-2-6-betting-system/).
+The systems are flat betting (the same £10 every spin), [Martingale](/guides/martingale-roulette-explained/) (double after a loss), [Grand Martingale](/guides/grand-martingale-vs-martingale/) (double and add one unit after a loss), [Fibonacci](/guides/fibonacci-roulette-system/), [d'Alembert](/guides/dalembert-system-explained/), [Labouchere](/guides/labouchere-system-explained/) (a 1-2-3-4 list), [Paroli](/guides/paroli-system-explained/) (double after a win, three wins then reset), [Oscar's Grind](/guides/oscars-grind-roulette-system/) and [1-3-2-6](/guides/1-3-2-6-betting-system/).
 
 ## All nine side by side
 
