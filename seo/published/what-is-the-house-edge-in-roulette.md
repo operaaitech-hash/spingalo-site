@@ -120,7 +120,7 @@ Some single-zero tables, usually labelled French roulette, return half of an eve
 
 Expected value = (18/37 × 1) + (18/37 × -1) + (1/37 × -0.5) = -0.5/37 = -1.35%.
 
-Half the edge, on those six bets only. En prison, where the stake is held for the next spin instead of halved, works out the same in expectation. Neither rule applies to inside bets, so a number bet at a French table is still 2.70%. If a casino near you offers la partage, the even-money bets there are the cheapest roulette you can play anywhere. The [best roulette bets ranked by house edge](/guides/best-roulette-bets-by-house-edge/) puts every bet and every kind of table in one list.
+Half the edge, on those six bets only. En prison, which holds the stake for one more spin, is the same under the classic French rule (1.39% if a second zero loses it). Neither applies to inside bets: a number at a [French table](/guides/french-vs-european-roulette/) is still 2.70%. If a casino near you offers la partage, the even-money bets there are the cheapest roulette you can play anywhere. The [best roulette bets ranked by house edge](/guides/best-roulette-bets-by-house-edge/) puts every bet and every kind of table in one list.
 
 ## What the edge means in pounds per hour
 

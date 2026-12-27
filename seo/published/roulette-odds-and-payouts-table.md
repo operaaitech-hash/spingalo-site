@@ -61,7 +61,7 @@ Chance of winning is numbers covered divided by pockets on the wheel: 37 for Eur
 | Odd or even | 18 | 1 to 1 | 48.65% | 47.37% | 2.70% / 5.26% |
 | Low (1 to 18) or high (19 to 36) | 18 | 1 to 1 | 48.65% | 47.37% | 2.70% / 5.26% |
 
-At a French table with la partage, the six even-money bets in the last three rows have half the stake returned when zero hits, which brings their edge down to 1.35%. Nothing else changes. For every bet sorted by what it costs rather than what it pays, see [the best roulette bets by house edge](/guides/best-roulette-bets-by-house-edge/).
+At a French table with la partage, the six even-money bets in the last three rows have half the stake returned when zero hits, which brings their edge down to 1.35%. Nothing else changes ([French vs European roulette](/guides/french-vs-european-roulette/)). For every bet sorted by what it costs rather than what it pays, see [the best roulette bets by house edge](/guides/best-roulette-bets-by-house-edge/).
 
 ## The odds of winning each bet, written three ways
 
@@ -164,4 +164,4 @@ Spingala's edges library puts it this way: which box you pick changes the swings
 
 ## Where to go next
 
-If this is the first time you have seen the arithmetic written out, the [roulette house edge](/guides/what-is-the-house-edge-in-roulette/) guide walks through the single-number calculation slowly and explains why the zero is worth exactly 1/37 to the casino. The European versus American guide covers why the second zero matters so much. Spingala's Learn tab has a two-minute lesson called "How payouts work" with a tap-through demo of each bet on the table, and the practice table starts you with £100 of play money so you can try every one of them without it costing anything.
+If this is the first time you have seen the arithmetic written out, the [roulette house edge](/guides/what-is-the-house-edge-in-roulette/) guide walks through the single-number calculation slowly and explains why the zero is worth exactly 1/37 to the casino. The European versus American guide covers why the second zero matters so much. Spingala's [learn roulette app](/features/learn-course/) has a three-minute lesson called "How payouts work" with a demo on the table itself, and the practice table starts you with £100 of play money so you can try every one of them without it costing anything.

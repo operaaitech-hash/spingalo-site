@@ -50,11 +50,11 @@ Same number. One of them wins almost half the time by a pound; the other wins on
 
 ## The one rule that changes the price
 
-La partage returns half of an even-money stake when zero hits. En prison leaves it on the table for the next spin, which comes to the same thing. Either halves the edge on those six bets:
+La partage returns half of an even-money stake when zero hits. En prison leaves it on the table for the next spin, which comes to the same thing under the classic French rule (about 1.39% where a second zero loses the held stake). Either halves the edge on those six bets:
 
 (18/37 × 1) + (18/37 × -1) + (1/37 × -0.5) = -0.5/37 = -1.35%.
 
-The name on the game is not a guarantee, so check the rules card or the game's help screen: the 1.35% only applies if la partage or en prison is written there. It is the single most valuable thing to look for before sitting down, and it does nothing for the inside bets, so at such a table the cheapest play is specifically the even-money boxes.
+The name on the game is not a guarantee, so check the rules card or the game's help screen: the 1.35% only applies if la partage or en prison is written there. It is the single most valuable thing to look for before sitting down, and it does nothing for the inside bets, so at such a table the cheapest play is specifically the even-money boxes. The [French vs European roulette](/guides/french-vs-european-roulette/) guide works out what that is worth over 40, 100 and 200 spins.
 
 ## Bets to avoid on cost grounds
 

@@ -13,6 +13,8 @@ Written 2026-12-07 from the app code (~/Desktop/SPINGALA/app: src/data/lessons.t
 ## Learn (plain-English course)
 - 16 two-minute lessons: 7 basics (what roulette actually is; reading the table; how payouts work; your first spin step by step; the casino's cut in plain words; what a betting system is; playing safely) and 9 system lessons (flat betting, Martingale, Paroli, d'Alembert, Fibonacci, Labouchere, 1-3-2-6, James Bond, Oscar's Grind).
 - Each lesson has a tap-through demo and a short check (quiz) at the end. Lesson progress and badges are tracked.
+- Corrected 2026-12-27 from the embedded app bundle (LESSONS in app/_expo/static/js/web/__common-*.js): lessons are NOT all two minutes. Basics: what roulette is 2, reading the table 3, payouts 3, first spin 2, casino's cut 2, what a system is 3, playing safely 2 (17 min). Systems: flat 2, Martingale 3, Paroli 2, d'Alembert 2, Fibonacci 3, Labouchere 4, 1-3-2-6 2, James Bond 2, Oscar's Grind 2 (22 min). 39 minutes in all. Only the first three basics have a live demo (wheel, then table twice); the rest use worked steps. Each quiz has 3 questions except flat and d'Alembert (2). Say "short lessons" or "two to four minutes", never "16 two-minute lessons".
+- En prison is 1.35% only under the classic French rule; where a second zero loses the held stake it is 19/1369, about 1.39% (Wizard of Odds imprisonment table, Wikipedia gives 1.35% to 1.38%). La partage is exactly 1.35%.
 - A myths screen covers eight common claims (red is "due", hot and cold numbers, systems that "beat" the wheel, the birthday paradox, the hidden-number guessing game, physicists predicting the ball, AI cracking roulette, biased wheels).
 
 ## Play (practice table)
@@ -35,7 +37,7 @@ Written 2026-12-07 from the app code (~/Desktop/SPINGALA/app: src/data/lessons.t
 ## The arithmetic the app teaches (use these exact figures)
 - European wheel: 37 pockets (0 to 36). Straight-up pays 35 to 1. Expected value of a £1 straight-up bet: (1/37)(35) + (36/37)(-1) = -1/37 = -0.027027 = -2.70%.
 - Even-money bet (18 winning pockets of 37): (18/37)(1) + (19/37)(-1) = -1/37 = -2.70%. Every standard bet on a single-zero wheel has the same -2.70% expectation.
-- French la partage: half the stake back on even-money bets when zero hits: (18/37)(1) + (18/37)(-1) + (1/37)(-0.5) = -0.5/37 = -1.35%. En prison is equivalent in expectation.
+- French la partage: half the stake back on even-money bets when zero hits: (18/37)(1) + (18/37)(-1) + (1/37)(-0.5) = -0.5/37 = -1.35%. En prison is equivalent in expectation under the classic French rule (about 1.39% if a second zero loses the held stake; see the 2026-12-27 note above).
 - American wheel: 38 pockets (0, 00, 1 to 36). Straight-up still pays 35 to 1: (1/38)(35) + (37/38)(-1) = -2/38 = -5.26%. The five-number bet (0, 00, 1, 2, 3) pays 6 to 1: (5/38)(6) + (33/38)(-1) = -3/38 = -7.89%, the worst bet on the table.
 - Triple-zero wheels: 39 pockets, straight-up pays 35 to 1: -3/39 = -7.69%.
 - Probability of losing an even-money bet on a European wheel: 19/37 = 0.5135. Probability of n losses in a row: (19/37)^n. 5 in a row 3.57%; 6 in a row 1.83%; 7 in a row 0.94%; 8 in a row 0.48%; 9 in a row 0.25%; 10 in a row 0.13%.
