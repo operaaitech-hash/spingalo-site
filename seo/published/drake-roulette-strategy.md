@@ -1,11 +1,11 @@
 ---
-title: Drake's Roulette Strategy: What He Bets and What It Costs
+title: "Drake Roulette Strategy: What He Bets and What It Costs"
 slug: drake-roulette-strategy
-description: Drake's roulette strategy is a stack of inside bets around 11. It covers 9 numbers, loses on the other 28 and costs 2.70% a spin like any other bet.
-query: drakes roulette strategy
+description: Drake's roulette strategy is a complete bet on 11, every inside bet touching one number. It wins on 9 numbers, loses on 28 and costs 2.70% a spin.
+query: drake roulette strategy
 type: guide
 published: 2026-12-20
-modified: 2026-12-20
+modified: 2026-12-28
 related: [niko-tosa-roulette-strategy, james-bond-roulette-strategy, what-is-the-house-edge-in-roulette, is-roulette-rigged, roulette-odds-and-payouts-table]
 sources:
   - title: "Drake's INSANE $12 Million Stake.com WIN!, JackAce, 27 January 2023"
@@ -33,6 +33,10 @@ faq:
     a: The best documented spin is from a July 2022 stream, where Stake showed $12.96 million returned on a $1 million bet, about $11.96 million profit. In December 2025 win.gg reported a $1.17 million payout when 11 came in. His losses are not published, so nobody outside knows his net result.
   - q: Does Drake's roulette strategy work?
     a: Not for winning money over time. Every chip in a complete bet carries the same house edge as any other bet, 2.70% on a single-zero wheel, so the layout changes how a win looks, not what the bet costs. In simulated 20-spin sessions it ends ahead about 41% of the time.
+  - q: What is a complete bet in roulette?
+    a: A stack of chips on every inside bet that includes one number, sized so each piece returns 36 units if that number lands. On a number in the middle column it is 12 bets and 40 units; on a number in an outside column it is 9 bets and 30 units. Both cover nine numbers and both cost 2.70% on a single-zero wheel.
+  - q: Did Drake win $17.9 million on roulette?
+    a: Not as the story is usually told. Casino sites say he turned a $215,000 spin on 8 into $17.9 million, without a source. On a standard table no bet returns more than 36 times its stake, so $215,000 can bring back at most $7.74 million. The best documented win is the July 2022 spin, $12.96 million returned on $1 million.
   - q: Is Drake gambling with his own money?
     a: Nobody outside knows. Drake is sponsored by Stake, and Bloomberg Businessweek reported in 2026 that streamers with Stake deals are often given funds to play with and limited in what they can withdraw. A sponsored balance changes what a loss means for the player, but not the odds of the bet.
   - q: Can I play on Stake in the UK?
@@ -58,6 +62,8 @@ Drake's roulette has mostly been seen on livestreams for Stake, the crypto casin
 
 Drake has his own version too. In a Stake advert, reported by Complex, he said he once had "this random girl" calling roulette numbers for him and remembered the total as roughly $40 million. That is his own account and nobody has checked it.
 
+**A figure that doesn't add up.** Several casino sites say Drake bet $215,000 on one spin, the ball landed on 8 and he won $17.9 million. None of them gives a source, and the sum can't work on a normal table. The best any roulette bet pays is 35 to 1 on a single number, so a stake comes back at most 36 times over. All $215,000 straight up on 8 would return $7.74 million. A complete bet returns less than that, because most of its chips are on splits, corners and lines. Unless the game had a multiplier, which none of the reports says, the $17.9 million is wrong.
+
 ## The complete bet, laid out
 
 A complete bet on a number in the middle column is 12 bets and 40 units:
@@ -79,6 +85,15 @@ The stakes are weighted so that each piece pays roughly the same if 11 lands. At
 | any of the other 28 | 28 in 37 | -£40 |
 
 That is a win on 9 spins in 37, about 24%, and a total loss on the other 76%. The July 2022 bet had the same 12 pieces, so its payout pattern was similar, even though the chips were not weighted exactly like this.
+
+The size of a complete bet depends on where the number sits on the layout. Each piece is sized to bring back 36 units if the number lands, so the return is 36 units for every piece, less the stake:
+
+| Where the number sits | Example | Bets | Units | If the number lands |
+| --- | --- | --- | --- | --- |
+| Middle column (5, 8, 11 and so on up to 32) | 11 | 12 | 40 | +392 units |
+| Outside columns (4, 6, 7, 9 and so on up to 33) | 10 | 9 | 30 | +294 units |
+
+The outside-column version has one split and two corners fewer because the number has nothing beyond it on one side. Both versions cover the same nine numbers (7 to 15 for either 10 or 11) and both cost 2.70%. Numbers in the top and bottom rows and zero have fewer neighbours, and casinos set their own rules for complete bets on those, so ask the dealer before you play one.
 
 ## What it costs
 

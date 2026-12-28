@@ -158,7 +158,7 @@ Since every standard bet costs the same per pound, the choice is about the shape
 - On a single number, you win about 2.7 spins in 100, each returning £360. Two wins leaves you £280 down, three wins £80 up, and about three sessions in ten finish £400 or more ahead. One in fifteen wins nothing at all and loses the full £1,000.
 - Dozens and corners sit in between.
 - [How much to bet on roulette](/guides/how-to-set-a-roulette-bankroll/) is a separate question: about 1% to 2% of your bankroll a spin on red.
-- Several bets at once just combine these shapes. The [James Bond roulette strategy](/guides/james-bond-roulette-strategy/) puts £140 on high, £50 on the 13 to 18 line and £10 on zero, wins about two spins in three, and still costs 2.70%.
+- Several bets at once just combine these shapes and still cost 2.70%. The [James Bond roulette strategy](/guides/james-bond-roulette-strategy/) covers 25 numbers with £200; the [Drake roulette strategy](/guides/drake-roulette-strategy/) stacks 12 inside bets around 11.
 
 Spingala's edges library puts it this way: which box you pick changes the swings, not the cost. The same goes for staking plans, as [the best roulette betting system test](/guides/best-roulette-betting-system/) shows with nine of them. The [practice table](/features/practice-table-and-coach/) lets you place each of these bets with play money, alone or when you [play roulette with friends](/features/betting-buddies/), and Spingala's [roulette strategy simulator](/features/systems-lab/) shows the spread of thousands of sessions on any of them. For other tools, [the best roulette simulator apps compared](/compare/spingala-vs-roulette-simulator-apps/) sets out five.
 

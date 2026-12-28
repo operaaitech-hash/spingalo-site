@@ -86,7 +86,7 @@ The same calculation gives the same answer for every standard bet on a single-ze
 | Dozen or column | 12 | 2 to 1 | 12/37 | (12×2 - 25)/37 = -1/37 |
 | Red, black, odd, even, low, high | 18 | 1 to 1 | 18/37 | (18×1 - 19)/37 = -1/37 |
 
-Every row ends at -1/37. A pound on red and a pound on number 17 cost exactly the same on average. What differs is the ride: red wins almost half the time and pays small, a single number wins rarely and pays big. The cost is identical.
+Every row ends at -1/37. A pound on red and a pound on number 17 cost exactly the same on average. What differs is the ride: red wins almost half the time and pays small, a single number wins rarely and pays big. The cost is identical, and so is the cost of any mix, from the [James Bond roulette strategy](/guides/james-bond-roulette-strategy/) to the [Drake roulette strategy](/guides/drake-roulette-strategy/).
 
 ## How to work out the house edge for any bet
 
@@ -163,7 +163,7 @@ Wizard of Odds publishes the house edge of most casino games. Its figures assume
 | Roulette, double zero | 5.26% |
 | Baccarat, tie | 14.36% |
 
-Single-zero roulette costs about two and a half times baccarat's banker bet and nearly ten times the best blackjack. The difference is that roulette asks nothing of you: the blackjack figure only holds if every hand is played correctly under those rules, while 2.70% is the same for someone on their first spin as for anyone else. The French table with la partage brings roulette's even-money bets down to the level of baccarat and craps.
+Single-zero roulette costs about two and a half times baccarat's banker bet and nearly ten times the best blackjack. But the blackjack figure only holds if every hand is played correctly, while 2.70% is the same for everyone. The French table with la partage brings roulette's even-money bets down to the level of baccarat and craps.
 
 ## Why systems do not touch it
 

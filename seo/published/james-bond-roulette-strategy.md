@@ -1,11 +1,11 @@
 ---
-title: What Is the James Bond Roulette Strategy? The £200 Spread, Every Outcome, and Its Real Odds
+title: What Is the James Bond Roulette Strategy? Odds and Cost
 slug: james-bond-roulette-strategy
-description: The James Bond roulette strategy is £140 on high, £50 on the 13 to 18 line and £10 on zero. Every outcome worked through, session odds, and why it still costs 2.70%.
-query: james bond roulette strategy
+description: The James Bond roulette strategy is £140 on 19 to 36, £50 on the 13 to 18 line and £10 on zero. It wins 25 spins in 37 yet costs 2.70%, £5.41 a spin.
+query: what is the james bond roulette strategy
 type: guide
 published: 2026-12-14
-modified: 2026-12-14
+modified: 2026-12-28
 related: [roulette-odds-and-payouts-table, best-roulette-bets-by-house-edge, martingale-roulette-explained, what-is-the-house-edge-in-roulette, roulette-table-limits-explained]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
@@ -23,8 +23,23 @@ faq:
     a: Yes. Scale all three bets by the same amount. A £20 version is £14 on high, £5 on the line and £1 on zero. The win rate and the 2.70% cost are the same at any size.
   - q: Did James Bond use this strategy in the books?
     a: There is no good evidence that he did. The big game in Ian Fleming's Casino Royale (1953) is baccarat, and the gambling sites that credit the spread to Fleming do not quote the passage. Treat the name as a label rather than a piece of history.
+  - q: What numbers does the James Bond strategy cover?
+    a: Zero and every number from 13 to 36, which is 25 of the 37 pockets on a single-zero wheel. The only numbers it does not cover are 1 to 12, and any of those loses the whole spread.
+  - q: How much money do you need for the James Bond strategy?
+    a: Count it in spreads. With ten spreads behind you (£2,000 at £200 a spin, or £200 at £20) the chance of running too low to place the next full spread is 0.5% in 20 spins, 9% in 50 and 28% in 100. With five spreads it is 20% within 20 spins.
+  - q: Is the James Bond strategy better than Martingale?
+    a: Neither changes the 2.70% cost. The James Bond spread keeps the same stake every spin, so the worst spin costs £200 and no losing run forces a bigger bet. Martingale doubles after each loss, so it wins small more often, but one long losing run costs everything staked, £1,275 after eight losses from £5.
+  - q: Does the James Bond strategy work on American roulette?
+    a: It costs twice as much there. The £10 zero chip does not cover 00, so 13 of 38 numbers lose, the win rate falls to 65.8% and the expected loss rises to £10.53 a £200 spin, the American house edge of 5.26%.
+howto:
+  - Choose a unit. The classic version uses £10, which makes a £200 spread.
+  - Put 14 units on high, the numbers 19 to 36.
+  - Put 5 units on the six-number line that covers 13 to 18.
+  - Put 1 unit straight up on zero.
+  - Spin, collect any win and place the same 20 units again. The stake never changes.
+  - Set a stop-loss and a stop-win before the first spin and leave when you reach either one.
 ---
-The James Bond roulette strategy is a fixed spread of three bets placed every spin: £140 on high (19 to 36), £50 on the six-number line 13 to 18, and £10 on zero. That covers 25 of the 37 pockets on a single-zero wheel, so it wins about two spins in three and pays £80, £100 or £160 when it does. The twelve uncovered pockets, 1 to 12, lose the whole £200. Work the four outcomes through and the expected result is a loss of £5.41 a spin: 2.70% of the stake, the same house edge as one chip on red.
+The James Bond roulette strategy is a fixed three-part bet placed on every spin: 14 units on high (19 to 36), 5 on the six-number line 13 to 18 and 1 on zero, usually played as £140, £50 and £10. It covers 25 of the 37 pockets, so it wins about two spins in three and pays £80, £100 or £160. The twelve uncovered pockets, 1 to 12, lose the whole £200. Work the four outcomes through and the expected result is a loss of £5.41 a spin: 2.70% of the stake, the same house edge as one chip on red.
 
 ## The bets
 
@@ -36,6 +51,19 @@ The James Bond roulette strategy is a fixed spread of three bets placed every sp
 | Total | 25 of 37 covered | £200 | |
 
 The stake never changes. Win or lose, the same £200 goes down on the next spin, so this is a coverage pattern rather than a progression like [Martingale](/guides/martingale-roulette-explained/). Nothing covers 1 to 12.
+
+## How to place it at any stake
+
+The spread is 20 units split 14, 5 and 1, so pick the unit and multiply. The results scale with it.
+
+| Unit | High (19 to 36) | Line (13 to 18) | Zero | Spread | Win on 19 to 36 | Win on 13 to 18 | Win on 0 | Loss on 1 to 12 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| £1 | £14 | £5 | £1 | £20 | +£8 | +£10 | +£16 | -£20 |
+| £2 | £28 | £10 | £2 | £40 | +£16 | +£20 | +£32 | -£40 |
+| £5 | £70 | £25 | £5 | £100 | +£40 | +£50 | +£80 | -£100 |
+| £10 | £140 | £50 | £10 | £200 | +£80 | +£100 | +£160 | -£200 |
+
+On the layout, the six-number line goes on the outside edge of the table where the streets 13 to 15 and 16 to 18 meet. The chip on zero is a plain straight-up bet. Then the same 20 units go down again on every spin, win or lose.
 
 ## Every outcome, worked
 
@@ -65,6 +93,18 @@ Over 100 spins at £200 a spin, £20,000 goes through the table.
 - Expected result: £541 down, which is £5.41 × 100.
 
 The spread around that is wide. Worked exactly, about 35% of 100-spin sessions finish ahead and about 37% finish £1,000 or more down. The median session is £520 down. About a quarter finish worse than £1,440 down and a tenth worse than £2,280 down. At the other end, about a quarter finish more than £380 up and a tenth more than £1,180 up. The longer you play, the more the 2.70% shows through the noise.
+
+## How much money you need
+
+The spread loses all of itself a third of the time, and the losses come in runs. Three uncovered results in a row turn up in 37% of 20-spin sessions, and four in a row in 13%. So count your money in spreads rather than pounds. Worked out exactly, this is how often a bankroll runs too low to place the next full spread:
+
+| Bankroll | At £200 a spin | At £20 a spin | Out within 20 spins | 50 spins | 100 spins | 200 spins |
+| --- | --- | --- | --- | --- | --- | --- |
+| 5 spreads | £1,000 | £100 | 20% | 46% | 65% | 80% |
+| 10 spreads | £2,000 | £200 | 0.5% | 9% | 28% | 52% |
+| 20 spreads | £4,000 | £400 | under 0.1% | under 0.1% | 1.4% | 12% |
+
+A bigger bankroll does not make the spread pay. The share of 20-spin sessions that finish ahead is about 43% whether you bring ten spreads or twenty. What the bankroll decides is how often you get to finish the session at all. The [bankroll guide](/guides/how-to-set-a-roulette-bankroll/) sets out how to size a stake against what you brought.
 
 ## Common add-ons
 
@@ -99,4 +139,4 @@ That sounds good, but the stops don't change the price. Every pound staked still
 
 The 2025 paper in the sources shows that for any staking plan, profit divided by total staked settles at the house edge over the long run. A fixed spread is the simplest case of that.
 
-Spingala's Learn tab has a two-minute James Bond lesson. It covers the spread, the four outcomes and why it is a normal 2.70% bet, then ends with a short quiz. The app labels it "Medium" risk. The lesson's button sends you to the [practice table](/features/practice-table-and-coach/), where you can lay the high bet, the six line and the zero chip yourself with play money. You start with £100, so use the £20 version: £14, £5 and £1. Two limits are worth knowing. The practice table's coach doesn't call James Bond stakes, because there is no stake to change. And the [Systems Lab](/features/systems-lab/) can't run the three-bet spread, since it runs one bet type at a time. A strategy builder that takes several bets at once can, and [the roulette simulator comparison](/compare/spingala-vs-roulette-simulator-apps/) names one. The lesson and the practice table are free. The [edges library's](/features/edges-library/) James Bond entry is part of Spingala Pro, at £4.99 a month after a 7-day free trial.
+Spingala's Learn tab has a two-minute James Bond lesson. It covers the spread, the four outcomes and why it is a normal 2.70% bet, then ends with a short quiz. The app labels it "Medium" risk. The lesson's button sends you to the [practice table](/features/practice-table-and-coach/), where you can lay the high bet, the six line and the zero chip yourself with play money. You start with £100, so use the £20 version: £14, £5 and £1. That is five spreads, so by the table above expect to run out within 20 spins about one time in five. Two limits are worth knowing. The practice table's coach doesn't call James Bond stakes, because there is no stake to change. And the [Systems Lab](/features/systems-lab/) can't run the three-bet spread, since it runs one bet type at a time. A strategy builder that takes several bets at once can, and [the roulette simulator comparison](/compare/spingala-vs-roulette-simulator-apps/) names one. The lesson and the practice table are free. The [edges library's](/features/edges-library/) James Bond entry is part of Spingala Pro, at £4.99 a month after a 7-day free trial.

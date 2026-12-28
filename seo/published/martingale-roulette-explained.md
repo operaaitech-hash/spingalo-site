@@ -120,7 +120,9 @@ The Grand Martingale doubles and adds a unit after each loss, so the win on each
 
 The split martingale is not a Martingale at all in the doubling sense. It is another name for the [Labouchere system](/guides/labouchere-system-explained/): instead of winning a loss back with one doubled bet, you add it to a list and win it back in pieces over several smaller wins. From the 1, 2, 3, 4 list at £5 a unit, eight losses in a row leave you £340 down with a next stake of £65, where the Martingale is £1,275 down and facing a refused £1,280. The price is that it needs a run of wins to finish, and it costs the same 2.70% of everything staked.
 
-The Reverse Martingale, better known as [Paroli](/guides/paroli-system-explained/), doubles after wins instead and resets after a loss or a set number of wins. The risk profile is the opposite: many small losses, occasional bigger wins, same expectation.
+The Reverse Martingale, better known as [Paroli](/guides/paroli-system-explained/), doubles after wins instead and resets after a loss or a set number of wins. The risk profile is the opposite: many small losses, occasional bigger wins, same expectation. The [1-3-2-6 betting system](/guides/1-3-2-6-betting-system/) is a fixed four-step version of the same idea: it needs four wins in a row (5.6%) to collect its 12 units.
+
+Some players drop progressions altogether and cover more of the table at a fixed stake instead. The [James Bond roulette strategy](/guides/james-bond-roulette-strategy/) puts the same £200 on 25 of the 37 numbers every spin, so no losing run ever forces a bigger bet. It still loses a third of its spins, at £200 a time.
 
 Oscar's Grind is the slow alternative people reach for after a Martingale crash: the stake stays level after a loss and rises one unit after a win, for one unit of profit a series. After ten straight losses from £5 its stake is still £5. It has its own way of emptying a bankroll, which [how Oscar's Grind works and how often it busts](/guides/oscars-grind-roulette-system/) sets out.
 
