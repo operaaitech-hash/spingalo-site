@@ -1,11 +1,11 @@
 ---
-title: "Oscar's Grind Roulette System: How It Works, When It Busts"
+title: "Oscar's Grind System: Rules, Bust Odds, Real Cost"
 slug: oscars-grind-roulette-system
-description: Oscar's Grind: same stake after a loss, one unit more after a win, one unit of profit a series. At £5 from £500, 30% of 200-spin sessions go bust.
-query: oscar's grind roulette
+description: "Oscar's Grind strategy: same stake after a loss, one unit more after a win, stop at one unit up. From £500 at £5, 30% of 200-spin sessions go bust."
+query: oscar's grind
 type: guide
 published: 2026-12-21
-modified: 2026-12-21
+modified: 2026-12-29
 related: [martingale-roulette-explained, dalembert-system-explained, paroli-system-explained, how-to-set-a-roulette-bankroll, systems-lab]
 sources:
   - title: Oscar's grind (Wikipedia), for the rule, the 1965 source and the other names
@@ -22,20 +22,26 @@ howto:
   - When the series is one unit ahead, it is finished. Go back to one unit and start a new series.
   - Decide before you start how much you are prepared to lose, and stop when you reach it.
 faq:
-  - q: How does Oscar's Grind work in roulette?
+  - q: How does the Oscar's Grind strategy work?
     a: You bet one unit on an even-money chance such as red. After a loss the stake stays the same. After a win it goes up one unit, but never above what you need to finish the series one unit ahead. Once you are one unit up, the series ends and you start again at one unit.
-  - q: Does Oscar's Grind work?
+  - q: Does the Oscar's Grind system work?
     a: It wins small amounts most of the time and loses a lot now and then. In a million simulated 200-spin sessions at £5 from a £500 bankroll, 61% finished ahead, usually by about £100, and 30% lost the whole £500. The average result was £71 down, which is the 2.70% house edge on the £2,620 staked.
   - q: Is Oscar's Grind safer than Martingale?
     a: Spin for spin, yes. After ten losses in a row from £5 the Oscar's Grind stake is still £5, while Martingale would be asking for £5,120. It is not safe over an evening, though. The stake never comes down inside a series, so a long choppy patch can still empty a bankroll.
   - q: What bankroll do you need for Oscar's Grind?
     a: More than most pages suggest. Over 200 spins at £5 a unit, a £250 bankroll went bust in 49% of simulated sessions, £500 in 30%, £1,000 in 16% and £2,000 in 7%. A bigger bankroll makes a bust rarer. It does not make it go away, and the average loss goes up because more money is staked.
+  - q: Is 25 to 50 units enough for Oscar's Grind?
+    a: Not for an evening. At £5 a unit over 200 spins, 25 units (£125) went bust in 68% of simulated sessions and 50 units (£250) in 49%. Even 100 units (£500) went bust in 30%.
+  - q: Is Oscar's Grind better on a French wheel?
+    a: It costs less. With la partage, where even-money bets get half the stake back when zero lands, 200 spins at £5 from £500 lost £35 on average instead of £71, and went bust 26% of the time instead of 30%. The system is the same; the house edge is half.
+  - q: Can you use Oscar's Grind on bets other than red or black?
+    a: It was written for even-money bets, where a win pays the same as the stake, but it can be applied to others such as a street. On a single-zero wheel every bet carries the same 2.70% edge, so the long-run cost per pound staked does not change. Only the swings do.
   - q: How long does an Oscar's Grind series last?
     a: Usually not long. On a single-zero wheel 48.6% of series end on the first spin, 61% within three spins, 84% within ten and 98% within fifty. About one series in 130 is still open after 100 spins, and those are the ones that do the damage.
   - q: Why is it called Oscar's Grind?
     a: The system was described by Allan Wilson in The Casino Gambler's Guide in 1965. The usual account is that Oscar was a dice player Wilson wrote about. It is also known as Hoyle's Press, and as the Pluscoup progression in French and German.
 ---
-Oscar's Grind works like this: bet one unit on an even-money chance such as red. After a loss, keep the stake the same. After a win, add one unit, but never bet more than you need to finish one unit ahead. Once you are one unit up, the series is over and you go back to one unit. From £5, lose, lose, win runs £5, £5, £5, then £10.
+Oscar's Grind is a roulette betting system that aims to win one unit per series. Bet one unit on an even-money chance such as red. After a loss, keep the stake the same. After a win, add one unit, but never bet more than you need to finish one unit ahead. Once you are one unit up, the series ends and you start again at one unit. It does not beat the 2.70% house edge.
 
 It is usually described as the gentle system, and spin for spin it is. Over an evening it is not. In a million simulated sessions of 200 spins at £5 from a £500 bankroll, 61% finished ahead, typically by about £100, and 30% lost the whole £500. The rest of this page shows the rule, a worked series, and where those numbers come from.
 
@@ -116,18 +122,21 @@ The same 200 spins at £5, with different amounts behind you:
 
 | Bankroll | Finish ahead | Lost the lot | Average result |
 | --- | --- | --- | --- |
+| £125 (25 units) | 31% | 68% | £33 down |
 | £250 | 47% | 49% | £51 down |
 | £500 | 61% | 30% | £71 down |
 | £1,000 | 70% | 16% | £94 down |
 | £2,000 | 75% | 7% | £116 down |
 
-More money makes a bust rarer and bigger. The average loss rises with the bankroll because deeper pockets let the long series run on at higher stakes. The [bankroll guide](/guides/how-to-set-a-roulette-bankroll/) covers choosing a figure you can afford to lose before you sit down.
+You will often read that 25 to 50 units is enough for this system. Over 200 spins it is not: at 25 units, two sessions in three ended with nothing left. More money makes a bust rarer and bigger. The average loss rises with the bankroll because deeper pockets let the long series run on at higher stakes. The [bankroll guide](/guides/how-to-set-a-roulette-bankroll/) covers choosing a figure you can afford to lose before you sit down.
 
 ## The table maximum and the wheel
 
 With Martingale the table maximum is what stops you. With Oscar's Grind it rarely matters. In the 200-spin sessions above, the largest stake in a typical session was £65, and one session in ten saw a stake of £100 or more. A [table limit](/guides/roulette-table-limits-explained/) of £50 barely changed the results: 28% went bust against 30%. It is the bankroll that runs out.
 
 The wheel matters more. On a double-zero wheel the same 200 spins finished ahead 51% of the time, went bust 40% of the time and lost £142 on average, twice the single-zero figure. One series in 48 went £500 down, against one in 70. If there is a choice, [the single-zero wheel is the one to pick](/guides/european-vs-american-roulette-odds/).
+
+A French table with la partage is better again. When zero lands, even-money bets get half the stake back, which halves the edge to 1.35%. The same 200 spins from £500 finished ahead 67% of the time, went bust 26% of the time and lost £35 on average, half the European figure. The [French vs European roulette guide](/guides/french-vs-european-roulette/) explains the rule.
 
 ## Where it comes from, and why it raises after wins
 

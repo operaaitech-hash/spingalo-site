@@ -100,7 +100,7 @@ The payout percentage, often called RTP (return to player), is the share of ever
 | American five-number bet | 7.89% | 92.11% | £78.95 |
 | Triple zero | 7.69% | 92.31% | £76.92 |
 
-The average is only the centre of the spread. Any one night can finish well above or below it, which the section on picking a bet below shows in numbers. Over a very long run the result per pound staked settles on the house edge whatever staking plan you use, which is the finding of the long-run paper listed under Sources. The [maximum stake on a roulette machine](/guides/roulette-table-limits-explained/) in a betting shop is £2; the RTP is the same.
+The average is only the centre of the spread. Any one night can finish well above or below it, which the section on picking a bet below shows in numbers. Over a very long run the result per pound staked settles on the house edge whatever staking plan you use, from Martingale to [Oscar's Grind](/guides/oscars-grind-roulette-system/), which is the finding of the long-run paper listed under Sources. The [maximum stake on a roulette machine](/guides/roulette-table-limits-explained/) in a betting shop is £2; the RTP is the same.
 
 ## Roulette odds over many spins
 

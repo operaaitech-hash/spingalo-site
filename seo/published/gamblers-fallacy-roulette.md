@@ -58,7 +58,7 @@ The fallacy does not change the odds of a spin, so on its own it costs nothing e
 
 ## The opposite error
 
-Some players reason the other way: red is on a streak, so bet red. On a fair wheel this is equally wrong and equally harmless as a single bet. It becomes expensive the same way, when the belief changes the size of the stake. [Paroli](/guides/paroli-system-explained/) is the disciplined version of streak-riding: Spingala's Paroli lesson doubles after a win and resets after three wins or any loss, so the streak length is fixed in advance and a failed streak costs one unit.
+Some players reason the other way: red is on a streak, so bet red. On a fair wheel this is equally wrong and equally harmless as a single bet. It becomes expensive the same way, when the belief changes the size of the stake. [Paroli](/guides/paroli-system-explained/) is the disciplined version of streak-riding: Spingala's Paroli lesson doubles after a win and resets after three wins or any loss, so the streak length is fixed in advance and a failed streak costs one unit. The [1-3-2-6 betting system](/guides/1-3-2-6-betting-system/) fixes it at four wins, which come in a row 5.6% of the time on an even-money bet.
 
 ## What to do with this
 
