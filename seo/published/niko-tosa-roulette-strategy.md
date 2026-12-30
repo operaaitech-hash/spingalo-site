@@ -1,11 +1,11 @@
 ---
-title: Niko Tosa's Roulette Strategy: How He Beat the Ritz
+title: Niko Tosa Roulette Strategy: How He Won £1.3m
 slug: niko-tosa-roulette-strategy
-description: Niko Tosa won about £1.3m at the Ritz in 2004 by reading the ball on one flawed wheel, not with a betting system. What he did, and why it can't be copied.
+description: The Niko Tosa roulette strategy was no system: he read the ball on one flawed Ritz wheel in 2004 and won about £1.3m. How it worked, and why it fails now.
 query: niko tosa roulette strategy
 type: guide
 published: 2026-12-19
-modified: 2026-12-19
+modified: 2026-12-30
 related: [is-roulette-rigged, edges-library, gamblers-fallacy-roulette, what-is-the-house-edge-in-roulette, spingala-vs-paid-roulette-systems]
 sources:
   - title: The Gambler Who Beat Roulette, Kit Chellel, Bloomberg Businessweek, 5 April 2023
@@ -19,6 +19,12 @@ sources:
   - title: GambleAware, safer gambling information
     url: https://www.begambleaware.org
 faq:
+  - q: How did Niko Tosa win at roulette?
+    a: By predicting roughly where the ball would land on one old wheel at the Ritz, not by staking. He waited six or seven seconds after the launch, then covered the slice of the wheel he expected, up to 15 numbers, before betting closed. Bloomberg's sources put it down to a tilted, predictable wheel and years of practice.
+  - q: Is the Niko Tosa story true?
+    a: The core of it is on the record. The BBC reported the arrests in March 2004, police found no evidence of cheating, no charges were brought and the Ritz paid out. The detail of how he did it rests on Bloomberg's 2023 reporting and on Tosa's own account, which cannot be checked independently.
+  - q: What is clocking in roulette?
+    a: Timing the ball and the spinning rotor to estimate where the ball will drop, either by eye or with a hidden device. Casinos call the by-eye version cerebral clocking. It only gives an edge on a wheel with a flaw such as a tilt, and using a device to predict the ball can be a criminal offence in the UK.
   - q: Who is Niko Tosa?
     a: A Croatian roulette player, playing under a name that is not his real one, whose group won about £1.3 million at the Ritz Club in London in March 2004. Bloomberg Businessweek traced him to the Dubrovnik area in 2022 and published his account in April 2023.
   - q: How much did Niko Tosa win at the Ritz?
@@ -32,7 +38,16 @@ faq:
   - q: Does the Niko Tosa strategy work on online roulette?
     a: No. Online roulette that runs on a random number generator has no ball or wheel to watch at all. For live-dealer wheels, Bloomberg reports that operators built software to track each wheel in real time and that some use random rotor speed, which slows the wheel differently on every spin.
 ---
-Niko Tosa's roulette strategy was not a betting system. Tosa, a Croatian playing under an assumed name, won about £1.3 million at London's Ritz Club in March 2004 by watching the ball for six or seven seconds after the croupier launched it, then covering the slice of the wheel he expected it to land in, up to 15 numbers at once. It worked because he had picked one old wheel he could read. On a sound modern wheel, or online, there is nothing to read.
+The Niko Tosa roulette strategy was not a betting system. Tosa, a Croatian playing under an assumed name, won about £1.3 million at London's Ritz Club in March 2004 by watching the ball for six or seven seconds after the croupier launched it, then covering the slice of the wheel he expected it to land in, up to 15 numbers at once. It worked because he had picked one old wheel he could read. On a sound modern wheel, or online, there is nothing to read.
+
+| Quick facts | As reported |
+| --- | --- |
+| Where and when | Ritz Club, London, 15 to 16 March 2004 |
+| Who | Tosa, Nenad Marjanovic and Livia Pilisi |
+| Won | £310,000 (Tosa) and £684,000 (Marjanovic) that night; about £1.3m with earlier sessions |
+| Method | Late bets on a slice of the wheel, up to 15 numbers, on one worn wheel |
+| Device found | None: no laser, earpieces, wiring or timers |
+| Outcome | Arrested, not charged; the Ritz paid |
 
 ## What happened at the Ritz
 
@@ -67,6 +82,18 @@ So a modest but genuine prediction, a few pockets ruled out, turns a 2.70% loss 
 ## The same chips on a fair wheel
 
 Take away the prediction and Tosa's betting pattern is an ordinary spread. Covering 15 numbers with one chip each wins 15 times in 37, or 40.5% of spins. A win returns 36 chips for 15 staked, 21 up; a loss costs 15. Per spin that is (15/37)(21) + (22/37)(-15) = -15/37 chips, which is 2.70% of what you staked, exactly the price of a single chip on red. Neighbours bets are a layout for placing chips quickly, not a better bet.
+
+Some online retellings say Tosa also used the French call bets on the racetrack. Bloomberg's account only describes neighbours bets, but the sum is the same for all of them, because each call bet is a bundle of ordinary splits, corners and straight-ups. At £1 a chip on a fair single-zero wheel:
+
+| Sector bet | Chips | Numbers covered | Hits per spin | Average cost per spin |
+| --- | --- | --- | --- | --- |
+| Neighbours (a number and two either side) | 5 | 5 | 13.5% | 14p |
+| Orphelins | 5 | 8 | 21.6% | 14p |
+| Tiers du cylindre | 6 | 12 | 32.4% | 16p |
+| Tosa's widest spread | 15 | 15 | 40.5% | 41p |
+| Voisins du zéro | 9 | 17 | 45.9% | 24p |
+
+Every row is 1/37 of the stake, the same 2.70% (see [French vs European roulette](/guides/french-vs-european-roulette/) for which numbers each call bet covers). Covering more of the wheel makes hits more frequent and does nothing to the cost.
 
 What made the Ritz staff nervous was the pattern of wins. Bloomberg reports the group hit as often as not over hundreds of spins, with runs of eight, ten and thirteen hits in a row. Covering the full 15 numbers on a fair wheel, eight hits in a row from a given spin has a chance of about 1 in 1,370, and thirteen about 1 in 125,000. Runs like that, kept up over hundreds of spins, are what a wheel without a flaw does not produce.
 

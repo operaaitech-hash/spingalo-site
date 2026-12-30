@@ -155,10 +155,10 @@ Zero is not red or black, odd or even, low or high, and belongs to no dozen or c
 Since every standard bet costs the same per pound, the choice is about the shape of the session rather than its average. Spend £10 a spin for 100 spins on a European wheel and the average loss is £27 whichever bet you pick. But:
 
 - On red, you win about 49 of the 100 spins and the balance moves in £10 steps. A typical session finishes somewhere between £100 down and £50 up.
-- On a single number, you win about 2.7 spins in 100, each returning £360. Two wins leaves you £280 down, three wins £80 up, and about three sessions in ten finish £400 or more ahead. One in fifteen wins nothing at all and loses the full £1,000.
+- On a single number, you win about 2.7 spins in 100, each returning £360. Two wins leaves you £280 down, three wins £80 up, and about three sessions in ten finish £400 or more ahead. One in fifteen loses the full £1,000. There is no [best number to bet on](/guides/best-number-to-bet-on-in-roulette/).
 - Dozens and corners sit in between.
 - [How much to bet on roulette](/guides/how-to-set-a-roulette-bankroll/) is a separate question: about 1% to 2% of your bankroll a spin on red.
-- Several bets at once just combine these shapes and still cost 2.70%. The [James Bond roulette strategy](/guides/james-bond-roulette-strategy/) covers 25 numbers with £200; the [Drake roulette strategy](/guides/drake-roulette-strategy/) stacks 12 inside bets around 11.
+- Several bets at once still cost 2.70%: the [James Bond roulette strategy](/guides/james-bond-roulette-strategy/) (25 numbers), the [Drake roulette strategy](/guides/drake-roulette-strategy/) (12 bets around 11). The [Niko Tosa roulette strategy](/guides/niko-tosa-roulette-strategy/) won on a flawed wheel.
 
 Spingala's edges library puts it this way: which box you pick changes the swings, not the cost. The same goes for staking plans, as [the best roulette betting system test](/guides/best-roulette-betting-system/) shows with nine of them. The [practice table](/features/practice-table-and-coach/) lets you place each of these bets with play money, alone or when you [play roulette with friends](/features/betting-buddies/), and Spingala's [roulette strategy simulator](/features/systems-lab/) shows the spread of thousands of sessions on any of them. For other tools, [the best roulette simulator apps compared](/compare/spingala-vs-roulette-simulator-apps/) sets out five.
 

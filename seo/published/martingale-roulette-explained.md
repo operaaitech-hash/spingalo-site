@@ -112,7 +112,7 @@ That is not a coincidence of the example. Over any long stretch, the money a sta
 
 It does not change the expected result. It changes the shape of the results. Flat betting £5 a spin gives you lots of small ups and downs and a slow drift down of about 13.5p a spin. Martingale gives you a long run of small, steady wins and then one large loss. The paper on [Labouchere](/guides/labouchere-system-explained/) in the sources describes the same trade for a related system: a higher chance of a small win, bought with a bigger and rarer loss.
 
-If you enjoy a session that usually ends a little up and you can genuinely afford the occasional big loss, that is a choice you can make with your eyes open. The mistake is thinking you have found a way to beat the wheel. You have found a way to rearrange the same loss.
+If you enjoy a session that usually ends a little up and you can genuinely afford the occasional big loss, that is a choice you can make with your eyes open. The mistake is thinking you have found a way to beat the wheel. You have found a way to rearrange the same loss. The best-known player who did beat the wheel, as the [Niko Tosa roulette strategy](/guides/niko-tosa-roulette-strategy/) story shows, did it by reading a flawed wheel, not by staking.
 
 ## The variants, briefly
 

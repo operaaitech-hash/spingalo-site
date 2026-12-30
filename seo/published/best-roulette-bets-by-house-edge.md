@@ -38,7 +38,7 @@ Ranked by house edge, roulette bets fall into a handful of tiers, and only three
 | 4 | Any bet | Triple zero | 7.69% |
 | 5 | Five-number bet (0, 00, 1, 2, 3) | Double zero | 7.89% |
 
-The Atlantic City rule is the double-zero version of la partage: half of an even-money stake comes back when 0 or 00 lands, which works out at (18/38 × 1) + (18/38 × -1) + (2/38 × -0.5) = -1/38 = -2.63%. Outside that rule there are no other tiers. A corner is not cheaper than a straight-up; a dozen is not dearer than a column. The payouts on a single-zero wheel are all set one unit short of fair, and the shortfall is 1/37 of the stake on every one of them.
+The Atlantic City rule is the double-zero version of la partage: half of an even-money stake comes back when 0 or 00 lands, which works out at (18/38 × 1) + (18/38 × -1) + (2/38 × -0.5) = -1/38 = -2.63%. Outside that rule there are no other tiers. A corner is not cheaper than a straight-up; a dozen is not dearer than a column; and there is no [best number to bet on](/guides/best-number-to-bet-on-in-roulette/), since 17 costs what 0 does. The payouts on a single-zero wheel are all set one unit short of fair, and the shortfall is 1/37 of the stake on every one of them.
 
 ## Why red and 17 cost the same
 

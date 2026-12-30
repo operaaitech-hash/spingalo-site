@@ -126,7 +126,7 @@ On an American double-zero wheel the same 200 spins from £500 finish ahead 54% 
 
 Each completed cycle is worth one unit. Cycles are short when wins come early and very long when they do not. Over a session, the net result is cycles completed minus the cost of any run that is cut off at the table limit or the bottom of the bankroll. Average over enough sessions and the result is the house edge on total stakes: a 2025 paper in the sources shows that profit over total staked converges to the house edge for every staking strategy, and Fibonacci stakes a lot during its recoveries.
 
-That is why Spingala labels Fibonacci "High" risk, alongside [Labouchere](/guides/labouchere-system-explained/), with [d'Alembert](/guides/dalembert-system-explained/) and [Oscar's Grind](/guides/oscars-grind-roulette-system/) at medium and Martingale at very high. The label is about the size and frequency of the bad nights, not the price, which is the same for all of them.
+That is why Spingala labels Fibonacci "High" risk, alongside [Labouchere](/guides/labouchere-system-explained/), with [d'Alembert](/guides/dalembert-system-explained/) and [Oscar's Grind](/guides/oscars-grind-roulette-system/) at medium, the [1-3-2-6 betting system](/guides/1-3-2-6-betting-system/) at low and Martingale at very high. The label is about the size and frequency of the bad nights, not the price, which is the same for all of them.
 
 ## Where the name comes from
 
