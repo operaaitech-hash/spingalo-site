@@ -26,7 +26,7 @@ faq:
   - q: Can I send someone a system?
     a: Yes. A system card, say Fibonacci with a £5 unit, goes into the table chat, and the person who receives it taps Load on my table to set it up on their own practice table with one tap.
   - q: Does it work on Android and iPhone?
-    a: Spingala is on Google Play for Android now. The iPhone app is on its way; it is waiting for Apple's review. Until then, the rest of the app can be tried in a browser from the home page.
+    a: Yes. Spingala is on the App Store for iPhone and on Google Play for Android, and the practice table also runs in a browser from the home page.
   - q: Is Spingala a social casino?
     a: No. There are no chips for sale, no prizes, no leaderboard and no way to bet against another player. It is a roulette learning app for adults, 18+, and Buddies is the part you share with friends.
 ---
@@ -78,6 +78,6 @@ The rules are in the [terms](/terms.html), and the [Spingala privacy policy](/pr
 
 ## Where to get it, and what it costs
 
-Buddies is free, along with the [plain-English course](/features/learn-course/) and the practice table. Spingala is on Google Play for Android now, and the iPhone app is on its way while it waits for Apple's review. Spingala Pro (£4.99 a month after a 7-day free trial) adds the full edges library and every system in the [Systems Lab](/features/systems-lab/), but you do not need it to play with friends.
+Buddies is free, along with the [plain-English course](/features/learn-course/) and the practice table. Spingala is free on the App Store for iPhone and on Google Play for Android. Spingala Pro (£4.99 a month after a 7-day free trial) adds the full edges library and every system in the [Systems Lab](/features/systems-lab/), but you do not need it to play with friends.
 
 It is not a social casino and it is not multiplayer gambling. Buddies has no chips to buy, no balance shared between players, no leaderboard with prizes and no way to bet against each other. It is a shared place to learn, and it is for adults: Spingala is 18+.

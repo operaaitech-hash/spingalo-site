@@ -16,7 +16,7 @@ faq:
   - q: What is the best app to learn roulette?
     a: It depends on what you want to learn. To deal roulette in a casino, a dealer-training app that drills payouts and picture bets is the right tool. To learn how the game works as a player, what each bet pays and costs, and what betting systems really do, Spingala's course is built for that, with a practice table and a simulator alongside.
   - q: Is there a free app to learn roulette?
-    a: Yes. Spingala's 16 lessons are in the free tier, along with the practice table with play money and Betting Buddies. It is on Google Play for Android now, the iPhone app is on its way, and the practice table runs free in your browser.
+    a: Yes. Spingala's 16 lessons are in the free tier, along with the practice table with play money and Betting Buddies. It is free on iPhone and Android, and the practice table also runs free in your browser.
   - q: How long does it take to learn roulette?
     a: The basics take about 17 minutes in Spingala's course: seven lessons of two or three minutes each. The nine system lessons add about 22 minutes, so the whole course is labelled at 39 minutes. Most people do the basics in one sitting and the systems one at a time.
   - q: Do I need to know anything first?
@@ -90,4 +90,4 @@ It will not teach you a way to win. The lesson on betting systems says so in as 
 
 ## Where to get it
 
-The whole course is in Spingala's free tier, with the practice table, Betting Buddies and the free entries in the edges library. Spingala Pro (£4.99 a month after a 7-day free trial) adds the full edges library, every system in the Lab, the bias tracker and the calculators; you do not need it for the lessons. Spingala is on Google Play for Android now, the iPhone app is on its way, and the practice table runs free in your browser. Play money only, 18+.
+The whole course is in Spingala's free tier, with the practice table, Betting Buddies and the free entries in the edges library. Spingala Pro (£4.99 a month after a 7-day free trial) adds the full edges library, every system in the Lab, the bias tracker and the calculators; you do not need it for the lessons. Spingala is free on iPhone and Android, and the practice table also runs free in your browser. Play money only, 18+.
