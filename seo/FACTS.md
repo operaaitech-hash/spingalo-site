@@ -3,9 +3,9 @@
 Written 2026-12-07 from the app code (~/Desktop/SPINGALA/app: src/data/lessons.ts, edges.ts, myths.ts, src/lib/sim.ts, coach.ts, bias.ts, iap.ts, README.md) and the live site. Pages may state a product fact only if it is here or on the site. Never promise winnings. Never link to or recommend a casino.
 
 ## What Spingala is
-- An education and bankroll tool for roulette on iPhone. Play money only: no real-money gambling, no deposits, no links to gambling operators. 18+.
-- App Store record 6838870080 (bundle com.spingala.app, version 1.1.0), publisher Opera AI Limited. Status 2026-12-07: Waiting for Review, NOT live. Until it is live every call to action goes to the "Try it in your browser" section on the home page (https://spingala.app/#try), where the real app runs in the page.
-- Store status rechecked 2026-12-22: Google Play is LIVE (UK): "Spingala: Learn Roulette", com.spingala.app, https://play.google.com/store/apps/details?id=com.spingala.app, free with Spingala Pro £4.99 a month (7-day free trial). Every Play badge links through /go/google-play/?src=<slug>. The iPhone app is NOT live yet: version 1.0 has been waiting for Apple review since 8 Dec (Apple lookup for id 6838870080 returns 0 results). So say "on Google Play for Android now, iPhone app on its way"; never say there is no Android app. The browser version on the home page (#try) also works.
+- An education and bankroll tool for roulette on iPhone and Android. Play money only: no real-money gambling, no deposits, no links to gambling operators. 18+.
+- App Store record 6838870080 (bundle com.spingala.app), publisher Opera AI Limited. Approved by Apple and LIVE on the App Store from 2026-12-30: https://apps.apple.com/gb/app/spingala/id6838870080 (174 territories). Every App Store link goes through /go/app-store/?src=<slug>.
+- Store status 2026-12-30: LIVE on both stores. Google Play: "Spingala: Learn Roulette", com.spingala.app, https://play.google.com/store/apps/details?id=com.spingala.app. App Store: "Spingala: Learn Roulette". Free with Spingala Pro £4.99 a month (7-day free trial). Say "free on iPhone and Android". The browser version on the home page (#try) also works.
 - Social profiles: TikTok https://www.tiktok.com/@spingala, Facebook https://www.facebook.com/profile.php?id=61597522924824.
 - Five tabs: Home, Learn, Play, Buddies, Tools.
 - Contact: opera@operasolutions.tech (as on the site's support page). Helpline shown in the footer: 0808 8020 133 (National Gambling Helpline, run by GamCare); begambleaware.org.

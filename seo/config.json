@@ -3,7 +3,7 @@
   "siteUrl": "sc-domain:spingala.app",
   "siteName": "Spingala",
   "appStoreId": "6838870080",
-  "appLive": false,
+  "appLive": true,
   "appStoreUrl": "https://spingala.app/#try",
   "providerId": "128595248",
   "ctaLabel": "Try Spingala in your browser",

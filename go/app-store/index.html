@@ -6,13 +6,13 @@
 <script>
 (function(){
   var q=new URLSearchParams(location.search), src=(q.get('src')||'direct').replace(/[^a-z0-9-]/gi,'').slice(0,80);
-  var live=false;
-  var url=live ? "https://spingala.app/#try" + '&ct=web_g_' + src : "https://spingala.app/#try";
+  var live=true;
+  var url=live ? "https://apps.apple.com/app/apple-store/id6838870080?mt=8&pt=128595248" + '&ct=web_g_' + src : "https://apps.apple.com/app/apple-store/id6838870080?mt=8&pt=128595248";
   try{ localStorage.setItem('spingala_src', src); }catch(e){}
   document.addEventListener('DOMContentLoaded',function(){ var a=document.getElementById('l'); if(a) a.href=url; });
   setTimeout(function(){ location.replace(url); }, 60);
 })();
 </script></head>
-<body><div><img src="/assets/tile-64.png" alt="" /><p>Opening Spingala. <a id="l" href="https://spingala.app/#try">Continue</a> if nothing happens.</p></div>
+<body><div><img src="/assets/tile-64.png" alt="" /><p>Opening Spingala. <a id="l" href="https://apps.apple.com/app/apple-store/id6838870080?mt=8&pt=128595248">Continue</a> if nothing happens.</p></div>
 <script src="/go.js" data-site="spingala" defer></script>
 </body></html>
