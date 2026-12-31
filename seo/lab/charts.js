@@ -177,7 +177,7 @@ function lanes(lanes, { measure = "reached the target" } = {}) {
         const lx = Math.max(...leads.map((d) => d.v));
         const names = leads.length > 2 ? `${leads.length} systems level` : leads.map((d) => d.name).join(", ");
         // One row of names when both fit; a second row only when they would touch (about 6.1px a character).
-        const leadText = `${names} ${pct1(lx)}`, cw = 6.1;
+        const leadText = leads.length > 2 ? names : leads.length === 2 ? `${names}, level` : `${names} ${pct1(lx)}`, cw = 6.1;
         const baseEnd = base ? (base.v < 12 ? X(base.v) + `${base.name} ${pct1(base.v)}`.length * cw : X(base.v) + (`${base.name} ${pct1(base.v)}`.length * cw) / 2) : -Infinity;
         const clear = X(lx) + 6 - leadText.length * cw > baseEnd + 10;
         g += text(X(lx) + 6, cy + (clear ? 24 : 40), leadText, "lc-name", "end");
