@@ -160,6 +160,8 @@ details.lab-table .table-wrap{margin-bottom:0;max-height:420px;overflow:auto}
 .lab-recipe{padding-left:22px}
 .lab-recipe li{margin-bottom:14px}
 .lab-rules td:first-child{white-space:nowrap;color:var(--ivory)}
+/* column names break only after an underscore, never inside a word */
+.lab-rules td:first-child code{overflow-wrap:normal}
 @media (max-width:640px){
   .lab .article-body table{font-size:13px}
   .lab .article-body th,.lab .article-body td{padding:10px 4px}

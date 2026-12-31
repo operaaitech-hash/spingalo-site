@@ -31,7 +31,7 @@ const PAPER = { title: "S. N. Ethier and L. C. Stefanello, Long-term behavior of
 const sentenceName = (id, name) => (id === "flat" ? "flat betting" : name);
 
 function buildLab(ctx) {
-  const { ROOT, SITE, CFG, TODAY, esc, markdown, parseFrontmatter, shell, nextStep, prettyDate, ctaBlock, all } = ctx;
+  const { ROOT, SITE, CFG, esc, markdown, parseFrontmatter, shell, nextStep, prettyDate, ctaBlock, all } = ctx;
   let inline = ctx.inline;
   // LAB_JSON points the build at another export. It is for tests only, together with LAB_DRY (see build.js).
   const L = JSON.parse(fs.readFileSync(process.env.LAB_JSON || path.join(__dirname, "data", "lab.json"), "utf8"));
@@ -40,9 +40,10 @@ function buildLab(ctx) {
   const warnings = [];
 
   // ---- dates. "Updated" on a page is the date of the newest run in the export, and nothing else moves it.
-  // datePublished is the day the pages first went live (release.json), never the date of the run.
-  const firstLive = REL.firstLive || TODAY;
-  if (!REL.firstLive) warnings.push("seo/lab/release.json has no firstLive date: JSON-LD datePublished uses today's date until it is set on the day the Lab pages go live");
+  // datePublished is the day the pages first went live (release.json). Until that is set it is the date of the
+  // record's first run, never the build day, so a rebuild with no new nights changes no date.
+  const firstLive = REL.firstLive || L.firstRun;
+  if (!REL.firstLive) warnings.push("seo/lab/release.json has no firstLive date: JSON-LD datePublished uses the record's first run date until it is set on the day the Lab pages go live");
   const modified = L.lastRun > firstLive ? L.lastRun : firstLive;
   const lastmod = REL.firstLive ? modified : L.lastRun;
   const recordDate = L.batches.length === 1 ? `Simulated record of ${prettyDate(L.lastRun)}` : `Simulated record, updated ${prettyDate(L.lastRun)}`;
@@ -548,7 +549,7 @@ ${source(`Cut by limit is the share of nights in which the table maximum held a 
         ${p(`**Versions.** This is version ${L.gridVersion} of the settings, first run on ${prettyDate(L.firstRun)}. A change to the settings or to the app's rules would start a new version with its own first run, and this one would stay as it is, dated.`)}
         <h2 id="download">The download</h2>
         ${p(`[The CSV file](${CSV_URL}) has one row per system and setting, ${F.int(tot.settingsPrinted)} rows. Its columns are:`)}
-        ${table(["Column", "Meaning"], csvCols.map(([k, v]) => [`<code>${k}</code>`, esc(v)]), "lab-rules")}
+        ${table(["Column", "Meaning"], csvCols.map(([k, v]) => [`<code>${k.replace(/_/g, "_<wbr>")}</code>`, esc(v)]), "lab-rules")}
         <h2 id="errors">Reporting an error</h2>
         ${p(`If a figure looks wrong, or a rebuild does not match the test vector, write to us through the [support page](/support.html). A confirmed error is corrected in the record and noted on this page.`)}
         ${sourcesBlock([

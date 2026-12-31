@@ -16,7 +16,7 @@ faq:
   - q: "Why does Labouchere reach the target a little more often than Martingale?"
     a: "The gap is about three tenths of a point on this setting, and the two plans pay the same price. Labouchere {{d|outcome}}. Martingale {{o.martingale.d|outcome}}. Labouchere's nights are shorter, so it stakes less in total ({{d.L.avgStaked|gbp0}} a night against {{o.martingale.d.L.avgStaked|gbp0}}), and that is the whole of the difference between the two averages. Per £100 staked both pay the house edge."
   - q: "What does a low table maximum do to Labouchere?"
-    a: "It caps the plan from the first spin. With a £50 maximum the opening stake is already at the limit, so every later stake is held there. The limit cut a stake in {{s.m50.cutByTable|pct1}} of the simulated nights, nights lasted {{s.m50.L.avgSpins|int}} spins on average instead of {{d.L.avgSpins|int}}, and the plan {{s.m50|outcome}}."
+    a: "It caps the plan from the first spin. With a £50 maximum the opening stake is already at the limit, so no later stake can go above it. The limit cut a stake in {{s.m50.cutByTable|pct1}} of the simulated nights, nights lasted {{s.m50.L.avgSpins|int}} spins on average instead of {{d.L.avgSpins|int}}, and the plan {{s.m50|outcome}}."
 ---
 assert Math.abs(stake["50"] - 23.67) < 0.3
 assert Object.values(o).every((x) => x.d.L.avgSpins >= d.L.avgSpins)
@@ -41,7 +41,7 @@ The Lab's Labouchere starts from the line 1-2-3-4, in units of £10. The stake i
 
 **Every loss makes the line longer and the next stake bigger.** A win crosses off two numbers and a loss adds one, so the plan can take roughly two losses for every win and still finish the line. It fails when losses come faster than that for long enough that the stake outgrows the £500. In {{d.cutByMoney|pct1}} of the simulated nights a stake had to be cut to the money left. Over every night, the plan {{d|outcome}}.
 
-**Losing nights give less warning than Martingale's.** Of the Labouchere nights that lost the bankroll, {{d.bustWasAhead|pct1}} had been ahead at some point. For Martingale the figure is {{o.martingale.d.bustWasAhead|pct1}}. A Labouchere night that opens with a loss is behind from the first spin, with a longer line to clear before it is level again.
+**Losing nights are less likely to have been ahead first.** Of the Labouchere nights that lost the bankroll, {{d.bustWasAhead|pct1}} had been ahead at some point. For Martingale the figure is {{o.martingale.d.bustWasAhead|pct1}}. A single win puts a Martingale night back in front, as long as its stake has not been cut. Labouchere can need more than one. After two opening losses, of £50 and £60, it is £110 down, and a win on the next stake, £70, still leaves it £40 down.
 
 **On long odds the nights split almost in half.** Put the same line on a corner, four numbers paying 8 to 1, and a single win pays eight times its stake. There the plan {{s.corner|outcome}}. The simulated nights that ended in profit finished {{s.corner.aheadMean|gbp0}} ahead on average, and the average over all nights is still {{s.corner.L.mean|result}}. With the lost-bankroll share that close to a half, the middle night is not a steady figure: it was {{s.corner.median|result}} in this sample, and would be the whole £500 down if a little over half the nights were lost.
 
