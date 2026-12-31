@@ -105,7 +105,7 @@ ${main}
         <label>Sort by <select id="sort"><option value="per">Value for each £10 played</option><option value="value">Biggest value</option><option value="play">Lowest spend</option></select></label>
       </div>
       <p class="co-count" id="count" aria-live="polite">${O.length} offers, best value for each £10 played first.</p>
-      <ul class="co-list" id="list">
+      <ul class="co-list" id="list" data-checked="${D.checked}" data-day="${day}">
 ${[...ranked, ...live, ...match].sort(byPer10).map(row).join("\n")}
       </ul>
       <p class="co-note">New customers, 18+. Offers belong to the casinos and can change at any time, so check the terms on their site before you join. "Spins worth" is the number of spins times the value of each, and winnings vary. No casino pays to be listed. <a href="/casino-offers/how-we-check/">How we check</a>. <a href="/casino-offers/data.csv">Download the list</a>.</p>
@@ -130,7 +130,7 @@ ${[...ranked, ...live, ...match].sort(byPer10).map(row).join("\n")}
     lede: `Win it, keep it. On ${day}, <strong>${cash.length} licensed UK casinos</strong> pay the winnings from their welcome spins straight out as cash. ${esc(topCash.casino)} has the most: ${topCash.spins} spins worth ${money(topCash.value)}${topCash.noDeposit ? `, ${topCash.noDeposit} of them with no deposit` : ""}.`,
     title: "Free Spins No Wagering UK: Today's Offers Compared · Spingala",
     description: `${cash.length} licensed UK casinos that pay free spins winnings as cash, with no wagering. Compared in pounds and checked every day. New customers, 18+.`,
-    main: `<ul class="co-list" id="list">
+    main: `<ul class="co-list" id="list" data-checked="${D.checked}" data-day="${day}">
 ${cash.map(row).join("\n")}
       </ul>
       <p class="co-note">New customers, 18+. Winnings vary. An offer is listed here only when the casino's own page or terms say winnings are cash or carry no wagering. Checked ${day}. <a href="/casino-offers/">All offers</a>. <a href="/casino-offers/how-we-check/">How we check</a>.</p>
@@ -233,9 +233,11 @@ ${cash.map(row).join("\n")}
   };
 }
 
-// Filters, sorting, and hiding anything whose end time has passed since the page was built.
+// Filters, sorting, hiding anything whose end time has passed since the page was built, and saying so plainly if the list
+// itself was last checked more than two full days ago.
 const CLIENT = `(function(){var l=document.getElementById('list'),t=document.getElementById('tools'),c=document.getElementById('count');if(!l)return;
 var r=[].slice.call(l.children),now=new Date();r=r.filter(function(x){var e=x.dataset.ends;if(e&&new Date(e.length>10?e+':59':e+'T23:59:59')<now){x.remove();return false}return true});
+var k=l.dataset.checked;if(k&&now-new Date(k+'T00:00:00')>3*864e5){var h=document.querySelector('h1'),b=document.createElement('p');h.innerHTML=h.innerHTML.replace("Today's UK","UK");b.className='notice';b.id='stale';b.textContent='Last checked on '+l.dataset.day+'. Offers move quickly, so check the casino page for the latest.';l.parentNode.insertBefore(b,l)}
 if(!t)return;t.hidden=false;var f='all',s=document.getElementById('sort'),words={per:'best value for each £10 played first',value:'biggest value first',play:'lowest spend first'};
 var ok={all:function(){return 1},cash:function(d){return d.cash==='1'},ten:function(d){return +d.play>0&&+d.play<=10},free:function(d){return d.free==='1'},live:function(d){return d.kind==='live'},match:function(d){return d.kind==='match'}};
 function go(){var n=0;r.slice().sort(function(a,b){var x=a.dataset,y=b.dataset;return s.value==='play'?((+x.play||1e9)-(+y.play||1e9))||(y.per-x.per):s.value==='value'?(y.value-x.value)||(y.per-x.per):(y.per-x.per)||(y.cash-x.cash)||(y.value-x.value)}).forEach(function(x){var v=!!ok[f](x.dataset);x.hidden=!v;if(v)n++;l.appendChild(x)});c.textContent=n+(n===1?' offer':' offers')+', '+words[s.value]+'.'}

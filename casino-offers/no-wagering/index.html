@@ -54,7 +54,7 @@
       <p class="co-lede">Win it, keep it. On 31 December 2026, <strong>13 licensed UK casinos</strong> pay the winnings from their welcome spins straight out as cash. Sky Vegas has the most: 250 spins worth £25, 50 of them with no deposit.</p>
     </header>
     <div class="article-body co-body">
-<ul class="co-list" id="list">
+<ul class="co-list" id="list" data-checked="2026-12-31" data-day="31 December 2026">
 <li class="co-row" id="sky-vegas" data-kind="spins" data-cash="1" data-play="10" data-value="25" data-per="25" data-free="1">
   <div class="co-main">
     <div class="co-name"><h3>Sky Vegas</h3><p>250 free spins</p></div>
@@ -227,6 +227,7 @@
 <div class="faq-list"><details open><summary><span>01</span>What does no wagering mean?<i>+</i></summary><p>What you win from the spins is paid as cash. You can withdraw it or keep playing with it, without having to bet it a set number of times first.</p></details><details><summary><span>02</span>Which UK casino has the most free spins with no wagering?<i>+</i></summary><p>On 31 December 2026 it is Sky Vegas, with 250 spins worth £25. 50 of them need no deposit.</p></details><details><summary><span>03</span>Are there free spins with no deposit?<i>+</i></summary><p>Sky Vegas gives new customers 50 spins with no deposit, once you opt in.</p></details><details><summary><span>04</span>Is there a limit on what I can win?<i>+</i></summary><p>Most of these offers show no top limit. NetBet pays up to £100. The casino's full terms have the final word.</p></details></div>
       <script>(function(){var l=document.getElementById('list'),t=document.getElementById('tools'),c=document.getElementById('count');if(!l)return;
 var r=[].slice.call(l.children),now=new Date();r=r.filter(function(x){var e=x.dataset.ends;if(e&&new Date(e.length>10?e+':59':e+'T23:59:59')<now){x.remove();return false}return true});
+var k=l.dataset.checked;if(k&&now-new Date(k+'T00:00:00')>3*864e5){var h=document.querySelector('h1'),b=document.createElement('p');h.innerHTML=h.innerHTML.replace("Today's UK","UK");b.className='notice';b.id='stale';b.textContent='Last checked on '+l.dataset.day+'. Offers move quickly, so check the casino page for the latest.';l.parentNode.insertBefore(b,l)}
 if(!t)return;t.hidden=false;var f='all',s=document.getElementById('sort'),words={per:'best value for each £10 played first',value:'biggest value first',play:'lowest spend first'};
 var ok={all:function(){return 1},cash:function(d){return d.cash==='1'},ten:function(d){return +d.play>0&&+d.play<=10},free:function(d){return d.free==='1'},live:function(d){return d.kind==='live'},match:function(d){return d.kind==='match'}};
 function go(){var n=0;r.slice().sort(function(a,b){var x=a.dataset,y=b.dataset;return s.value==='play'?((+x.play||1e9)-(+y.play||1e9))||(y.per-x.per):s.value==='value'?(y.value-x.value)||(y.per-x.per):(y.per-x.per)||(y.cash-x.cash)||(y.value-x.value)}).forEach(function(x){var v=!!ok[f](x.dataset);x.hidden=!v;if(v)n++;l.appendChild(x)});c.textContent=n+(n===1?' offer':' offers')+', '+words[s.value]+'.'}
