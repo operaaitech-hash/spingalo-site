@@ -5,7 +5,7 @@ description: "A roulette strategy simulator: run 9 betting systems through 5,000
 query: roulette strategy simulator
 type: feature
 published: 2026-12-07
-modified: 2026-12-26
+modified: 2026-12-31
 related: [best-roulette-betting-system, martingale-roulette-explained, how-many-spins-until-martingale-busts, what-is-the-house-edge-in-roulette, how-to-set-a-roulette-bankroll, learn-course]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
@@ -63,13 +63,13 @@ The histogram is the part worth staring at. Martingale puts most of its sessions
 
 ## What the defaults show
 
-We ran the Lab's own stake rules on its default settings for 200,000 nights per system, so the figures are steadier than any single 5,000-night run. Three of the nine:
+We ran the Lab's own stake rules on its default settings for 1,000,000 nights per system, so the figures are steadier than any single 5,000-night run. The first two columns are the exact figures, worked out by arithmetic from the same rules; the simulated nights agree with them to within a tenth of a point. Three of the nine:
 
 | System | Reached +£100 | Lost all £500 | Lost per £100 staked |
 | --- | --- | --- | --- |
-| Martingale | 80.4% | 19.6% | £2.73 |
-| Labouchere | 80.6% | 19.4% | £2.81 |
-| Flat betting | 35.5% | 0.1% | £2.74 |
+| Martingale | 80.4% | 19.6% | £2.67 |
+| Labouchere | 80.7% | 19.3% | £2.68 |
+| Flat betting | 35.6% | 0.1% | £2.70 |
 
 Martingale wins four nights in five and loses the whole £500 on the fifth. Four nights of +£100 do not pay for one of -£500, and the last column says so: every system lost close to £2.70 of every £100 it put on the table. The full table of all nine, with and without a stop target and on both wheels, is in [which roulette betting system is best](/guides/best-roulette-betting-system/).
 

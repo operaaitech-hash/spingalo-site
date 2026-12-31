@@ -5,7 +5,7 @@ description: "Grand Martingale adds a unit after each loss, so a win pays a unit
 query: grand martingale vs martingale
 type: guide
 published: 2026-12-26
-modified: 2026-12-26
+modified: 2026-12-31
 related: [martingale-roulette-explained, how-many-spins-until-martingale-busts, best-roulette-betting-system, roulette-table-limits-explained, how-to-set-a-roulette-bankroll, systems-lab]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
@@ -72,7 +72,7 @@ A run of seven losses is not rare over a night. In 100 spins the chance of seven
 
 ## Side by side over a real session
 
-Ladders on paper stop at the cap. A real session carries on, and the bankroll usually runs out before the table limit does. We ran both systems through 200,000 sessions each with the stake rules from Spingala's Systems Lab: if a system asks for more than is left, the stake is cut to the remainder, and the session ends when the money does.
+Ladders on paper stop at the cap. A real session carries on, and the bankroll usually runs out before the table limit does. We ran both systems through 200,000 sessions each at a £5 unit with the stake rules from Spingala's Systems Lab: if a system asks for more than is left, the stake is cut to the remainder, and the session ends when the money does.
 
 **£5 unit, £500 bankroll, £1,000 maximum, no target (European wheel):**
 
@@ -88,14 +88,14 @@ A bigger bankroll does not change the order. With £1,275 behind them, enough fo
 
 ## With a profit target, they look the same
 
-Most people who play either system plan to stand up once they are ahead. On the Systems Lab's default settings (European wheel, red, £500 bankroll, £10 unit, £1,000 maximum, stop at +£100 or after 200 spins), 200,000 sessions each gave:
+Most people who play either system plan to stand up once they are ahead. On the Systems Lab's default settings (European wheel, red, £500 bankroll, £10 unit, £1,000 maximum, stop at +£100 or after 200 spins), the exact figures, worked out by arithmetic from the same stake rules and matched by 1,000,000 simulated sessions each, are:
 
 | System | Reached +£100 | Lost all £500 | Average spins | Average result |
 | --- | --- | --- | --- | --- |
-| Martingale | 80.4% | 19.6% | 21 | £17.47 down |
-| Grand Martingale | 80.2% | 19.8% | 11 | £12.96 down |
+| Martingale | 80.4% | 19.6% | 21 | £17.33 down |
+| Grand Martingale | 80.2% | 19.8% | 11 | £12.65 down |
 
-The bust rates are the same within the noise. The Grand Martingale gets there in about half the spins because each win is bigger, and that is the only reason its average loss looks smaller: it stakes less in total because the night is shorter. Per £100 staked both lost close to £2.70. The [best roulette betting system test](/guides/best-roulette-betting-system/) shows the same thing for all nine systems in the Lab.
+The bust rates are two tenths of a point apart. The Grand Martingale gets there in about half the spins because each win is bigger, and that is the only reason its average loss looks smaller: it stakes less in total because the night is shorter. Per £100 staked both lost close to £2.70. The [best roulette betting system test](/guides/best-roulette-betting-system/) shows the same thing for all nine systems in the Lab.
 
 ## Which one should you pick?
 

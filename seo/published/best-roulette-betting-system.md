@@ -1,11 +1,11 @@
 ---
 title: "Best Roulette Betting System? 9 Systems Tested on £500"
 slug: best-roulette-betting-system
-description: "No betting system beats the wheel: all nine lost £2.62 to £2.81 per £100 staked over 200,000 sessions each. Martingale wins most nights and busts 1 in 5."
+description: "No betting system beats the wheel: all nine lost £2.62 to £2.75 per £100 staked over 1,000,000 sessions each. Martingale wins most nights and busts 1 in 5."
 query: best roulette betting system
 type: guide
 published: 2026-12-24
-modified: 2026-12-24
+modified: 2026-12-31
 related: [martingale-roulette-explained, fibonacci-roulette-system, labouchere-system-explained, dalembert-system-explained, paroli-system-explained, oscars-grind-roulette-system, 1-3-2-6-betting-system, how-to-set-a-roulette-bankroll]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
@@ -23,25 +23,25 @@ howto:
   - Pick the shape of night you can live with, set a stop-loss, and play the smallest unit that gives you that shape.
 faq:
   - q: What is the best roulette betting system?
-    a: None of them wins over time. In 200,000 simulated sessions each, all nine common systems lost between £2.62 and £2.81 for every £100 staked on a single-zero wheel, which is the 2.70% house edge. What differs is the shape of the night. Flat betting at a small unit is the cheapest and safest; Martingale and Labouchere win small most nights and lose the whole bankroll about one night in five.
+    a: None of them wins over time. In 1,000,000 simulated sessions each, all nine common systems lost between £2.62 and £2.75 for every £100 staked on a single-zero wheel, which is the 2.70% house edge. What differs is the shape of the night. Flat betting at a small unit is the cheapest and safest; Martingale and Labouchere win small most nights and lose the whole bankroll about one night in five.
   - q: Which roulette system has the highest win rate?
-    a: Labouchere and Martingale. From £500 with a £10 unit, aiming to stand up £100 ahead, Labouchere got there in 80.6% of sessions and Martingale in 80.4%. They lost the whole £500 in 19.4% and 19.6%. Four nights of +£100 and one of -£500 is a loss.
+    a: Labouchere and Martingale. From £500 with a £10 unit, aiming to stand up £100 ahead, Labouchere got there in 80.7% of sessions and Martingale in 80.4%. They lost the whole £500 in 19.3% and 19.6%. Four nights of +£100 and one of -£500 is a loss.
   - q: What is the safest roulette betting system?
-    a: Flat betting, the same stake every spin. On the same settings it lost the whole £500 in 0.1% of sessions. Paroli and 1-3-2-6 are the next safest because their stakes are capped at 4 and 6 units, but they still busted in 9.8% and 15.6% of sessions when aiming for +£100.
+    a: Flat betting, the same stake every spin. On the same settings it lost the whole £500 in 0.1% of sessions. Paroli and 1-3-2-6 are the next safest because their stakes are capped at 4 and 6 units, but they still busted in 9.9% and 15.6% of sessions when aiming for +£100.
   - q: Martingale vs Fibonacci, which is better?
-    a: Neither costs less. Aiming for +£100 from £500 at £10 a unit, Martingale got there 80.4% of the time and busted 19.6%; Fibonacci got there 78.4% and busted 21.2%. Fibonacci's stakes climb more slowly, so its sessions last longer and it stakes more in total, which is why its average loss was larger.
+    a: Neither costs less. Aiming for +£100 from £500 at £10 a unit, Martingale got there 80.4% of the time and busted 19.6%; Fibonacci got there 78.2% and busted 21.3%. Fibonacci's stakes climb more slowly, so its sessions last longer and it stakes more in total, which is why its average loss was larger.
   - q: Is there a roulette system that actually works?
     a: Not on a fair wheel. Every system only decides how much you stake on each spin, and every pound staked loses 2.70% on average on a single-zero wheel. The only published wins against roulette came from measuring a physical wheel, which is not a betting system.
   - q: Does the wheel matter more than the system?
-    a: Yes. Moving from a single-zero to a double-zero wheel roughly doubled the loss per £100 staked for every system, from about £2.70 to about £5.25, and cut flat betting's chance of reaching +£100 from 35.5% to 25.3%. No change of system moves the cost at all.
+    a: Yes. Moving from a single-zero to a double-zero wheel roughly doubled the loss per £100 staked for every system, from about £2.70 to about £5.26, and cut flat betting's chance of reaching +£100 from 35.6% to 25.3%. No change of system moves the cost at all.
 ---
-There is no best roulette betting system, if best means one that wins. We ran nine systems through 200,000 sessions each on identical settings, and every one lost between £2.62 and £2.81 for every £100 staked on a single-zero wheel: the 2.70% house edge, give or take the noise. What the system changes is the shape of the night. Martingale and Labouchere reach a +£100 target four nights in five and lose the whole £500 bankroll on the fifth. Flat betting rarely reaches the target and almost never busts.
+There is no best roulette betting system, if best means one that wins. We ran nine systems through 1,000,000 sessions each on identical settings, and every one lost between £2.62 and £2.75 for every £100 staked on a single-zero wheel: the 2.70% house edge, give or take the noise. What the system changes is the shape of the night. Martingale and Labouchere reach a +£100 target four nights in five and lose the whole £500 bankroll on the fifth. Flat betting rarely reaches the target and almost never busts.
 
 So the useful question is not which system wins but which kind of losing you prefer. This page sets out all nine on the same table, explains why the systems that look cheapest are not, and ends with how to choose.
 
 ## How the nine were tested
 
-Every figure here comes from the stake rules in Spingala's Systems Lab, run 200,000 times per system. The settings are the Lab's own defaults, so anyone can repeat them:
+Every figure here comes from the stake rules in Spingala's Systems Lab, run 1,000,000 times per system. The shares, average results and average spins in the first two tables are the exact figures, worked out by arithmetic from the same rules; the simulated sessions agree with them to within a tenth of a point. The settings are the Lab's own defaults, so anyone can repeat them:
 
 - European single-zero wheel, betting on red each spin.
 - £500 bankroll, £10 unit, £1,000 table maximum.
@@ -54,35 +54,35 @@ The systems are flat betting (the same £10 every spin), [Martingale](/guides/ma
 
 | System | Reached +£100 | Lost all £500 | Average result | Lost per £100 staked | Average spins |
 | --- | --- | --- | --- | --- | --- |
-| Labouchere | 80.6% | 19.4% | £15.61 down | £2.81 | 7 |
-| Martingale | 80.4% | 19.6% | £17.47 down | £2.73 | 21 |
-| Grand Martingale | 80.2% | 19.8% | £12.96 down | £2.77 | 11 |
-| Fibonacci | 78.4% | 21.2% | £27.84 down | £2.62 | 49 |
-| Oscar's Grind | 78.0% | 22.0% | £31.82 down | £2.70 | 45 |
-| d'Alembert | 77.8% | 22.2% | £28.39 down | £2.75 | 26 |
-| 1-3-2-6 | 66.0% | 15.6% | £45.64 down | £2.70 | 86 |
-| Paroli | 61.2% | 9.8% | £46.05 down | £2.65 | 103 |
-| Flat betting | 35.5% | 0.1% | £43.33 down | £2.74 | 158 |
+| Labouchere | 80.7% | 19.3% | £15.01 down | £2.68 | 7 |
+| Martingale | 80.4% | 19.6% | £17.33 down | £2.67 | 21 |
+| Grand Martingale | 80.2% | 19.8% | £12.65 down | £2.62 | 11 |
+| Fibonacci | 78.2% | 21.3% | £28.80 down | £2.70 | 49 |
+| Oscar's Grind | 78.0% | 22.0% | £32.00 down | £2.75 | 45 |
+| d'Alembert | 77.9% | 22.1% | £27.97 down | £2.70 | 26 |
+| 1-3-2-6 | 66.1% | 15.6% | £45.59 down | £2.69 | 86 |
+| Paroli | 61.1% | 9.9% | £47.02 down | £2.71 | 103 |
+| Flat betting | 35.6% | 0.1% | £42.77 down | £2.70 | 158 |
 
-Read across any row and the arithmetic holds. Martingale: 80.4% of nights at +£100 is worth £80.40 per night on average, and 19.6% of nights at -£500 costs £98.00. The difference, about £17.60, is the average loss in the table. A high win rate is bought with a rare, large loss, and the two cancel to the house edge.
+Read across any row and the arithmetic holds. Martingale: 80.44% of nights at +£100 is worth £80.44 per night on average, and 19.55% of nights at -£500 costs £97.77. The difference, £17.33, is the average loss in the table. A high win rate is bought with a rare, large loss, and the two cancel to the house edge.
 
-The last-but-one column is the one that matters. Every system lost close to £2.70 of every £100 it put on the table. The small spread between £2.62 and £2.81 is what 200,000 random nights look like, not one system being cheaper.
+The last-but-one column is the one that matters. Every system lost close to £2.70 of every £100 it put on the table. The small spread between £2.62 and £2.75 is what 1,000,000 random nights look like, not one system being cheaper.
 
 ## Why the cheapest-looking systems are not cheap
 
-Look at the average result and Grand Martingale (£12.96 down) and Labouchere (£15.61 down) seem to lose a third as much as flat betting (£43.33 down). They do not. They lose less per night only because their nights are short: a Labouchere session ended in 7 spins on average, flat betting in 158. Divide the loss by the spins and the order flips:
+Look at the average result and Grand Martingale (£12.65 down) and Labouchere (£15.01 down) seem to lose a third as much as flat betting (£42.77 down). They do not. They lose less per night only because their nights are short: a Labouchere session ended in 7 spins on average, flat betting in 158. Divide the loss by the spins and the order flips:
 
 | System | Average stake on a spin | Lost per spin |
 | --- | --- | --- |
 | Flat betting | £10 | 27p |
-| Paroli | £17 | 45p |
+| Paroli | £17 | 46p |
 | 1-3-2-6 | £20 | 53p |
-| Fibonacci | £22 | 57p |
+| Fibonacci | £22 | 59p |
 | Oscar's Grind | £26 | 71p |
-| Martingale | £30 | 82p |
-| d'Alembert | £40 | £1.11 |
-| Grand Martingale | £42 | £1.15 |
-| Labouchere | £80 | £2.23 |
+| Martingale | £30 | 81p |
+| d'Alembert | £40 | £1.09 |
+| Grand Martingale | £42 | £1.13 |
+| Labouchere | £79 | £2.15 |
 
 If you sit at the table for a set time rather than stopping at a target, the system that raises stakes the most costs the most. Labouchere costs about eight times as much per spin as flat betting at the same unit, because it stakes about eight times as much. The [house edge guide](/guides/what-is-the-house-edge-in-roulette/) works through why the cost is always a fixed share of what you stake.
 
@@ -92,21 +92,23 @@ Most people do not stand up the moment they are £100 ahead. Run the same nine s
 
 | System | Finished ahead | Lost all £500 | Middle result | Average staked |
 | --- | --- | --- | --- | --- |
-| Fibonacci | 47.9% | 49.7% | £300 down | £3,252 |
-| Oscar's Grind | 44.0% | 53.0% | lost the lot | £3,926 |
-| Paroli | 35.8% | 11.2% | £100 down | £3,289 |
-| 1-3-2-6 | 35.8% | 19.7% | £120 down | £3,702 |
-| Flat betting | 32.5% | 0.1% | £60 down | £2,000 |
-| Martingale | 29.5% | 68.6% | lost the lot | £3,639 |
-| d'Alembert | 26.6% | 71.9% | lost the lot | £5,765 |
-| Grand Martingale | 18.6% | 80.8% | lost the lot | £4,147 |
-| Labouchere | 11.2% | 88.7% | lost the lot | £6,729 |
+| Fibonacci | 47.7% | 49.9% | £380 down | £3,252 |
+| Oscar's Grind | 43.9% | 53.2% | lost the lot | £3,924 |
+| 1-3-2-6 | 35.8% | 19.6% | £120 down | £3,702 |
+| Paroli | 35.7% | 11.3% | £100 down | £3,288 |
+| Flat betting | 32.6% | 0.1% | £60 down | £2,000 |
+| Martingale | 29.4% | 68.7% | lost the lot | £3,634 |
+| d'Alembert | 26.7% | 71.7% | lost the lot | £5,768 |
+| Grand Martingale | 18.4% | 80.9% | lost the lot | £4,134 |
+| Labouchere | 11.1% | 88.8% | lost the lot | £6,734 |
+
+These rows are from the 1,000,000 simulated sessions per system. Fibonacci's middle result sits on a knife edge: 49.9% of its sessions lost the lot, and if that share were over half, the middle result would be the whole £500.
 
 Without a target to stop at, Martingale loses the whole bankroll in more than two nights in three, and Labouchere in nearly nine in ten. The reason is the table limit and the bankroll: each system has a losing run it cannot pay for, and 200 spins gives that run plenty of chances to arrive. The [Martingale bust guide](/guides/how-many-spins-until-martingale-busts/) and the [table limits guide](/guides/roulette-table-limits-explained/) show where each progression hits the wall.
 
 ## The wheel matters more than the system
 
-Change one thing, the wheel, and every system gets worse together. On a double-zero American wheel with the same settings, the loss per £100 staked rose to between £5.18 and £5.32 for all nine, against the 5.26% edge. Flat betting's chance of reaching +£100 fell from 35.5% to 25.3%, Martingale's from 80.4% to 77.4%, and Paroli's from 61.2% to 52.4%.
+Change one thing, the wheel, and every system gets worse together. On a double-zero American wheel with the same settings, the loss per £100 staked rose to between £5.24 and £5.33 for all nine, against the 5.26% edge. Flat betting's chance of reaching +£100 fell from 35.6% to 25.3%, Martingale's from 80.4% to 77.4%, and Paroli's from 61.1% to 52.2%.
 
 No choice of system moves the cost by a penny. Choosing a [single-zero wheel over a double-zero one](/guides/european-vs-american-roulette-odds/) halves it. At a French table with la partage, even-money bets cost 1.35%, half again. If you want to lose less, the wheel and the stake size are the only two levers that work.
 
@@ -127,6 +129,6 @@ A betting system is a rule for how much to stake on the next spin. It cannot cha
 
 ## Run the comparison yourself
 
-Every figure on this page used the stake rules from Spingala's [Systems Lab](/features/systems-lab/), which runs 5,000 sessions at a time with your own wheel, unit, bankroll, table maximum, spins and target, and reports how often each system hit the target, went bust or survived, with the median and the worst night. Its defaults are the settings used here. Five thousand sessions will not match 200,000 to the decimal, but the shape will be the same. Flat betting and Martingale are free in the Lab; the other seven are part of Spingala Pro (£4.99 a month after a 7-day free trial).
+Every figure on this page used the stake rules from Spingala's [Systems Lab](/features/systems-lab/), which runs 5,000 sessions at a time with your own wheel, unit, bankroll, table maximum, spins and target, and reports how often each system hit the target, went bust or survived, with the median and the worst night. Its defaults are the settings used here. Five thousand sessions will not match 1,000,000 to the decimal, but the shape will be the same. Flat betting and Martingale are free in the Lab; the other seven are part of Spingala Pro (£4.99 a month after a 7-day free trial).
 
 The [practice table](/features/practice-table-and-coach/) has a coach for eight of these systems (all but Grand Martingale), so you can feel a progression with £100 of play money before you run it a thousand times, and [Betting Buddies](/features/betting-buddies/) lets you play roulette with friends and send each other a system to try. Spingala is free on iPhone and Android. None of it will find a system that wins, because there is not one. It shows you what each one costs before the casino does.
