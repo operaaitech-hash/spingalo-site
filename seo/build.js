@@ -157,7 +157,7 @@ const brand = () => `<a class="brand" href="/" aria-label="Spingala home"><img c
 // /go.js is a byte-for-byte copy of seo-playbook-vaultaire/runner/assets/go.js; never edit it here.
 const GO_TAG = `<script src="/go.js" data-site="spingala" defer></script>`;
 const HELP = `If gambling is a problem, the National Gambling Helpline is free and confidential on <b>0808 8020 133</b>, and <a href="https://www.begambleaware.org" rel="noopener">begambleaware.org</a> has more. 18+.`;
-function shell({ title, description, canonical, body, jsonld, ogImage, extraHead = "" }) {
+function shell({ title, description, canonical, body, jsonld, ogImage, extraHead = "", ogDescription }) {
   return `<!doctype html>
 <html lang="en-GB">
 <head>
@@ -170,7 +170,7 @@ function shell({ title, description, canonical, body, jsonld, ogImage, extraHead
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="Spingala" />
 <meta property="og:title" content="${esc(title)}" />
-<meta property="og:description" content="${esc(description)}" />
+<meta property="og:description" content="${esc(ogDescription || description)}" />
 <meta property="og:url" content="${canonical}" />
 <meta property="og:image" content="${ogImage}" />
 <meta property="og:image:width" content="1800" />
@@ -193,6 +193,7 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
     <nav class="nav-links" id="links">
       <a href="/#learn">Learn</a>
       <a href="/guides/">Guides</a>
+      <a href="/lab/">Lab results</a>
       <a href="/#try">Try it</a>
       <a href="/#pro">Pro</a>
       <a class="get" href="/go/app-store/?src=nav">${CFG.appLive ? "Download" : "Try it free"}</a>
@@ -211,7 +212,7 @@ ${body}
       <p>${HELP}</p>
     </div>
     <div>
-      <div class="links"><a href="/guides/">Guides</a><a href="/guides/#compare">Comparisons</a><a href="/about/${CFG.author.slug}/">Author</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms</a><a href="/tiktok/">Seen us on TikTok?</a><a href="https://www.tiktok.com/@spingala" rel="me noopener" target="_blank">TikTok</a><a href="https://www.facebook.com/profile.php?id=61597522924824" rel="me noopener" target="_blank">Facebook</a><a href="https://operasolutions.tech/portfolio/spingala/">Made by Opera Solutions</a></div>
+      <div class="links"><a href="/guides/">Guides</a><a href="/guides/#compare">Comparisons</a><a href="/lab/">Lab results</a><a href="/about/${CFG.author.slug}/">Author</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms</a><a href="/tiktok/">Seen us on TikTok?</a><a href="https://www.tiktok.com/@spingala" rel="me noopener" target="_blank">TikTok</a><a href="https://www.facebook.com/profile.php?id=61597522924824" rel="me noopener" target="_blank">Facebook</a><a href="https://operasolutions.tech/portfolio/spingala/">Made by Opera Solutions</a></div>
       <p>${TODAY.slice(0, 4)} Opera AI Limited. Apple, the Apple logo and App Store are trademarks of Apple Inc.</p>
       <p>Spingala is published by Opera AI Limited, registered in England and Wales, company number 16422655. Registered office: Old Engineering Works, 47 Queens Road, Weybridge, KT13 9UH.</p>
     </div>
@@ -228,8 +229,9 @@ ${GO_TAG}
 const prettyDate = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 const ctaHref = (slug) => (CFG.appLive ? `/go/app-store/?src=${slug}` : `/go/app-store/?src=${slug}`);
 
+let LAB_URLS = []; // filled in main() once the Lab results pages are built, so guides can link to them
 function dropDeadLinks(html, all) {
-  const known = new Set(all.map((q) => q.url).concat(["/", "/guides/", "/privacy.html", "/terms.html", `/about/${CFG.author.slug}/`, "/app/play"]));
+  const known = new Set(all.map((q) => q.url).concat(["/", "/guides/", "/privacy.html", "/terms.html", `/about/${CFG.author.slug}/`, "/app/play"], LAB_URLS));
   return html.replace(/<a href="(\/[^"]*)">([^<]*)<\/a>/g, (m, href, text) => (known.has(href.replace(/#.*$/, "")) ? m : text));
 }
 
@@ -254,6 +256,19 @@ function nextStep(slug) {
   return `<div class="next-step"><p>${line}</p><div class="next-step-row"><div class="stores">${apple}${play}</div>${live ? "" : `<a class="cta-btn" href="${href}">${esc(CFG.ctaLabel)}</a>`}</div></div>`;
 }
 
+// The app box that closes every article.
+function ctaBlock(slug) {
+  return `<aside class="cta-block">
+          <img src="/assets/tile-512.png" alt="" />
+          <div>
+            <p class="label">${CFG.appLive ? "Get the app" : "See it for yourself"}</p>
+            <h3>Know the wheel <em>before</em> you play it.</h3>
+            <p>${CFG.appLive ? "Spingala is free on iPhone. Sixteen short lessons, a practice table with a system coach, and a lab that runs any system for thousands of nights in a second. Play money only." : "Spingala runs in your browser right now: a practice table with a system coach and play money. The iPhone app is on its way to the App Store."}</p>
+            <a class="cta-btn" href="${ctaHref(slug)}">${CFG.appLive ? "Download Spingala" : esc(CFG.ctaLabel)}</a>
+            <small>${HELP}</small>
+          </div>
+        </aside>`;
+}
 function renderPage(p, all) {
   p = { ...p, body: dropDeadLinks(p.body, all) };
   if (!p.body.includes('<p class="answer">')) throw new Error(`no opening answer paragraph in ${p.file}`);
@@ -295,16 +310,7 @@ function renderPage(p, all) {
         ${p.body}
         ${faq.length ? `<h2 id="faq">Questions people ask</h2>\n<div class="faq-list">${faq.map((f, i) => `<details${i === 0 ? " open" : ""}><summary><span>${String(i + 1).padStart(2, "0")}</span>${esc(f.q)}<i>+</i></summary><p>${inline(f.a)}</p></details>`).join("\n")}</div>` : ""}
         ${sources.length ? `<h2 id="sources">Sources</h2>\n<ul class="sources">${sources.map((s) => `<li><a href="${s.url}" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul>` : ""}
-        <aside class="cta-block">
-          <img src="/assets/tile-512.png" alt="" />
-          <div>
-            <p class="label">${CFG.appLive ? "Get the app" : "See it for yourself"}</p>
-            <h3>Know the wheel <em>before</em> you play it.</h3>
-            <p>${CFG.appLive ? "Spingala is free on iPhone. Sixteen short lessons, a practice table with a system coach, and a lab that runs any system for thousands of nights in a second. Play money only." : "Spingala runs in your browser right now: a practice table with a system coach and play money. The iPhone app is on its way to the App Store."}</p>
-            <a class="cta-btn" href="${ctaHref(p.slug)}">${CFG.appLive ? "Download Spingala" : esc(CFG.ctaLabel)}</a>
-            <small>${HELP}</small>
-          </div>
-        </aside>
+        ${ctaBlock(p.slug)}
       </div>
       <aside class="article-side">
         ${related.length ? `<div class="side-box"><p class="label">Related reading</p><ul>${related.map((r) => `<li><a href="${r.url}">${esc(r.title)}</a></li>`).join("")}</ul></div>` : ""}
@@ -539,8 +545,16 @@ function writeOut(rel, content) {
 
 function main() {
   const all = loadPages();
+  // The Lab results section (/lab/) is built first, so that guides may link to its pages. See seo/lab.js.
+  const lab = require("./lab.js").buildLab({ ROOT, SITE, CFG, TODAY, esc, inline, markdown, parseFrontmatter, shell, nextStep, prettyDate, ctaBlock, all });
+  LAB_URLS = lab.known;
+  // Test only: render and check the Lab pages (with LAB_JSON, against another export) and write nothing.
+  if (process.env.LAB_DRY) { console.log(`${lab.summary} (dry run, nothing written)`); return; }
   // clear generated folders
   for (const sec of Object.values(SECTIONS)) fs.rmSync(path.join(ROOT, sec.dir), { recursive: true, force: true });
+  fs.rmSync(path.join(ROOT, "lab"), { recursive: true, force: true });
+  for (const f of lab.files) writeOut(f.rel, f.content);
+  if (process.env.LAB_PREVIEW_HELD) for (const pg of lab.heldPages) { const f = path.join(process.env.LAB_PREVIEW_HELD, pg.rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, pg.html); }
   for (const p of all) writeOut(`${p.section.dir}/${p.slug}/index.html`, renderPage(p, all));
   writeOut("guides/index.html", renderIndex(all));
   writeOut(`about/${CFG.author.slug}/index.html`, renderAuthor(all));
@@ -558,7 +572,7 @@ function main() {
     { loc: `${SITE}/support.html`, lastmod: "2026-12-21", priority: "0.2" },
     { loc: `${SITE}/terms.html`, lastmod: "2026-12-21", priority: "0.2" },
   ];
-  const urls = staticPages.concat(all.map((p) => ({ loc: p.abs, lastmod: p.modified || p.published, priority: "0.7" })));
+  const urls = staticPages.concat(all.map((p) => ({ loc: p.abs, lastmod: p.modified || p.published, priority: "0.7" })), lab.sitemap);
   writeOut("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod><priority>${u.priority}</priority></url>`).join("\n")}\n</urlset>\n`);
 
   const llms = [
@@ -578,6 +592,7 @@ function main() {
     llms.push("", `## ${sec.indexTitle}`);
     for (const p of pages) llms.push(`- [${p.title}](${p.abs}): ${p.description}`);
   }
+  llms.push(...lab.llms);
   llms.push("", "## Legal and support", `- [Privacy policy](${SITE}/privacy.html)`, `- [Support](${SITE}/support.html)`, `- [Terms](${SITE}/terms.html)`);
   writeOut("llms.txt", llms.join("\n") + "\n");
   // The author is "Oliver" only: fail if the surname reaches any built page.
@@ -605,6 +620,8 @@ function main() {
   } };
   scanGo(ROOT);
   if (noGo.length) { console.error(`pages without exactly one go.js tag:\n${noGo.join("\n")}`); process.exit(1); }
+  console.log(lab.summary);
+  for (const w of lab.warnings) console.log(`lab WARNING: ${w}`);
   console.log(`built ${all.length} pages, sitemap (${urls.length} urls), llms.txt, app head tags on ${appTagged} files`);
 }
 if (require.main === module) main();

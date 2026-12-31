@@ -1,0 +1,6 @@
+{
+  "firstLive": null,
+  "released": ["martingale", "flat", "labouchere"],
+  "held": ["fibonacci", "dalembert"],
+  "shareCard": "/assets/og-lab-spingala-v1.jpg"
+}

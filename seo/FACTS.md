@@ -28,6 +28,14 @@ Written 2026-12-07 from the app code (~/Desktop/SPINGALA/app: src/data/lessons.t
 - Bias tracker: log real spins, then a chi-square test across pockets and a sector z-test say whether the results look biased or are just noise.
 - Session planner and stake calculator: expected cost per hour, stop-loss and stop-win sizing, what a bonus is really worth.
 
+## Lab results (/lab/, the simulated record)
+- What it is: nine Lab systems, each on 25 settings (the Lab default plus 24 with one thing changed), at least 1,000,000 simulated nights per setting. Every figure on /lab/ comes from seo/data/lab.json; never type one by hand. Guides that quote the Lab default night use the same exact figures (Martingale 80.4% reach +£100, 19.6% lose the £500, average £17.33 down).
+- Wording that must hold on every Lab page: say "simulated" or "simulation" in the title, H1 and description. Lead with the exact figure where one exists and put the simulated one beside it with its nights and margin. The 15 settings with no exact figure are marked "simulation only". The cost is always the house edge (£2.70 per £100 on one zero); the simulated price is "in this sample" with its margin, and no sentence says a system costs more or less than the house edge. A sentence with a reached-the-target share also gives the lost-bankroll share and the average result. "Lost the whole bankroll", not "lost the lot". Never "best" for a system; no system is named as ahead of another unless exact figures settle it or the gap is larger than the two margins added together. No only/first/largest claims. Share text (og/twitter) carries no percentages and no loss figures.
+- App facts used there: the Lab runs up to 10,000 nights at a time (5,000 by default); result labels are "Hit the target", "Went bust", "Still standing"; flat betting and Martingale are free, the other seven need Spingala Pro.
+- Pages out: /lab/, /lab/method/, /lab/martingale/, /lab/flat-betting/, /lab/labouchere/. Built and held (seo/lab/release.json): Fibonacci, d'Alembert. A system page needs every setting at 1,000,000 nights and a notes file (seo/lab/notes/<system>.md) of its own.
+- The pages only describe runs that are in the export. Nothing says when nights are added. "Updated", dateModified and sitemap lastmod move only when a printed figure changes; pooled updates are published monthly at most.
+- No reuse terms are stated for the CSV until the owner chooses them.
+
 ## Betting Buddies
 - Create or join a table with a six-character code (letters and numbers, like K7MQ2X, per the app's Buddies screen; joining needs a connection; a shared plan card has a "Load on my table" button that sets it up with the first chip already down), invite through the share sheet, chat while playing, send a system across with one tap. No accounts and no sign-ups. Falls back to phone-only mode if the API is unreachable.
 

@@ -13,7 +13,10 @@ for (const d of dirs) for (const f of fs.readdirSync(d).filter((f) => f.endsWith
 }
 const slugs = new Set(pages.map((p) => p.data.slug));
 const urlOf = (p) => `/${SECTIONS[p.data.type].dir}/${p.data.slug}/`;
-const urls = new Set(pages.map(urlOf).concat(["/", "/guides/", "/privacy.html", "/terms.html", "/support.html", "/#try", "/#learn", "/#pro", "/app/play"]));
+// The Lab results pages (/lab/) that are out: the hub, the method page and one page per released system.
+const labRelease = JSON.parse(fs.readFileSync(path.join(__dirname, "lab", "release.json"), "utf8"));
+const labUrls = ["/lab/", "/lab/method/"].concat(labRelease.released.map((id) => `/lab/${parseFrontmatter(fs.readFileSync(path.join(__dirname, "lab", "notes", `${id}.md`), "utf8")).data.slug}/`));
+const urls = new Set(pages.map(urlOf).concat(["/", "/guides/", "/privacy.html", "/terms.html", "/support.html", "/#try", "/#learn", "/#pro", "/app/play"], labUrls));
 let errors = 0;
 for (const p of pages) {
   const e = [];

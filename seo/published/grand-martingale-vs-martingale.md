@@ -88,7 +88,7 @@ A bigger bankroll does not change the order. With £1,275 behind them, enough fo
 
 ## With a profit target, they look the same
 
-Most people who play either system plan to stand up once they are ahead. On the Systems Lab's default settings (European wheel, red, £500 bankroll, £10 unit, £1,000 maximum, stop at +£100 or after 200 spins), the exact figures, worked out by arithmetic from the same stake rules and matched by 1,000,000 simulated sessions each, are:
+Most people who play either system plan to stand up once they are ahead. On the Systems Lab's default settings (European wheel, red, £500 bankroll, £10 unit, £1,000 maximum, stop at +£100 or after 200 spins), the exact figures, worked out by arithmetic from the same stake rules and matched by 1,000,000 simulated sessions each in the [Lab results](/lab/), are:
 
 | System | Reached +£100 | Lost all £500 | Average spins | Average result |
 | --- | --- | --- | --- | --- |

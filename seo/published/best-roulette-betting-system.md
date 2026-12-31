@@ -41,7 +41,7 @@ So the useful question is not which system wins but which kind of losing you pre
 
 ## How the nine were tested
 
-Every figure here comes from the stake rules in Spingala's Systems Lab, run 1,000,000 times per system. The shares, average results and average spins in the first two tables are the exact figures, worked out by arithmetic from the same rules; the simulated sessions agree with them to within a tenth of a point. The settings are the Lab's own defaults, so anyone can repeat them:
+Every figure here comes from the stake rules in Spingala's Systems Lab, run 1,000,000 times per system. The shares, average results and average spins in the first two tables are the exact figures, worked out by arithmetic from the same rules; the simulated sessions agree with them to within a tenth of a point. The full simulated record, with 25 settings for each system and the method, is in the [Lab results](/lab/). The settings are the Lab's own defaults, so anyone can repeat them:
 
 - European single-zero wheel, betting on red each spin.
 - £500 bankroll, £10 unit, £1,000 table maximum.

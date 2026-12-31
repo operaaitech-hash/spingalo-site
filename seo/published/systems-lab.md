@@ -63,7 +63,7 @@ The histogram is the part worth staring at. Martingale puts most of its sessions
 
 ## What the defaults show
 
-We ran the Lab's own stake rules on its default settings for 1,000,000 nights per system, so the figures are steadier than any single 5,000-night run. The first two columns are the exact figures, worked out by arithmetic from the same rules; the simulated nights agree with them to within a tenth of a point. Three of the nine:
+We ran the Lab's own stake rules on its default settings for 1,000,000 nights per system, so the figures are steadier than any single 5,000-night run. The first two columns are the exact figures, worked out by arithmetic from the same rules; the simulated nights agree with them to within a tenth of a point. The full simulated record for all nine systems is in the [Lab results](/lab/), and [Martingale](/lab/martingale/), [flat betting](/lab/flat-betting/) and [Labouchere](/lab/labouchere/) each have a page of their own. Three of the nine:
 
 | System | Reached +£100 | Lost all £500 | Lost per £100 staked |
 | --- | --- | --- | --- |
