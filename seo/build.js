@@ -274,6 +274,12 @@ function renderPage(p, all) {
   p = { ...p, body: dropDeadLinks(p.body, all) };
   if (!p.body.includes('<p class="answer">')) throw new Error(`no opening answer paragraph in ${p.file}`);
   p.body = p.body.replace(/(<p class="answer">[\s\S]*?<\/p>)/, (m) => `${m}\n${nextStep(p.slug)}`);
+  // "On this page" list (runner rule, 31 Dec 2026): before the first heading, on pages with five or more sections.
+  const heads = [...p.body.matchAll(/<h2 id="([^"]+)">([\s\S]*?)<\/h2>/g)];
+  if (heads.length >= 5) {
+    const items = heads.map((h) => `<li><a href="#${h[1]}">${h[2].replace(/<[^>]+>/g, "")}</a></li>`).join("");
+    p.body = p.body.replace("<h2 ", () => `<nav class="toc" aria-label="On this page"><p>On this page</p><ul>${items}</ul></nav>\n<h2 `);
+  }
   const related = (p.related || []).map((s) => all.find((q) => q.slug === s)).filter(Boolean);
   const faq = p.faq || [];
   const sources = p.sources || [];
@@ -500,7 +506,7 @@ const APP_HEAD = {
   "lab.html": { path: "/app/lab", title: "Spingala app: Systems Lab, test a betting system", description: "Spingala's Systems Lab runs a betting system for thousands of sessions and shows how often it hits its target or busts. Flat and Martingale are free. 18+." },
   "planner.html": { path: "/app/planner", title: "Spingala app: roulette session planner", description: "Spingala's session planner: what a roulette session costs per hour, stop-loss and stop-win sizing and what a bonus is worth. Try it in your browser. 18+." },
   "edges.html": { path: "/app/edges", title: "Spingala app: the roulette edges library", description: "Spingala's edges library rates 34 claimed roulette edges from 0 to 5, from wheel bias to prediction apps, and says which are real. 12 are free. 18+." },
-  "buddies.html": { path: "/app/buddies", title: "Spingala app: Betting Buddies, play money with friends", description: "Spingala's Betting Buddies: join a play-money roulette table with a six-letter code, chat while you play, no accounts. Free in your browser. 18+." },
+  "buddies.html": { path: "/app/buddies", title: "Spingala app: Betting Buddies, play money with friends", description: "Spingala's Betting Buddies: join a play-money roulette table with a six-character code, chat while you play, no accounts. Free in your browser. 18+." },
   "tools.html": { path: "/app/tools", title: "Spingala app: roulette tools, lab, planner and tracker", description: "Spingala's roulette tools: the Systems Lab, the session planner, the edges library and a wheel-bias tracker, in one place. Try them in your browser. 18+." },
   "tracker.html": { path: "/app/tracker", title: "Spingala app: roulette wheel-bias tracker", description: "Spingala's bias tracker: log real roulette spins and a chi-square test says whether the results look biased or are just noise. In your browser. 18+." },
 };

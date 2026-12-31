@@ -9,6 +9,7 @@
 - [About Oliver](https://spingala.app/about/oliver/): who writes the guides
 
 ## Guides
+- [How Much Does Roulette Pay on a Single Number?](https://spingala.app/guides/how-much-does-roulette-pay-on-a-single-number/): Roulette pays 35 to 1 on a single number: a £10 chip wins £350 and you keep the £10. Payouts from 50p to £100, splits, zero, and games that pay less.
 - [Best Number to Bet on in Roulette? What the Odds Say](https://spingala.app/guides/best-number-to-bet-on-in-roulette/): There is no best number to bet on in roulette: on a fair wheel each one hits 1 time in 37, pays 35 to 1 and costs 2.70%. What would change that.
 - [French vs European Roulette: Half the Cost on Red](https://spingala.app/guides/french-vs-european-roulette/): French and European roulette share one 37-pocket wheel. La partage cuts red, black, odd, even, high and low to a 1.35% edge; every other bet stays 2.70%.
 - [Grand Martingale vs Martingale: Which Busts First?](https://spingala.app/guides/grand-martingale-vs-martingale/): Grand Martingale adds a unit after each loss, so a win pays a unit per spin in the series, but it hits the limit a spin sooner. Both lose 2.70% of stakes.
@@ -34,8 +35,8 @@
 - [Roulette Odds: Every Bet's Win Chance and Payout](https://spingala.app/guides/roulette-odds-and-payouts-table/): A single number wins 1 in 37 (2.70%) and pays 35 to 1; red wins 48.65% at 1 to 1. Every bet's chance, true odds, payout and RTP on each wheel.
 
 ## Comparisons
-- [Best Roulette Simulator App for Practising Strategies: Spingala and Four Others Compared](https://spingala.app/compare/spingala-vs-roulette-simulator-apps/): Which roulette simulator app is best for practising strategies? Five tools compared by the job each does best and where each one stops, Spingala included.
-- [Spingala vs Roulette Strategy YouTube: Why the Videos Always Win and the Arithmetic Never Does](https://spingala.app/compare/spingala-vs-strategy-youtube/): What roulette strategy channels get right and wrong, why their sessions look so good, and how Spingala's lab shows the thousands of sessions the video did not film.
+- [Best Roulette Simulator App for Practising Strategies](https://spingala.app/compare/spingala-vs-roulette-simulator-apps/): Six roulette simulators compared by job: write your own rules, work out odds, or play a system with a coach. What each one does best and where it stops.
+- [Do Roulette Strategies on YouTube Work? What You Don't See](https://spingala.app/compare/spingala-vs-strategy-youtube/): No roulette strategy on YouTube wins in the long run. Why the videos nearly always end ahead, what they leave out, and how to test a system yourself.
 - [Spingala vs a Spreadsheet: Tracking a Roulette Bankroll by Hand](https://spingala.app/compare/spingala-vs-spreadsheet-tracker/): Keeping a roulette bankroll in a spreadsheet against Spingala's planner, tracker and lab, including where the spreadsheet is the better tool.
 - [Spingala vs Paid Roulette Systems: What £49 Buys You, and What It Cannot](https://spingala.app/compare/spingala-vs-paid-roulette-systems/): How roulette systems sold online compare with Spingala, which teaches the same systems free and shows what each really does to a bankroll.
 

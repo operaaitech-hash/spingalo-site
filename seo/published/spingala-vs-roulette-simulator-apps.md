@@ -1,7 +1,7 @@
 ---
-title: Best Roulette Simulator App for Practising Strategies: Spingala and Four Others Compared
+title: Best Roulette Simulator App for Practising Strategies
 slug: spingala-vs-roulette-simulator-apps
-description: Which roulette simulator app is best for practising strategies? Five tools compared by the job each does best and where each one stops, Spingala included.
+description: "Six roulette simulators compared by job: write your own rules, work out odds, or play a system with a coach. What each one does best and where it stops."
 query: best roulette simulator app for practising strategies
 type: comparison
 published: 2026-12-09
@@ -12,6 +12,8 @@ sources:
     url: https://roulettesim.app/strategy-builder
   - title: Roulette Strategy Builder by OlikaOne, App Store listing
     url: https://apps.apple.com/gb/app/roulette-strategy-builder/id6783908430
+  - title: Roulette Simulator Strategy by Ellisapps, App Store listing
+    url: https://apps.apple.com/gb/app/roulette-simulator-strategy/id562781147
   - title: InducedReaction, Martingale Simulator
     url: https://www.inducedreaction.com/martingalesim.php
   - title: The Casino Labs, Roulette Lab practice simulator
@@ -28,15 +30,17 @@ faq:
   - q: Which roulette simulator lets you build your own strategy?
     a: Roulette Simulator at roulettesim.app. You set the bet for every spin and add rules that change it after a win, a loss or a streak, then run 10,000 sessions, or up to 100 million with its Premium tier. Spingala has no custom builder. Its lab runs nine fixed systems.
   - q: Is there a free roulette simulator with no download?
-    a: Yes. Roulette Simulator at roulettesim.app and The Casino Labs' Roulette Lab both describe themselves as free and run in a browser. Spingala also runs in the browser on its home page while the phone apps wait for release, with the course, the practice table, and flat betting and Martingale in the lab free.
+    a: Yes. Roulette Simulator at roulettesim.app and The Casino Labs' Roulette Lab both describe themselves as free and run in a browser. Spingala is a free app on iPhone and Android, and it also runs in the browser on its home page. The course, the practice table, and flat betting and Martingale in the lab are free.
+  - q: Is there a roulette simulator app for both iPhone and Android?
+    a: Yes. Spingala is on the App Store and Google Play, and it is free to download. The listings we checked for Roulette Strategy Builder and Roulette Simulator Strategy are on the App Store. The browser tools on this page, such as Roulette Lab, need no app at all.
   - q: Can a roulette simulator prove a strategy works?
     a: No. A fair simulator can only show the shape of a system's results, meaning how often it wins a session and how big the losing nights are. Over enough spins every staking plan loses the house edge on everything staked, 2.70% on a single-zero wheel.
   - q: Is Spingala a social casino?
     a: No. The app has no chip store, no daily bonus wheel and no link to any gambling operator. You start with £100 of play money, and it is there to learn with.
 ---
-The best roulette simulator app for practising strategies depends on which part you are practising. To write your own rules and run them over millions of sessions, use Roulette Simulator at roulettesim.app. To work out the odds of a bet layout on an iPhone, use Roulette Strategy Builder. To learn a classic system by playing it with a coach and then running it for 5,000 nights, use Spingala, which we make. No simulator can find a system that wins.
+The best roulette simulator app for practising strategies depends on the job. To write your own rules, use Roulette Simulator at roulettesim.app. To work out the odds of a bet layout, use Roulette Strategy Builder on iPhone. To play a classic system with a coach, then run it for 5,000 nights, use Spingala, our own free app for iPhone and Android. None of them can find a system that wins.
 
-We make Spingala, so read this as a maker's comparison. What it says about the other tools comes from their own pages as they stood on 15 December 2026, listed in the sources below. It is a reading of what each one says it does, not a test of them, and each section says where the other tool is the better choice.
+We make Spingala, so read this as a maker's comparison. What it says about the other tools comes from their own pages, listed in the sources below. We checked them on 31 December 2026, except roulettesim.app, which we last read on 15 December. It is a reading of what each one says it does, not a test of them, and each section says where the other tool is the better choice.
 
 ## Which simulator for which job
 
@@ -44,9 +48,10 @@ We make Spingala, so read this as a maker's comparison. What it says about the o
 | --- | --- | --- | --- |
 | Write your own rules and run them in bulk | Roulette Simulator (roulettesim.app), in a browser | A strategy builder with rules that fire after each spin, six presets, and runs of 10,000 sessions | The deepest runs, up to 100 million sessions, need its Premium tier |
 | See the odds of a bet layout on an iPhone | Roulette Strategy Builder (OlikaOne), on the App Store | Tap the layout to build a bet or load one of 15 templates, then simulate thousands of rounds. Free, with no in-app purchases | There is no table to play at |
+| Play for fun, with autoplay and leaderboards | Roulette Simulator Strategy (Ellisapps), on the App Store | A wheel you can play, a strategy simulator, autoplay and Game Center leaderboards | Shows ads, sells chip packs from £1.99, and locks some strategies behind a purchase |
 | Watch Martingale over the long run | Martingale Simulator (InducedReaction), in a browser | Runs your balance, starting bet and wheel 10,000 times and charts the results | One system, and no table |
 | Learn where the chips go | Roulette Lab (The Casino Labs), in a browser | A European table with every standard bet, play money, charts and a history you can export | No coach and no automatic systems |
-| Learn a classic system, play it, then see its long run | Spingala, in a browser for now | A course, a practice table with a stake coach, and a lab that runs nine systems for 5,000 nights at a time | A fixed list of systems, no custom rules, and the phone apps are not out yet |
+| Learn a classic system, play it, then see its long run | Spingala, on iPhone, Android and in a browser | A course, a practice table with a stake coach, and a lab that runs nine systems for 5,000 nights at a time | A fixed list of systems and no custom rules. Seven of the nine need Pro in the lab, £4.99 a month |
 
 ## If you want to write your own rules
 
@@ -60,6 +65,12 @@ Roulette Strategy Builder, from OlikaOne, is a calculator more than a game. You 
 
 What it leaves out is the wheel. Its own listing describes it as "No spins. No chips. No casino." That is a fair design choice for a calculator. It also means you will not learn the rhythm of a table from it, or find out how a doubling run feels when the next stake is yours to place. Spingala is built the other way round: you play the spins first and read the totals afterwards.
 
+## If you want a roulette game with strategies built in
+
+Roulette Simulator Strategy, from Ellisapps, is closer to a game than the others here. Its App Store listing describes a wheel you play yourself, a strategy simulator that tests systems such as Martingale, Fibonacci, Paroli and d'Alembert over hundreds of spins, an autoplay mode, win-rate statistics and leaderboards. If you want something lively to play on an iPhone and like a high-score table, it does more of that than Spingala does.
+
+Read the in-app purchases before you pick it. On 31 December 2026 the UK listing showed 100,000 chips at £1.99, wheel spins at £1.99 and £3.99, and a Pro subscription at £4.99 a month. Apple's age rating panel says it contains loot boxes and advertising. The chips are play money, so what you spend on them is gone. Spingala sells no chips and shows no ads, though its own Pro subscription costs the same £4.99 a month.
+
 ## Two single-purpose tools worth knowing
 
 InducedReaction's Martingale Simulator asks for a starting balance, a starting bet and a wheel: American, European or a plain even-money game. It runs that scenario 10,000 times and draws two histograms of the highest balance each run reached. If your only question is what [Martingale](/guides/martingale-roulette-explained/) does to a given bankroll, it answers in one click. It covers that one system, the same site has a separate d'Alembert test, and the page also promotes the author's book.
@@ -72,7 +83,7 @@ Two kinds of free simulator are really something else.
 
 The first sells chips. A social casino hands you free chips, lets them run out and then sells more for real money, with bonus wheels and daily rewards to bring you back. Nothing can be won, so you get the habit of gambling without even the chance of a return. The check takes ten seconds: open the app's App Store page and read the list of in-app purchases. Chip packs, bonus spins and scratch cards tell you what the app is for.
 
-The second sits on a casino review site. The wheel may work perfectly well, but the site earns its money by sending players on to real-money casinos, and the simulator is there to bring them in. In Great Britain a licensed online operator must verify your age before you can play its free-to-play games, and in 2019 the Gambling Commission warned operators about affiliate sites offering those games without the check. On the pages we checked, none of the four tools named above linked to a gambling operator, and the Spingala app does not either.
+The second sits on a casino review site. The wheel may work perfectly well, but the site earns its money by sending players on to real-money casinos, and the simulator is there to bring them in. In Great Britain a licensed online operator must verify your age before you can play its free-to-play games, and in 2019 the Gambling Commission warned operators about affiliate sites offering those games without the check. On the pages we checked, none of the five tools named above linked to a gambling operator, and the Spingala app does not either.
 
 ## What Spingala does, and where it stops
 
@@ -82,7 +93,7 @@ Spingala is built around one path: read how a system works, play it by hand, the
 - **A coach on the table.** Pick a system and the [practice table](/features/practice-table-and-coach/) announces the next stake after every spin, with a risk label and a link to that system's lesson. You start with £100 of play money, so you feel a doubling run before you meet one with real money.
 - **The lab.** The [Systems Lab](/features/systems-lab/) runs one of nine systems (flat betting, Martingale, Grand Martingale, Paroli, d'Alembert, Fibonacci, 1-3-2-6, Labouchere and Oscar's Grind) through 5,000 sessions by default. You choose a European, American or French la partage wheel, the bet, the unit, the bankroll, the table maximum, the spins per session and the target. It reports how many sessions hit the target and how many went bust, the median and mean result, the best and worst night, and a histogram.
 - **Tools for real play.** A stake calculator for the expected cost per hour, a session planner for stop points, and a bias tracker that runs a chi-square test on spins you log from a real wheel.
-- **[Buddies](/features/betting-buddies/).** A shared practice table joined with a six-letter code, with chat and one-tap system sharing, and no accounts.
+- **[Buddies](/features/betting-buddies/).** A shared practice table joined with a six-character code, with chat and one-tap system sharing, and no accounts.
 
 Now the limits. You cannot write a system of your own. The coach calls stakes on the even-money boxes only. In the lab, flat betting and Martingale are free and the other seven systems are part of Spingala Pro, at £4.99 a month after a 7-day free trial. The bias tracker and the calculators are Pro as well.
 
@@ -104,4 +115,4 @@ Beat the wheel. A fair simulator, Spingala's included, can only show the shape o
 
 ## Trying Spingala
 
-Spingala's iPhone and Android apps are not out yet. Until they are, the real app runs in your browser on the home page. The course, the practice table and Buddies are free, and so are flat betting and Martingale in the lab and the free entries in the edges library. It uses play money only and is for adults 18 and over. If you are weighing it against a paid system instead of another app, see [Spingala vs paid roulette systems](/compare/spingala-vs-paid-roulette-systems/).
+Spingala is free on iPhone and Android. If you would rather not install anything, the real app also runs in your browser on the home page. The course, the practice table and Buddies are free, and so are flat betting and Martingale in the lab and the free entries in the edges library. It uses play money only and is for adults 18 and over. If you are weighing it against a paid system instead of another app, see [Spingala vs paid roulette systems](/compare/spingala-vs-paid-roulette-systems/).

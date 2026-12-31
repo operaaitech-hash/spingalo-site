@@ -20,6 +20,10 @@ body.page{padding-top:78px}
 .article-body p.answer:has(+ .next-step){border-bottom:0;margin-bottom:14px}
 .next-step{margin:0 0 38px;padding-bottom:28px;border-bottom:1px solid var(--line)}
 .article-body .next-step p{margin:0 0 16px;font-size:15px;color:var(--ivory-2)}
+.article-body .toc{margin:0 0 34px;padding:18px 22px;border:1px solid var(--line);border-radius:10px}
+.article-body .toc p{margin:0 0 8px;font-size:14px;color:var(--ivory-2)}
+.article-body .toc ul{list-style:none;margin:0;padding:0}
+.article-body .toc li{margin:0;padding:5px 0;font-size:15px;line-height:1.45}
 .next-step-row{display:flex;align-items:flex-start;gap:16px 24px;flex-wrap:wrap}
 .next-step-row .cta-btn{margin-top:2px}
 .article-body h2{font-size:clamp(26px,2.6vw,36px);line-height:1.15;margin:46px 0 18px;color:var(--ivory)}
@@ -103,6 +107,19 @@ body.page{padding-top:78px}
   .author-page{grid-template-columns:1fr}
   .cta-block{grid-template-columns:1fr;padding:26px}
   .article-body table{min-width:0}
+}
+/* Phones: keep the opening answer and the store badges on the first screen (runner rule 5). The 18+ notice stays above them. */
+@media (max-width:640px){
+  .crumbs{padding-top:14px;gap:8px}
+  .crumbs a + span + span,.crumbs a + span:nth-last-child(2){display:none}
+  .article-head{padding:14px 0 18px}
+  .article-head .label{margin-bottom:8px}
+  .article-head h1{font-size:30px;line-height:1.1;margin-bottom:10px}
+  .byline{font-size:13px;line-height:1.45}
+  .notice{margin-top:12px;padding:9px 14px;font-size:13px;line-height:1.45}
+  .article-body p.answer{font-size:17px;line-height:1.5;padding:0 0 8px}
+  .article-body .next-step p{margin-bottom:10px;line-height:1.45}
+  .next-step{margin-bottom:28px;padding-bottom:22px}
 }
 /* Lab results (/lab/): charts drawn at build time, their table views, and the figures list. */
 .lab-chart{margin:34px 0 30px;padding:0}

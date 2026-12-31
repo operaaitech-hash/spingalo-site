@@ -102,7 +102,7 @@ The lab does not have a setting that makes a system win, because the maths does 
 
 ## What it cannot do
 
-The Lab runs one bet type per run, so it cannot test a spread of bets such as the [James Bond strategy](/guides/james-bond-roulette-strategy/), and it has no rule builder for custom systems. If you want to write your own rules, a dedicated strategy builder is the better tool; [the roulette simulator comparison](/compare/spingala-vs-roulette-simulator-apps/) names five by the job each does best. Grand Martingale is in the Lab only, with no lesson or coach.
+The Lab runs one bet type per run, so it cannot test a spread of bets such as the [James Bond strategy](/guides/james-bond-roulette-strategy/), and it has no rule builder for custom systems. If you want to write your own rules, a dedicated strategy builder is the better tool; [the roulette simulator comparison](/compare/spingala-vs-roulette-simulator-apps/) names six by the job each does best. Grand Martingale is in the Lab only, with no lesson or coach.
 
 ## Where it sits in the app
 

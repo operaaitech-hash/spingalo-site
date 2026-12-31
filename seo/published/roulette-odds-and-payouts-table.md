@@ -115,7 +115,7 @@ Losing streaks on an even-money bet are slightly more likely than winning ones, 
 
 ## How "pays 35 to 1" works
 
-"To 1" odds describe the profit on a winning bet, with the stake returned on top. A £10 chip on number 17 that wins returns £350 profit plus the £10 chip, so £360 comes back. A £10 chip on red that wins returns £10 profit plus the stake, £20 back.
+"To 1" odds describe the profit on a winning bet, with the stake returned on top. A £10 chip on red that wins returns £10 profit plus the stake, £20 back. A £10 chip on 17 returns £360: see [how much roulette pays on a single number](/guides/how-much-does-roulette-pay-on-a-single-number/).
 
 Some tables and most online screens quote the same thing as "36 for 1" or "2 for 1", meaning the total returned including the stake. They are the same payout written two ways. If a table says "35 for 1" on a number, that is a worse bet than standard: £350 back in total, so £340 profit, and the edge on that table is 5.41% on a single-zero wheel. It is rare, but worth reading the placard.
 
@@ -160,7 +160,7 @@ Since every standard bet costs the same per pound, the choice is about the shape
 - [How much to bet on roulette](/guides/how-to-set-a-roulette-bankroll/) is a separate question: about 1% to 2% of your bankroll a spin on red.
 - Several bets at once still cost 2.70%: the [James Bond roulette strategy](/guides/james-bond-roulette-strategy/) (25 numbers), the [Drake roulette strategy](/guides/drake-roulette-strategy/) (12 bets around 11). The [Niko Tosa roulette strategy](/guides/niko-tosa-roulette-strategy/) won on a flawed wheel.
 
-Spingala's edges library puts it this way: which box you pick changes the swings, not the cost. The same goes for staking plans, as [the best roulette betting system test](/guides/best-roulette-betting-system/) shows with nine of them. The [practice table](/features/practice-table-and-coach/) lets you place each of these bets with play money, alone or when you [play roulette with friends](/features/betting-buddies/), and Spingala's [roulette strategy simulator](/features/systems-lab/) shows the spread of thousands of sessions on any of them. For other tools, [the best roulette simulator apps compared](/compare/spingala-vs-roulette-simulator-apps/) sets out five.
+Spingala's edges library puts it this way: which box you pick changes the swings, not the cost. The same goes for staking plans, as [the best roulette betting system test](/guides/best-roulette-betting-system/) shows with nine of them. The [practice table](/features/practice-table-and-coach/) lets you place each of these bets with play money, alone or when you [play roulette with friends](/features/betting-buddies/), and Spingala's [roulette strategy simulator](/features/systems-lab/) shows the spread of thousands of sessions on any of them. For other tools, [the best roulette simulator apps compared](/compare/spingala-vs-roulette-simulator-apps/) sets out six.
 
 ## Where to go next
 

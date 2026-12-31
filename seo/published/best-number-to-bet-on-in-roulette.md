@@ -50,7 +50,7 @@ A £1 straight-up bet on any number on a single-zero wheel wins £35 once in 37 
 
 (1/37)(35) + (36/37)(-1) = -1/37 = -2.70%
 
-Swap in any number from 0 to 36 and the sum is identical, because nothing in it depends on which number you chose. The casino's edge comes from paying 35 to 1 when the true odds are 36 to 1.
+Swap in any number from 0 to 36 and the sum is identical, because nothing in it depends on which number you chose. The casino's edge comes from paying 35 to 1 when the true odds are 36 to 1. The guide to the [single number payout](/guides/how-much-does-roulette-pay-on-a-single-number/) has the winnings at each stake.
 
 | Wheel | Pockets | Chance per spin | Pays | Cost per £100 staked |
 | --- | --- | --- | --- | --- |

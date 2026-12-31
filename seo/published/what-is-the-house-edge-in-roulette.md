@@ -5,7 +5,7 @@ description: "Roulette house edge: 2.70% on a European wheel, 5.26% on American,
 query: roulette house edge
 type: guide
 published: 2026-12-07
-modified: 2026-12-25
+modified: 2026-12-31
 related: [european-vs-american-roulette-odds, roulette-odds-and-payouts-table, best-roulette-bets-by-house-edge, best-roulette-betting-system, martingale-roulette-explained, how-to-set-a-roulette-bankroll]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
@@ -70,7 +70,7 @@ Put £1 on a single number on a European wheel. There are 37 pockets, 0 to 36.
 
 Expected value = (1/37 × 35) + (36/37 × -1) = 35/37 - 36/37 = -1/37 = -0.0270.
 
-So for every £1 placed on a number, the average result is a loss of 2.7p. If the bet paid 36 to 1 the two sides would cancel and the game would be fair. It pays 35 to 1, and the difference is the house edge.
+So for every £1 [bet on a single number](/guides/how-much-does-roulette-pay-on-a-single-number/), the average result is a loss of 2.7p. If the bet paid 36 to 1 the two sides would cancel and the game would be fair. It pays 35 to 1, and the difference is the house edge.
 
 ## Every bet on the table costs the same
 
@@ -167,7 +167,7 @@ Single-zero roulette costs about two and a half times baccarat's banker bet and 
 
 ## Why systems do not touch it
 
-Every betting system, Martingale, [Fibonacci](/guides/fibonacci-roulette-system/), [Oscar's Grind](/guides/oscars-grind-roulette-system/) and the rest, is a rule for changing the stake from one spin to the next. The edge is charged on each pound staked, so a system cannot avoid it; it can only decide how many pounds pass through. A 2025 analysis of casino games shows that for any staking strategy, profit divided by total staked converges to the house edge as the number of spins grows. Systems that stake heavily in losing runs lose a lot because they stake a lot. The [best roulette betting system comparison](/guides/best-roulette-betting-system/) shows it: nine systems, 200,000 sessions each, and every one lost between £2.62 and £2.81 per £100 staked.
+Every betting system, Martingale, [Fibonacci](/guides/fibonacci-roulette-system/), [Oscar's Grind](/guides/oscars-grind-roulette-system/) and the rest, is a rule for changing the stake from one spin to the next. The edge is charged on each pound staked, so a system cannot avoid it; it can only decide how many pounds pass through. A 2025 analysis of casino games shows that for any staking strategy, profit divided by total staked converges to the house edge as the number of spins grows. Systems that stake heavily in losing runs lose a lot because they stake a lot. The [best roulette betting system comparison](/guides/best-roulette-betting-system/) shows it: nine systems, 1,000,000 sessions each, and every one lost between £2.62 and £2.75 per £100 staked.
 
 The only way the arithmetic above stops holding is if the wheel is not fair: if some pockets come up more often than 1 in 37. Otherwise there is no [best number to bet on](/guides/best-number-to-bet-on-in-roulette/). That happens on worn or tilted physical wheels: the best-known case is [Niko Tosa, who won about £1.3 million at the Ritz in 2004](/guides/niko-tosa-roulette-strategy/) by reading one old wheel, not with a staking plan. A 2016 paper in the sources works out how much bias is needed before betting on it turns positive and how big a bankroll it takes. Spingala's bias tracker runs the same statistical tests on spins you log. Online wheels run by a random number generator have no bias. Whether casinos rig wheels, and what UK rules require, is covered in [is roulette rigged?](/guides/is-roulette-rigged/)
 
