@@ -26,6 +26,7 @@ body.page{padding-top:78px}
 .article-body h3{font-size:clamp(21px,1.8vw,26px);line-height:1.2;margin:34px 0 14px;color:var(--ivory)}
 .article-body a{color:var(--gold);border-bottom:1px solid rgba(212,170,82,.35)}
 .article-body a:hover{border-color:var(--gold)}
+.article-body a.cta-btn,.article-body a.cta-btn:hover{color:var(--ink);border:0}
 .article-body ul,.article-body ol{margin:0 0 22px;padding-left:22px}
 .article-body li{margin:0 0 10px}
 .article-body strong{color:var(--ivory);font-weight:500}
