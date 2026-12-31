@@ -2,10 +2,10 @@
 slug: fibonacci
 title: "Fibonacci Roulette: Simulated Results and Exact Odds"
 heading: "Fibonacci in roulette: a longer simulated night at the same price"
-description: "Fibonacci, £500 on red: {{d.L.target|pct1}} of nights reach +£100, {{d.L.bust|pct1}} lose the bankroll, average {{d.L.mean|result}} (exact). Simulated: {{d.target|pct2}}, {{d.bust|pct2}}, {{d.sessions|int}} nights, ±{{d.moe|fixed2}}."
+description: "Fibonacci climbs a step after a loss. £500 becomes £600 on {{d.L.target|pct1}} of nights (exact; simulated {{d.target|pct1}}), but the {{edge|pct2}} house edge makes the average night a loss."
 social: "How a Fibonacci night ends on 25 settings: simulated nights set beside exact arithmetic, with the method and the data to download."
-answer: "On the standard night (£500, a £10 unit on red, a single-zero wheel, standing up at £100 ahead or after 200 spins) Fibonacci {{d|outcome}}. Those are exact figures; {{d.sessions|int}} simulated nights gave {{d.target|pct2}} and {{d.bust|pct2}}, each within ±{{d.moe|fixed2}} points."
-more: "The exact figures are worked out by arithmetic from the rules of Spingala's Systems Lab, with no random numbers. The simulated average night was {{d.mean|result}}, give or take {{d.meanMoe|gbp2}}. The cost is the house edge, {{edge|gbp2}} for every £100 staked; in this sample it came to {{d.lostPer100|gbp3}}, give or take {{d.lostPer100Moe|gbp3}}."
+answer: "Fibonacci climbs the sequence 1, 1, 2, 3, 5, 8 one step after each loss and drops back two steps after a win. On the standard night (£500, a £10 unit on red, a single-zero wheel, standing up at £100 ahead or after 200 spins) it {{d|outcome}}. The house edge is {{edge|gbp2}} for every £100 staked, whatever the plan."
+more: "Those are exact figures, worked out by arithmetic from the rules of Spingala's Systems Lab with no random numbers. Beside them, {{d.sessions|int}} simulated nights gave {{d.target|pct2}} and {{d.bust|pct2}}, each within ±{{d.moe|fixed2}} points, and an average night of {{d.mean|result}}, give or take {{d.meanMoe|gbp2}}. Every £100 staked cost {{d.lostPer100|gbp3}} in this sample, give or take {{d.lostPer100Moe|gbp3}}."
 guide: fibonacci-roulette-system
 guideText: "The Fibonacci guide works the sequence through with examples."
 faq:

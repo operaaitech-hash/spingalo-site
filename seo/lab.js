@@ -26,6 +26,8 @@ const ORDER = ["martingale", "flat", "labouchere", "fibonacci", "dalembert", "pa
 const BET_WORDS = { even: "red", dozen: "a dozen", corner: "a corner", split: "a split", straight: "a single number" };
 const BET_LABEL = { even: "Red", dozen: "Dozen", corner: "Corner", split: "Split", straight: "Single number" };
 const WHEEL_LABEL = { european: "European", american: "American", french: "French, la partage" };
+// Title as its authors published it.
+const PAPER = { title: "S. N. Ethier and L. C. Stefanello, Long-term behavior of casino games (arXiv 2512.20818)", url: "https://arxiv.org/abs/2512.20818" };
 const sentenceName = (id, name) => (id === "flat" ? "flat betting" : name);
 
 function buildLab(ctx) {
@@ -33,7 +35,7 @@ function buildLab(ctx) {
   let inline = ctx.inline;
   // LAB_JSON points the build at another export. It is for tests only, together with LAB_DRY (see build.js).
   const L = JSON.parse(fs.readFileSync(process.env.LAB_JSON || path.join(__dirname, "data", "lab.json"), "utf8"));
-  if (L.schema !== 2) throw new Error(`lab: export schema ${L.schema}, this build reads schema 2`);
+  if (L.schema !== 3) throw new Error(`lab: export schema ${L.schema}, this build reads schema 3`);
   const REL = JSON.parse(fs.readFileSync(path.join(__dirname, "lab", "release.json"), "utf8"));
   const warnings = [];
 
@@ -81,7 +83,7 @@ function buildLab(ctx) {
   const p = (s) => `<p>${inline(s)}</p>`;
   const source = (s) => `<p class="lab-source">${inline(s)}</p>`;
   const table = (head, rows, cls = "") => `<div class="table-wrap${cls ? " " + cls : ""}"><table><thead><tr>${head.map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
-  const asTable = (label, html) => `<details class="lab-table"><summary>${esc(label)}</summary>${html}</details>`;
+  const asTable = (label, html) => `<details class="lab-table"><summary>${esc(label)}</summary>${html.replace(/<div class="(table-wrap[^"]*)">/, `<div class="$1" tabindex="0" role="region" aria-label="${esc(label)}">`)}</details>`;
   const figure = ({ caption, chart, src, tableLabel = "Show as a table", tableHtml }) =>
     `<figure class="lab-chart"><figcaption>${inline(caption)}</figcaption>${chart}${src ? source(src) : ""}${tableHtml ? asTable(tableLabel, tableHtml) : ""}</figure>`;
   const faqBlock = (faq) => `<div class="faq-list">${faq.map((f, i) => `<details${i === 0 ? " open" : ""}${f.id ? ` id="${f.id}"` : ""}><summary><span>${String(i + 1).padStart(2, "0")}</span>${esc(f.q)}<i>+</i></summary><p>${inline(f.a)}</p></details>`).join("\n")}</div>`;
@@ -111,6 +113,11 @@ function buildLab(ctx) {
     const sim = xs.filter((x) => !x.L.exact).length;
     const nights = F.int(Math.min(...xs.map((x) => x.sessions)));
     return `${sim === 0 ? "Exact figures, worked out by arithmetic from the Lab's rules." : sim === xs.length ? "Simulated figures; these settings are too large to work out exactly." : `Exact figures, except the rows marked sim, which are simulation only.`} Simulated record: ${nights} nights per row, ${ranLine}, 95% margins ${moeRange(xs)} points. Both sets of figures are in the [download](${CSV_URL}).`;
+  };
+  // The short line under a table in the "Change one thing" group, where the full source is given once at the top.
+  const marginLine = (xs) => {
+    const sim = xs.filter((x) => !x.L.exact).length;
+    return `${sim === 0 ? "Exact figures." : sim === xs.length ? "Simulation only." : "Exact figures, except the rows marked sim."} 95% margins of the simulated ones ${moeRange(xs)} points.`;
   };
 
   function page({ slug, url, title, description, social, h1, trail, body, side, jsonld, kind }) {
@@ -232,35 +239,36 @@ function buildLab(ctx) {
     const change = `
 <h2 id="change-one-thing">Change one thing</h2>
 ${p(`Each table below keeps the standard night and changes a single setting. That gives ${c.settingsCount} settings for ${sn} in all, ${c.simOnlyCount ? `${c.exactCount} of them checked by exact arithmetic and ${F.word(c.simOnlyCount)} resting on simulation alone` : "every one of them checked by exact arithmetic"}.`)}
+${source(`For every table in this section: exact figures are worked out by arithmetic from the Lab's rules. ${c.simOnlyCount ? "Rows marked sim are simulation only. " : ""}The simulated record is ${F.int(Math.min(...settingsAll.map((x) => x.sessions)))} nights per row, ${ranLine}. Both sets of figures are in the [download](${CSV_URL}).`)}
 <h3 id="bankroll">The bankroll, under the ceiling</h3>
 ${p(`No way of staking can reach a +${F.gbp(base.target)} target more often than the bankroll divided by the bankroll plus the target. The dashed mark in each lane is that ceiling. ${under === br.length ? `${F.cap(sn)} sits under it at every one of the ${F.word(br.length)} sizes.` : `${F.cap(sn)} sits under it at ${under} of the ${br.length} sizes.`}`)}
 ${figure({
       caption: `**Share of nights that reached +${F.gbp(base.target)}, by bankroll.** ${id === "flat" ? "The gold dot is flat betting." : `The gold dot is ${sn}; the pale dot is flat betting, for comparison.`}`,
       chart: C.lanes(laneData),
-      src: basisLine(br),
+      src: marginLine(br),
       tableLabel: "Show as a table",
-      tableHtml: table(["Bankroll", "Ceiling", "Reached target", "Lost bankroll", "Average night", "Average staked"], brRows, "lab-wide"),
+      tableHtml: table(["Bankroll", "Ceiling", "Reached target", "Lost bankroll", "Average night", "Staked"], brRows, "lab-wide lab-six"),
     })}
 <h3 id="wheel-and-bet">The wheel and the bet</h3>
-${table(["Wheel and bet", "Reached target", "Lost bankroll", "Average night", "Average spins"], wbRows.map((r) => r.row), "lab-wide lab-first-wrap")}
-${source(basisLine(wbRows.map((r) => r.x)) + ` Every £100 staked costs the wheel's house edge: ${F.gbp(L.price.byWheel.european.edgePer100, 2)} on a European wheel, ${F.gbp(L.price.byWheel.american.edgePer100, 2)} on an American one and ${F.gbp(L.price.byWheel.french.edgePer100, 2)} on red with la partage.`)}
+${table(["Wheel and bet", "Reached target", "Lost bankroll", "Average night", "Spins"], wbRows.map((r) => r.row), "lab-wide")}
+${source(marginLine(wbRows.map((r) => r.x)) + ` Spins is the average number played. Every £100 staked costs the wheel's house edge: ${F.gbp(L.price.byWheel.european.edgePer100, 2)} on a European wheel, ${F.gbp(L.price.byWheel.american.edgePer100, 2)} on an American one and ${F.gbp(L.price.byWheel.french.edgePer100, 2)} on red with la partage.`)}
 <h3 id="target">The target</h3>
-${table(["Stand up at", "Reached target", "Lost bankroll", "Still playing", "Average night", "Average spins"], tgRows, "lab-wide")}
-${source(basisLine(tg))}
+${table(["Stand up at", "Reached target", "Lost bankroll", "Still playing", "Average night", "Spins"], tgRows, "lab-wide lab-six")}
+${source(marginLine(tg))}
 <h3 id="time">Time at the table, with no target</h3>
 ${p(`Here the night has no stopping point except the last spin or the last pound, so nothing is reached and the question is how the money holds up.`)}
 ${table(["Spins allowed", "Lost bankroll", "Finished ahead", "Average night", "Middle night"], tmRows, "lab-wide")}
 ${tmNotes.length ? source(tmNotes.join(" ")) : ""}
-${source(basisLine(tm) + " Finished ahead and middle night are simulated in every row.")}
+${source(marginLine(tm) + " Finished ahead and middle night are simulated in every row.")}
 <h3 id="table-maximum">The table maximum</h3>
-${table(["Table maximum", "Reached target", "Lost bankroll", "Still playing", "Average night", "Cut by the limit"], mxRows, "lab-wide")}
-${source(`Cut by the limit is the share of nights in which the table maximum held a stake below what the plan asked for; it is simulated in every row. ${cutAtDefault} ${basisLine(mx)}`)}`;
+${table(["Table max", "Reached target", "Lost bankroll", "Still playing", "Average night", "Cut by limit"], mxRows, "lab-wide lab-six")}
+${source(`Cut by limit is the share of nights in which the table maximum held a stake below what the plan asked for; it is simulated in every row. ${cutAtDefault} ${marginLine(mx)}`)}`;
 
     // -- one night, picked by rule
     const sp = sys.samplePath;
     const spEnd = sp.path[sp.path.length - 1], spSpins = sp.path.length - 1;
     const nightFig = figure({
-      caption: `**One night, picked by rule.** This is the first night of the first run of this record. Nobody chose it. It ${spEnd >= base.bankroll + base.target ? `reached the target after ${spSpins} spins` : spEnd <= 0 ? `lost the bankroll on spin ${spSpins}` : `was still going after ${spSpins} spins, at ${F.gbp(spEnd)}`}.`,
+      caption: `This is the first night of the first run of this record. It was picked by that rule, not by eye. It ${spEnd >= base.bankroll + base.target ? `reached the target after ${spSpins} spins` : spEnd <= 0 ? `lost the bankroll on spin ${spSpins}` : `was still going after ${spSpins} spins, at ${F.gbp(spEnd)}`}.`,
       chart: C.night(sp.path, { bankroll: base.bankroll, target: base.target }),
       src: `Simulated: night 1 of run ${sp.batch}, ${sn} on the standard setting, ${prettyDate(L.batches.find((b) => b.id === sp.batch).ranOn)}. One night shows what a night can look like, and nothing about how often.`,
       tableHtml: table(["Spin", "Bankroll"], sp.path.map((v, i) => [String(i), F.gbp(v)]).filter((r, i, a) => a.length <= 40 || i % 5 === 0 || i === a.length - 1)),
@@ -294,7 +302,7 @@ ${source(`Cut by the limit is the share of nights in which the table maximum hel
         ${md(n.notes)}
         ${stakeBlock}
         ${change}
-        <h2 id="one-night">One night</h2>
+        <h2 id="one-night">One night, picked by rule</h2>
         ${nightFig}
         <h2 id="faq">Questions people ask</h2>
         ${faqBlock(faq)}
@@ -302,7 +310,7 @@ ${source(`Cut by the limit is the share of nights in which the table maximum hel
           { title: "How the simulated Lab results are made: method, checks and limits", url: "/lab/method/" },
           { title: `Every result for all nine systems (CSV, ${F.int(L.totals.settingsPrinted)} rows)`, url: CSV_URL },
           ...(guide ? [{ title: all.find((g) => g.slug === n.guide).title, url: guide }] : []),
-          { title: "Long-term behaviour of casino games (arXiv 2512.20818)", url: "https://arxiv.org/abs/2512.20818" },
+          PAPER,
           { title: "GambleAware, safer gambling information", url: "https://www.begambleaware.org" },
         ])}`;
     const side = `${sideRecord(id)}
@@ -352,12 +360,9 @@ ${source(`Cut by the limit is the share of nights in which the table maximum hel
       const leadIds = lead.rows.map((r) => r.id);
       lanes.push({ label: F.gbp(bank), ceiling, dots: rows.map((r) => ({ name: r.name, v: r.x.L.target, kind: leadIds.includes(r.id) ? "lead" : r.id === "flat" ? "base" : "plain" })) });
       const fx = S.flat[alias];
-      const one = (r) => `${linkSys(r.id)}${r.x.L.exact ? "" : " (simulation only)"} reached the target on ${F.pct2(r.x.L.target)} of nights, lost the bankroll on ${F.pct2(r.x.L.bust)} and averaged ${F.result(r.x.L.mean)}`;
-      const sentence = lead.rows.length === 1
-        ? `${one(lead.rows[0])}.`
-        : `${F.cap(F.word(lead.rows.length))} systems are level within the margin. ${lead.rows.map(one).join(". ")}.`;
-      ceilRows.push(`<div><dt>${F.gbp(bank)} bankroll<span>ceiling ${F.pct1(ceiling)}</span></dt><dd>${sentence} Flat betting reached it on ${F.pct2(fx.L.target)}, lost the bankroll on ${F.pct2(fx.L.bust)} and averaged ${F.result(fx.L.mean)}.</dd></div>`);
-      for (const r of rows) fullRows.push([F.gbp(bank), F.pct1(ceiling), esc(r.name) + simOnlyTag(r.x), F.pct2(r.x.L.target), F.pct2(r.x.L.bust), F.signed(r.x.L.mean)]);
+      const one = (r) => `${linkSys(r.id)} <span class="nw">${cellPct(r.x, "target")}</span>`;
+      ceilRows.push([F.gbp(bank), F.pct1(ceiling), lead.rows.map(one).join("<br>") + (lead.rows.length > 1 ? `<span class="lab-sim lab-under">level within the margin</span>` : ""), F.pct2(fx.L.target)]);
+      for (const r of rows) fullRows.push([F.gbp(bank), esc(r.name) + simOnlyTag(r.x), F.pct2(r.x.L.target), F.pct2(r.x.L.bust), F.signed(r.x.L.mean)]);
     }
 
     // the standard night, nine systems
@@ -384,11 +389,11 @@ ${source(`Cut by the limit is the share of nights in which the table maximum hel
         <p class="answer">${inline(`Spingala's Lab record holds ${F.int(tot.sessions)} simulated nights of roulette: ${F.word(tot.systems)} betting systems on ${tot.settingsPerSystem} settings each, with ${ch.exact.settingsChecked} of the ${allCells} results also worked out exactly. On the standard night, Martingale ${N.MACROS.outcome(M.d)}.`)}</p>
         ${nextStep("lab")}
         ${p(`The standard night is the Systems Lab's own default: ${STD}. Across ${F.int(eu.sessions)} simulated single-zero nights, every £100 staked lost ${F.gbp(eu.lostPer100, 4)}, give or take ${F.gbp(eu.lostPer100Moe, 4)}. The house edge is ${F.gbp(eu.edgePer100, 4)}.`)}
-        <h2 id="in-the-record">What is in the record</h2>
-        ${p(`Each system is played on the Systems Lab's own default night, then on ${tot.settingsPerSystem - 1} more where one thing is changed at a time. Every one of the ${allCells} results has at least ${F.int(L.threshold)} simulated nights behind it.`)}
-        ${table(["What changes", "Values in the record", "Settings"], gridRows)}
-        ${source(`The default night appears in four of the five rows, so the rows add up to more than ${tot.settingsPerSystem}. The full list is on the [method page](/lab/method/).`)}
-        ${p(`The pages for ${relNames} set out all ${tot.settingsPerSystem} settings, with what stands out for that system. Every system is in the [download](${CSV_URL}).`)}
+        <h2 id="standard-night">The standard night, all nine</h2>
+        ${p(`How that same night ends for each system, with a ${F.gbp(base.tableMax)} table maximum. In the app the three outcomes are labelled ${APP.hit}, ${APP.bust} and ${APP.still}.`)}
+        ${table(["System", "Reached target", "Lost bankroll", "Still playing", "Average night"], stdRows, "lab-wide")}
+        ${source(`${stdAllExact ? "Exact figures, worked out by arithmetic from the Lab's rules." : "Exact figures unless marked."} Simulated record: ${F.int(perSetting)} nights per system, ${ranLine}, 95% margins ${moeRange(std.map((r) => r.x))} points. Both sets of figures are in the [download](${CSV_URL}).`)}
+        ${p(`Which of these suits which kind of night is a different question, and the [guide to choosing between the nine systems](${guideUrl("best-roulette-betting-system")}) takes it on.`)}
         <h2 id="ceiling">The ceiling no plan can pass</h2>
         ${p(`No way of staking can turn ${F.gbp(base.bankroll)} into ${F.gbp(base.bankroll + base.target)} more often than ${F.pct1(M.d.ceiling)} of the time. The reason is short. A night cannot end below nothing, and the wheel pays slightly less than fair odds, so the average night cannot be a profit. A plan that got ${F.gbp(base.target)} ahead more often than ${base.bankroll === 5 * base.target ? "five nights in six" : `${F.pct1(M.d.ceiling)} of the time`} would average a profit even if it lost the whole ${F.gbp(base.bankroll)} on every other night. So the ceiling is the bankroll divided by the bankroll plus the target.`)}
         ${figure({
@@ -396,41 +401,41 @@ ${source(`Cut by the limit is the share of nights in which the table maximum hel
           chart: C.lanes(lanes),
           src: `Exact figures where they exist, simulated otherwise (${F.int(perSetting)} nights per dot, ${ranLine}). Setting: the standard night with the bankroll changed. ${underCeiling === ceilingCells ? `All ${ceilingCells}` : `${underCeiling} of the ${ceilingCells}`} results sit under their ceiling.`,
           tableLabel: `Show all ${ids.length} systems as a table`,
-          tableHtml: table(["Bankroll", "Ceiling", "System", "Reached target", "Lost bankroll", "Average night"], fullRows, "lab-wide lab-first-wrap"),
+          tableHtml: table(["Bankroll", "System", "Reached target", "Lost bankroll", "Average night"], fullRows),
         })}
         <h3 id="most-often">Which system reached the target most often</h3>
-        <dl class="lab-facts lab-lanes">${ceilRows.join("")}</dl>
-        ${source(`A system is only named as reaching the target most often when exact figures settle it, or when the gap is larger than the two 95% margins added together. Otherwise the systems are shown as level.`)}
-        ${p(`The progressions crowd up against the ceiling and flat betting stays where it is, because flat betting at ${F.gbp(base.unit)} a spin never puts enough on the table to use a bigger bankroll. Getting close to the ceiling is not a saving. It is bought with the nights that lose everything, which is why each line above gives all three figures.`)}
-        <h2 id="standard-night">The standard night, all nine</h2>
-        ${p(`Every system on the standard night: ${STD_LONG}. In the app the three outcomes are labelled ${APP.hit}, ${APP.bust} and ${APP.still}.`)}
-        ${table(["System", "Reached target", "Lost bankroll", "Still playing", "Average night"], stdRows, "lab-wide")}
-        ${source(`${stdAllExact ? "Exact figures, worked out by arithmetic from the Lab's rules." : "Exact figures unless marked."} Simulated record: ${F.int(perSetting)} nights per system, ${ranLine}, 95% margins ${moeRange(std.map((r) => r.x))} points. Both sets of figures are in the [download](${CSV_URL}).`)}
-        ${p(`Which of these suits which kind of night is a different question, and the [guide to choosing between the nine systems](${guideUrl("best-roulette-betting-system")}) takes it on.`)}
+        ${table(["Bankroll", "Ceiling", "Most often", "Flat betting"], ceilRows)}
+        ${source(`Share of nights that reached +${F.gbp(base.target)}, exact where it can be worked out and simulated where marked sim (${F.int(perSetting)} nights per system, ${ranLine}). A system is only named as reaching the target most often when exact figures settle it, or when the gap is larger than the two 95% margins added together. Otherwise the systems are shown as level.`)}
+        ${p(`The progressions crowd up against the ceiling and flat betting stays where it is, because flat betting at ${F.gbp(base.unit)} a spin never puts enough on the table to use a bigger bankroll. Getting close to the ceiling is not a saving. It is bought with the nights that lose everything, which is why the full table sets the lost bankrolls and the average night beside every one of these shares.`)}
         <h2 id="price">The price</h2>
         ${p(`A betting system decides how much goes on the next spin. It does not touch the wheel, so the cost of every £100 staked is the wheel's house edge: ${F.gbp(eu.edgePer100, 2)} with one zero. The chart sets each system's simulated cost, pooled over all of its single-zero settings, against that line.`)}
         ${figure({
           caption: `**Lost per £100 staked, with its 95% margin.** ${inside === priceRows.length ? `All ${F.word(inside)}` : `${F.cap(F.word(inside))} of the ${F.word(priceRows.length)}`} margins contain the house edge.`,
           chart: C.price(priceRows.map((r) => ({ name: r.name, v: r.lostPer100, moe: r.lostPer100Moe })), { edge: eu.edgePer100 }),
           src: `Simulated: ${samePriceNights ? `${F.int(priceNights)} nights per system` : "every single-zero night of each system"}, pooled over the ${priceRows[0].settings} single-zero settings without la partage, ${ranLine}. House edge: 1/37 of every stake, ${F.gbp(eu.edgePer100, 4)} per £100.`,
-          tableHtml: table(["System", "Simulated nights", "Lost per £100 staked", "95% margin", "Contains the house edge"], priceRows.map((r) => [esc(r.name), F.int(r.sessions), F.gbp(r.lostPer100, 4), `±${r.lostPer100Moe.toFixed(4)}`, r.containsEdge ? "yes" : "no"])),
+          tableHtml: table(["System", ...(samePriceNights ? [] : ["Nights"]), "Lost per £100 staked", "95% margin", "Contains the house edge"], priceRows.map((r) => [esc(r.name), ...(samePriceNights ? [] : [F.int(r.sessions)]), F.gbp(r.lostPer100, 4), `±${r.lostPer100Moe.toFixed(4)}`, r.containsEdge ? "yes" : "no"])),
         })}
         ${p(`Pooled over every system, the three wheel rules come out as follows. ${F.int(eu.sessions)} single-zero nights lost ${F.gbp(eu.lostPer100, 4)} per £100 staked (±${eu.lostPer100Moe.toFixed(4)}), against an edge of ${F.gbp(eu.edgePer100, 4)}. ${F.int(am.sessions)} double-zero nights lost ${F.gbp(am.lostPer100, 4)} (±${am.lostPer100Moe.toFixed(4)}), against ${F.gbp(am.edgePer100, 4)}. ${F.int(fr.sessions)} nights on red with la partage lost ${F.gbp(fr.lostPer100, 4)} (±${fr.lostPer100Moe.toFixed(4)}), against ${F.gbp(fr.edgePer100, 4)}. The wheel is the one setting in this record that changes the price.`)}
+        <h2 id="in-the-record">What is in the record</h2>
+        ${p(`Each system is played on the Systems Lab's own default night, then on ${tot.settingsPerSystem - 1} more where one thing is changed at a time. Every one of the ${allCells} results has at least ${F.int(L.threshold)} simulated nights behind it.`)}
+        ${table(["What changes", "Values in the record", "Settings"], gridRows)}
+        ${source(`The default night appears in four of the five rows, so the rows add up to more than ${tot.settingsPerSystem}. The full list is on the [method page](/lab/method/).`)}
+        ${p(`The pages for ${relNames} set out all ${tot.settingsPerSystem} settings, with what stands out for that system. Every system is in the [download](${CSV_URL}).`)}
         <h2 id="checks">How the record is checked</h2>
         ${p(`**Against the app.** The simulator behind this record was run side by side with the Systems Lab's own code, from the version of the app that is on the App Store and Google Play, on the same stream of random numbers: ${F.int(ch.parity.settingsCompared)} settings, ${F.int(ch.parity.sessionsPerSetting)} nights each. ${ch.parity.failures === 0 ? `All ${F.int(ch.parity.sessionsCompared)} nights ended on exactly the same amount.` : ""}`)}
         ${p(`**Against exact arithmetic.** For ${ch.exact.settingsChecked} of the ${allCells} results the true probabilities can be worked out with no random numbers at all, by following every possible night. Those are the exact figures on these pages. The other ${ch.exact.settingsTooLarge} are too large to compute and are marked simulation only.`)}
         ${p(`**Against chance.** A 95% margin is meant to miss about one time in twenty. In this record ${ch.margins.outcome.outside} of the ${ch.margins.outcome.compared} simulated shares that can be set against an exact figure sit outside their margin, and ${ch.margins.price.outside} of the ${ch.margins.price.compared} simulated prices sit outside theirs. One in twenty would be ${Math.round(ch.margins.outcome.compared / 20)} and ${Math.round(ch.margins.price.compared / 20)}.`)}
         ${p(`The [method page](/lab/method/) has the rules of all nine systems, the recipe for the random numbers with a test vector, and the limits.`)}
         <h2 id="runs">The runs so far</h2>
-        ${table(["Run", "Date", "Simulated nights per setting", "Nights in the run", "Spins in the run"], L.batches.map((b) => [esc(b.id), prettyDate(b.ranOn), F.int(b.sessionsPerSetting), F.int(b.sessions), F.int(b.spins)]), "lab-wide")}
-        ${p(`${L.batches.length === 1 ? "The record so far is one run." : `The record so far is ${F.word(L.batches.length)} runs, added together.`} A run is never repeated or replaced, and its random numbers are fixed by a label before it starts, so no result can be picked. The wheel does not change from one run to the next, so the figures should not either: more nights only narrow the margins.`)}
+        ${table(["Run", "Date", "Nights per setting", "Nights in the run"], L.batches.map((b) => [esc(b.id), prettyDate(b.ranOn), F.int(b.sessionsPerSetting), F.int(b.sessions)]))}
+        ${p(`${L.batches.length === 1 ? "The record so far is one run" : `The record so far is ${F.word(L.batches.length)} runs, added together`}, ${F.int(tot.spins)} spins in all. A run is never repeated or replaced, and its random numbers are fixed by a label before it starts, so no result can be picked. The wheel does not change from one run to the next, so the figures should not either: more nights only narrow the margins.`)}
         ${p(`[Download every result as a CSV file](${CSV_URL}): one row per system and setting, ${F.int(allCells)} rows, with the simulated and exact figures side by side.`)}
         <h2 id="faq">Questions people ask</h2>
         ${faqBlock(faq)}
         ${sourcesBlock([
           { title: "How the simulated Lab results are made: method, checks and limits", url: "/lab/method/" },
           { title: "xoshiro128** random number generator, by David Blackman and Sebastiano Vigna (public domain)", url: "https://prng.di.unimi.it/" },
-          { title: "Long-term behaviour of casino games (arXiv 2512.20818)", url: "https://arxiv.org/abs/2512.20818" },
+          PAPER,
           { title: "GambleAware, safer gambling information", url: "https://www.begambleaware.org" },
         ])}`;
     const trail = [{ name: "Spingala", url: "/" }, { name: "Lab results", url: "/lab/" }];
@@ -458,7 +463,7 @@ ${source(`Cut by the limit is the share of nights in which the table maximum hel
     const h1 = "How the simulated Lab results are made";
     const description = `How Spingala's roulette system simulation is run: the nine rules, the random number recipe with a test vector, the exact check, the margins and the limits.`;
     const social = "The rules, the random number recipe with a test vector, the exact check and the limits behind Spingala's simulated roulette record.";
-    const settingRows = L.settings.map((s, i) => [String(i + 1), WHEEL_LABEL[s.wheel], BET_LABEL[s.bet], F.gbp(s.bankroll), F.gbp(s.tableMax), F.int(s.spins), s.target ? plus(s.target) : "none"]);
+    const settingRows = L.settings.map((s) => [WHEEL_LABEL[s.wheel], BET_LABEL[s.bet], F.gbp(s.bankroll), F.gbp(s.tableMax), F.int(s.spins), s.target ? plus(s.target) : "none"]);
     const rules = [
       ["Flat betting", "One unit on every spin. Nothing changes after a win or a loss."],
       ["Martingale", "Start on one unit. After a loss, double the stake. After a win, back to one unit."],
@@ -486,7 +491,7 @@ ${source(`Cut by the limit is the share of nights in which the table maximum hel
         ${p(`One bet type is placed per night: red, a dozen, a corner, a split or a single number, paying 1, 2, 8, 17 and 35 to 1. On the French wheel an even-money bet loses only half its stake when zero lands (la partage). For the system's purposes that half-loss counts as a loss.`)}
         <h2 id="settings">The standard night and the 25 settings</h2>
         ${p(`The standard night is the Systems Lab's own default, so a reader can open the app and see the same setting: ${STD_LONG}. The other ${tot.settingsPerSystem - 1} settings change one thing at a time. The unit is ${F.gbp(base.unit)} throughout.`)}
-        ${asTable(`Show all ${L.settings.length} settings`, table(["", "Wheel", "Bet", "Bankroll", "Table maximum", "Spins allowed", "Target"], settingRows))}
+        ${asTable(`Show all ${L.settings.length} settings`, table(["Wheel", "Bet", "Bankroll", "Table max", "Spins", "Target"], settingRows, "lab-six"))}
         <h2 id="rules">The nine rules, as the app plays them</h2>
         ${table(["System", "Rule"], rules.map(([a, b]) => [esc(a), esc(b)]), "lab-rules")}
         ${p(`**When a stake cannot be covered.** The stake placed is the smallest of three amounts: what the system asks for, the table maximum, and the money left. The night carries on with the smaller stake, as it would have to at a real table. The two plans that keep a running tally, Labouchere's line and the series in Oscar's Grind, write down what was really staked; the others move on from the stake they asked for. The record counts the nights in which the table limit cut a stake and the nights in which the money did.`)}
@@ -519,12 +524,12 @@ ${source(`Cut by the limit is the share of nights in which the table maximum hel
         ${p(`**The house edge.** Whatever the staking plan, on a fair wheel the result of a night plus the house edge times the amount staked averages nothing. Every setting in every run is tested against that before it is stored, and again before anything is published.`)}
         <h2 id="margins">What a margin means</h2>
         ${p(`A simulated share is an estimate, and its 95% margin says how far it is likely to be from the truth. For Martingale on the standard night the simulated share that reached the target is ${F.pct2(M.d.target)} with a margin of ±${M.d.targetMoe.toFixed(2)} points, and the exact share is ${F.pct(M.d.exact.target, 4)}; over the same nights ${F.pct2(M.d.bust)} lost the bankroll, against an exact ${F.pct(M.d.exact.bust, 4)}, and the average night was ${F.result(M.d.mean)}, against an exact ${F.result(M.d.exact.mean, 4)}.`)}
-        ${p(`A 95% margin is built to miss about one time in twenty, and that can be counted here because the exact figures are known. The ${ch.exact.settingsChecked} results with exact figures give ${ch.margins.outcome.compared} simulated shares to compare: reached the target and lost the bankroll for each, leaving out the ${ch.margins.outcome.fixed} that are fixed at nothing or everything, such as reaching a target on a night that has none. Of those ${ch.margins.outcome.compared} simulated shares, ${ch.margins.outcome.outside} sit more than 1.96 standard errors from the exact figure. Of the ${ch.margins.price.compared} simulated prices, ${ch.margins.price.outside} sit more than 1.96 standard errors from the house edge. One in twenty would be ${Math.round(ch.margins.outcome.compared / 20)} and ${Math.round(ch.margins.price.compared / 20)}. So a figure just outside its margin is expected now and then, and is not a fault.`)}
+        ${p(`A 95% margin is built to miss about one time in twenty, and that can be counted here because the exact figures are known. The ${ch.exact.settingsChecked} results with exact figures give ${ch.margins.outcome.compared} simulated shares to compare: reached the target and lost the bankroll for each, leaving out the ${ch.margins.outcome.fixed} that are fixed at nothing or everything. Some of those are fixed by definition, such as reaching a target on a night that has none; the others have a true chance below one in a billion, so a record of this size cannot test them. Of those ${ch.margins.outcome.compared} simulated shares, ${ch.margins.outcome.outside} sit more than 1.96 standard errors from the exact figure. Of the ${ch.margins.price.compared} simulated prices, ${ch.margins.price.outside} sit more than 1.96 standard errors from the house edge. One in twenty would be ${Math.round(ch.margins.outcome.compared / 20)} and ${Math.round(ch.margins.price.compared / 20)}. So a figure just outside its margin is expected now and then, and is not a fault.`)}
         ${figure({
           caption: `**How far the simulated shares sit from the exact ones.** Each column counts comparisons by their distance from the exact figure. The dashed lines are the 95% margin.`,
-          chart: C.spreadOfZ(ch.margins.outcome.z, { noun: "comparisons of a simulated share with its exact figure" }),
+          chart: C.spreadOfZ(ch.margins.outcome, { noun: "comparisons of a simulated share with its exact figure" }),
           src: `${ch.margins.outcome.compared} comparisons: the simulated reached-the-target and lost-the-bankroll shares of the ${ch.exact.settingsChecked} results that have an exact figure, leaving out ${ch.margins.outcome.fixed} shares that are fixed. Simulated record: ${F.int(perSetting)} nights per result, ${ranLine}. Largest gap in any comparison, including the average result: ${ch.exact.worstAbsZ.toFixed(2)} standard errors.`,
-          tableHtml: table(["Distance, in standard errors", "Comparisons"], zTable(ch.margins.outcome.z, ch.margins.outcome.outside)),
+          tableHtml: table(["Distance, in standard errors", "Comparisons"], zTable(ch.margins.outcome)),
         })}
         <h2 id="limits">What is left out</h2>
         <ul>
@@ -539,7 +544,7 @@ ${source(`Cut by the limit is the share of nights in which the table maximum hel
         <h2 id="kept">How the record is kept</h2>
         ${p(`A run plays every system on every setting. Runs are stored once and never repeated, replaced or deleted; the record is the runs added together. A result is printed only when its setting has at least ${F.int(L.threshold)} simulated nights, which keeps the 95% margin on any share at about a tenth of a point or less.`)}
         ${p(`A system gets its own page only when all 25 of its settings have reached that number, every one of them passes the house-edge check and agrees with its exact figure where one exists, and its page has notes written for that system alone. The date at the top of each page is the date of the newest run in the record, and it changes only when the figures do.`)}
-        ${table(["Run", "Date", "Simulated nights per setting", "Nights in the run"], L.batches.map((b) => [esc(b.id), prettyDate(b.ranOn), F.int(b.sessionsPerSetting), F.int(b.sessions)]))}
+        ${table(["Run", "Date", "Nights per setting", "Nights in the run"], L.batches.map((b) => [esc(b.id), prettyDate(b.ranOn), F.int(b.sessionsPerSetting), F.int(b.sessions)]))}
         ${p(`**Versions.** This is version ${L.gridVersion} of the settings, first run on ${prettyDate(L.firstRun)}. A change to the settings or to the app's rules would start a new version with its own first run, and this one would stay as it is, dated.`)}
         <h2 id="download">The download</h2>
         ${p(`[The CSV file](${CSV_URL}) has one row per system and setting, ${F.int(tot.settingsPrinted)} rows. Its columns are:`)}
@@ -548,7 +553,7 @@ ${source(`Cut by the limit is the share of nights in which the table maximum hel
         ${p(`If a figure looks wrong, or a rebuild does not match the test vector, write to us through the [support page](/support.html). A confirmed error is corrected in the record and noted on this page.`)}
         ${sourcesBlock([
           { title: "xoshiro128** reference code, by David Blackman and Sebastiano Vigna (public domain)", url: "https://prng.di.unimi.it/xoshiro128starstar.c" },
-          { title: "Long-term behaviour of casino games (arXiv 2512.20818)", url: "https://arxiv.org/abs/2512.20818" },
+          PAPER,
           { title: "The Systems Lab in the Spingala app", url: guideUrl("systems-lab") },
           { title: "GambleAware, safer gambling information", url: "https://www.begambleaware.org" },
         ])}`;
@@ -560,17 +565,12 @@ ${source(`Cut by the limit is the share of nights in which the table maximum hel
     return page({ slug: "method", url: "/lab/method/", title, description, social, h1, trail, body, side: sideRecord("method"), jsonld, kind: "method" });
   }
 
-  // The same six bands the method page talks about. A value exactly on a line is inside the margin.
-  function zTable(z, expectedOutside) {
-    const bands = [
-      ["below \u22121.96 (outside the margin)", (v) => v < -1.96], ["\u22121.96 to \u22121", (v) => v >= -1.96 && v < -1], ["\u22121 to 0", (v) => v >= -1 && v < 0],
-      ["0 to +1", (v) => v >= 0 && v <= 1], ["+1 to +1.96", (v) => v > 1 && v <= 1.96], ["above +1.96 (outside the margin)", (v) => v > 1.96],
-    ].map(([name, test]) => [name, z.filter(test).length]);
-    if (bands.reduce((a, r) => a + r[1], 0) !== z.length) throw new Error("lab: the bands of the margin table do not add up");
-    // z is stored to two decimals, so a value a hair past the line can round onto it. Keep the table and the stated count the same.
-    const outside = bands[0][1] + bands[5][1];
-    if (outside !== expectedOutside) throw new Error(`lab: margin table shows ${outside} outside, the export says ${expectedOutside}`);
-    return bands.map(([name, n]) => [name, String(n)]);
+  // The six bands the method page talks about, counted in the export from the unrounded distances.
+  function zTable(m) {
+    const names = ["below \u22121.96 (outside the margin)", "\u22121.96 to \u22121", "\u22121 to 0", "0 to +1", "+1 to +1.96", "above +1.96 (outside the margin)"];
+    if (m.bands.length !== names.length || m.bands.reduce((a, n) => a + n, 0) !== m.compared) throw new Error("lab: the bands of the margin table do not add up");
+    if (m.bands[0] + m.bands[5] !== m.outside) throw new Error(`lab: margin table shows ${m.bands[0] + m.bands[5]} outside, the export says ${m.outside}`);
+    return names.map((name, i) => [name, String(m.bands[i])]);
   }
 
   /* ============================================================================================

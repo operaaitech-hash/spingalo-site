@@ -48,9 +48,9 @@
 
 ## Lab results
 - [Roulette System Simulation Results: 225 Million Nights](https://spingala.app/lab/): The Spingala Lab record: nine roulette betting systems, 25 settings each, 225,000,000 simulated nights, 210 of 225 results checked by exact arithmetic.
-- [Martingale Success Rate: Simulated and Exact Figures](https://spingala.app/lab/martingale/): Martingale, £500 on red: 80.4% of nights reach +£100, 19.6% lose the bankroll, average £17.33 down (exact). Simulated: 80.47%, 19.52%, 1,000,000 nights, ±0.08.
-- [Flat Betting Roulette Results: 25 Simulated Settings](https://spingala.app/lab/flat-betting/): Flat betting £10 on red from £500: 35.6% of nights reach +£100, 0.1% lose the bankroll, average £42.77 down (exact). Simulated: 35.64%, 0.14%, 1,000,000 nights, ±0.09.
-- [Labouchere Success Rate: Simulation and Exact Check](https://spingala.app/lab/labouchere/): Labouchere, £500 on red: 80.7% of nights reach +£100, 19.3% lose the bankroll, average £15.01 down (exact). Simulated: 80.76%, 19.24%, 1,000,000 nights, ±0.08.
+- [Martingale Success Rate: Simulated and Exact Figures](https://spingala.app/lab/martingale/): Martingale doubles after each loss. £500 becomes £600 on 80.4% of nights (exact; simulated 80.5%), but the 2.70% house edge makes the average night a loss.
+- [Flat Betting Roulette Results: 25 Simulated Settings](https://spingala.app/lab/flat-betting/): Flat betting never changes the stake. £500 becomes £600 on 35.6% of nights (exact; simulated 35.6%), but the 2.70% house edge makes the average night a loss.
+- [Labouchere Success Rate: Simulation and Exact Check](https://spingala.app/lab/labouchere/): Labouchere works down a number list. £500 becomes £600 on 80.7% of nights (exact; simulated 80.8%), but the 2.70% house edge makes the average night a loss.
 - [How the Roulette Simulation Is Run: Method and Limits](https://spingala.app/lab/method/): How Spingala's roulette system simulation is run: the nine rules, the random number recipe with a test vector, the exact check, the margins and the limits.
 - [Lab results download (CSV)](https://spingala.app/lab/data/lab-results-v1.csv): one row per system and setting, 225 rows, simulated and exact figures side by side
 

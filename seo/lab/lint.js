@@ -41,8 +41,11 @@ function page({ html, url, title, h1, description, social, kind, shareCard, ROOT
   if ((html.match(/src="\/go\.js"/g) || []).length !== 1) fail("needs exactly one go.js tag");
   if (!/<p class="answer">[\s\S]*?<\/p>\s*<div class="next-step">/.test(html)) fail("the next step must come straight after the opening answer");
   if (title.length > 65) fail(`title is ${title.length} characters (65 at most)`);
-  if (description.length < 110 || description.length > 170) fail(`meta description is ${description.length} characters (110 to 170)`);
-  const tables = (html.match(/<table>/g) || []).length, wrapped = (html.match(/<div class="table-wrap[^"]*"><table>/g) || []).length;
+  if (description.length < 110 || description.length > 159) fail(`meta description is ${description.length} characters (110 to 159)`);
+  // The search snippet leads with the system and how often it reached its target, and says plainly what the wheel costs.
+  if (/reach|becomes £/i.test(description) && /\d%/.test(description) && !(/house edge/i.test(description) && /average night a loss/i.test(description))) fail("a reached-the-target figure in the meta description without the house edge and the average loss");
+  if (/bust|bankroll/i.test(description)) fail("the meta description carries a lost-bankroll figure");
+  const tables = (html.match(/<table>/g) || []).length, wrapped = (html.match(/<div class="table-wrap[^>]*><table>/g) || []).length;
   if (tables !== wrapped) fail("a table is outside .table-wrap");
   const svgs = (html.match(/<svg /g) || []).length, labelled = (html.match(/<svg [^>]*role="img" aria-label="[^"]+"/g) || []).length;
   if (svgs !== labelled) fail("a chart has no text label");
@@ -79,8 +82,8 @@ function page({ html, url, title, h1, description, social, kind, shareCard, ROOT
   if (/Opera/.test(text)) fail("the body mentions Opera (footer credit only)");
 
   // A sentence that gives a reached-the-target share gives the lost-bankroll share and the average result too.
-  const prose = [...html.matchAll(/<p(?: class="answer")?>([\s\S]*?)<\/p>/g)].map((m) => strip(m[1])).concat([description]);
-  for (const t of ldStrings) prose.push(t);
+  const prose = [...html.matchAll(/<p(?: class="answer")?>([\s\S]*?)<\/p>/g)].map((m) => strip(m[1]));
+  for (const t of ldStrings) if (t !== description) prose.push(t); // the description has its own rule above
   for (const block of prose) for (const s of sentences(block)) {
     if (/reach/i.test(s) && /\d(\.\d+)?%/.test(s) && !/ceiling|no plan|no way of staking|cannot|can not/i.test(s)) {
       if (!/\b(lost|loses|lose|losing)\b/i.test(s) || !/average/i.test(s)) fail(`a reached-the-target figure without the lost-bankroll share and the average result: "${s.slice(0, 160)}"`);

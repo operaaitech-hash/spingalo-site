@@ -26,8 +26,8 @@ function wrap(f, setting) {
   const L = F.lead(f);
   return {
     ...f, L, setting,
-    perSpin: -L.mean / L.avgSpins,              // pounds lost per spin played, on average
-    stakePerSpin: L.avgStaked / L.avgSpins,     // average stake on a spin
+    perSpin: (f.exact || f).lostPerSpin,        // pounds lost per spin played, on average
+    stakePerSpin: (f.exact || f).stakePerSpin,  // average stake on a spin
     ceiling: setting.target > 0 ? (setting.bankroll / (setting.bankroll + setting.target)) * 100 : null,
     moe: Math.max(f.targetMoe, f.bustMoe),
   };
@@ -60,16 +60,18 @@ function systemContext(L, id) {
 
 // The standard phrases. A sentence that gives a reached-the-target share always gives the lost-the-bankroll
 // share and the average result with it, so the phrase is made here and nowhere else.
+// An exact share that would print as 0.0% is given in words.
+const losesWhole = (x) => { const B = F.gbp(x.setting.bankroll); return x.L.bust < 0.05 ? `practically never loses the whole ${B}` : `loses the whole ${B} ${F.pct1(x.L.bust)} of the time`; };
 const MACROS = {
   outcome(x) {
     const T = x.setting.target, B = x.setting.bankroll;
     if (!T) return MACROS.lostOutcome(x);
-    if (x.L.exact) return `reaches the +${F.gbp(T)} target ${F.pct1(x.L.target)} of the time and loses the whole ${F.gbp(B)} ${F.pct1(x.L.bust)} of the time, for an average night of ${F.result(x.L.mean)}`;
+    if (x.L.exact) return `reaches the +${F.gbp(T)} target ${F.pct1(x.L.target)} of the time and ${losesWhole(x)}, for an average night of ${F.result(x.L.mean)}`;
     return `reached the +${F.gbp(T)} target in ${F.pct2(x.target)} of ${F.int(x.sessions)} simulated nights and lost the whole ${F.gbp(B)} in ${F.pct2(x.bust)}, for an average night of ${F.result(x.mean)} (simulation only, margin ±${x.moe.toFixed(2)} points)`;
   },
   lostOutcome(x) {
     const B = x.setting.bankroll;
-    if (x.L.exact) return `loses the whole ${F.gbp(B)} ${F.pct1(x.L.bust)} of the time, for an average night of ${F.result(x.L.mean)}`;
+    if (x.L.exact) return `${losesWhole(x)}, for an average night of ${F.result(x.L.mean)}`;
     return `lost the whole ${F.gbp(B)} in ${F.pct2(x.bust)} of ${F.int(x.sessions)} simulated nights, for an average night of ${F.result(x.mean)} (simulation only, margin ±${x.bustMoe.toFixed(2)} points)`;
   },
   simCheck(x) {

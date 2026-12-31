@@ -222,12 +222,11 @@ function price(rows, { edge, unitLabel = "lost per £100 staked" }) {
    How far the simulated shares sit from the exact ones, counted in standard errors.
    z: sorted list of differences. Columns half a standard error wide, with the 95% lines marked.
 ------------------------------------------------------------------------------------------------ */
-function spreadOfZ(z, { limit = 1.96, noun = "comparisons" } = {}) {
-  const lo = -3.5, hi = 3.5, step = 0.5, bins = [];
-  for (let b = lo; b < hi - 1e-9; b += step) bins.push({ from: b, to: b + step, n: 0 });
-  for (const v of z) { const c = Math.max(lo, Math.min(hi - 1e-9, v)); bins[Math.floor((c - lo) / step)].n++; }
-  const outside = z.filter((v) => Math.abs(v) > limit).length;
-  const label = `${z.length} ${noun}: how far each simulated figure sits from the exact one, in standard errors. ${outside} fall outside the 95% margin of ${limit} standard errors either side. ` + bins.map((b) => `${b.from} to ${b.to}: ${b.n}`).join("; ") + ".";
+function spreadOfZ(m, { limit = 1.96, noun = "comparisons" } = {}) {
+  const lo = m.columnsFrom, step = m.columnStep, hi = lo + step * m.columns.length, outside = m.outside;
+  const bins = m.columns.map((n, i) => ({ from: lo + i * step, to: lo + (i + 1) * step, n }));
+  if (bins.reduce((a, b) => a + b.n, 0) !== m.compared) throw new Error("lab: the columns of the margin chart do not add up");
+  const label = `${m.compared} ${noun}: how far each simulated figure sits from the exact one, in standard errors. ${outside} fall outside the 95% margin of ${limit} standard errors either side. ` + bins.map((b) => `${b.from} to ${b.to}: ${b.n}`).join("; ") + ".";
   const draw = (wide) => {
     const W = wide ? 720 : 360, H = wide ? 280 : 250;
     const m = wide ? { l: 44, r: 16, t: 30, b: 46 } : { l: 34, r: 10, t: 30, b: 46 };

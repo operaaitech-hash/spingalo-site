@@ -2,10 +2,10 @@
 slug: flat-betting
 title: "Flat Betting Roulette Results: 25 Simulated Settings"
 heading: "Flat betting in roulette: what a simulated £500 night looks like"
-description: "Flat betting £10 on red from £500: {{d.L.target|pct1}} of nights reach +£100, {{d.L.bust|pct1}} lose the bankroll, average {{d.L.mean|result}} (exact). Simulated: {{d.target|pct2}}, {{d.bust|pct2}}, {{d.sessions|int}} nights, ±{{d.moe|fixed2}}."
+description: "Flat betting never changes the stake. £500 becomes £600 on {{d.L.target|pct1}} of nights (exact; simulated {{d.target|pct1}}), but the {{edge|pct2}} house edge makes the average night a loss."
 social: "Flat betting on 25 settings: how the nights end when the stake never changes. Simulated nights set beside exact arithmetic, with the method and the data."
-answer: "On the standard night (£500, £10 on red every spin, a single-zero wheel, standing up at £100 ahead or after 200 spins) flat betting {{d|outcome}}. The other {{d.L.still|pct1}} of nights are still at the table when the 200 spins run out. Those are exact figures; {{d.sessions|int}} simulated nights gave {{d.target|pct2}} and {{d.bust|pct2}}, each within ±{{d.moe|fixed2}} points."
-more: "The exact figures are worked out by arithmetic from the rules of Spingala's Systems Lab, with no random numbers. The simulated average night was {{d.mean|result}}, give or take {{d.meanMoe|gbp2}}. The cost is the house edge, {{edge|gbp2}} for every £100 staked; in this sample it came to {{d.lostPer100|gbp3}}, give or take {{d.lostPer100Moe|gbp3}}."
+answer: "Flat betting puts the same stake on every spin, win or lose. On the standard night (£500, £10 on red, a single-zero wheel, standing up at £100 ahead or after 200 spins) it {{d|outcome}}. The other {{d.L.still|pct1}} of nights are still at the table when the 200 spins run out. The house edge is {{edge|gbp2}} for every £100 staked, whatever the plan."
+more: "Those are exact figures, worked out by arithmetic from the rules of Spingala's Systems Lab with no random numbers. Beside them, {{d.sessions|int}} simulated nights gave {{d.target|pct2}} and {{d.bust|pct2}}, each within ±{{d.moe|fixed2}} points, and an average night of {{d.mean|result}}, give or take {{d.meanMoe|gbp2}}. Every £100 staked cost {{d.lostPer100|gbp3}} in this sample, give or take {{d.lostPer100Moe|gbp3}}."
 guide: what-is-the-house-edge-in-roulette
 guideText: "The house edge guide works through why the cost is a fixed share of what you stake."
 faq:
@@ -23,6 +23,7 @@ assert d.L.still > 60
 assert Object.values(o).every((x) => x.d.L.still <= d.L.still)
 assert Math.abs(b1000.L.target - d.L.target) < 0.05 && Math.abs(b2000.L.target - d.L.target) < 0.05
 assert Math.abs(b1000.L.mean - d.L.mean) < 0.05 && Math.abs(b2000.L.mean - d.L.mean) < 0.05
+assert b1000.L.bust < 0.005 && b2000.L.bust < 0.005
 assert b200.L.bust > 20
 assert d.L.mean < o.martingale.d.L.mean
 assert d.avgStaked > 2 * o.martingale.d.avgStaked
@@ -40,7 +41,7 @@ The same stake on every spin: one unit, £10 here, whatever happened on the spin
 
 **Most nights are still going when the spins run out.** Flat betting stakes the same £10 every spin, so nothing forces the night to a quick end. On the standard setting {{d.L.still|pct1}} of nights are still at the table after spin 200, neither £100 ahead nor out of money. In the chart above that is the wide gap between the two curves, and no other system in the record leaves as many nights unfinished.
 
-**The money behind it hardly matters.** With £500, £1,000 or £2,000 the night is the same to a tenth of a point: flat betting {{d|outcome}}. A bankroll five times the target is already more than 200 spins at £10 can lose on all but the rarest nights. Drop to £200 and the money runs out before the spins do far more often: the plan then {{s.b200|outcome}}.
+**The money behind it hardly matters.** With £500, £1,000 or £2,000 behind it, flat betting gets £100 ahead equally often, to a tenth of a point, and the average night is the same to within a few pence. From £500 it {{d|outcome}}. From £1,000 or £2,000 the whole bankroll is practically never lost in 200 spins. A bankroll five times the target is already more than 200 spins at £10 can lose on all but the rarest nights. Drop to £200 and the money runs out before the spins do far more often: the plan then {{s.b200|outcome}}.
 
 **The smallest stake, and not the smallest average loss.** Flat betting puts less on the table per spin than any other plan here: £10, against an average of about {{o.martingale.d.stakePerSpin|gbp0}} for Martingale. Yet its average night, {{d.L.mean|result}}, is a bigger loss than Martingale's {{o.martingale.d.L.mean|result}}. The reason is time. A flat-betting night lasts {{d.L.avgSpins|int}} spins on average and a Martingale night {{o.martingale.d.L.avgSpins|int}}, so flat betting stakes {{d.L.avgStaked|gbp0}} a night to Martingale's {{o.martingale.d.L.avgStaked|gbp0}}. Both pay the same house edge on what they stake. Per spin, flat betting costs {{d.perSpin|pence}} and Martingale {{o.martingale.d.perSpin|pence}}.
 

@@ -2,10 +2,10 @@
 slug: labouchere
 title: "Labouchere Success Rate: Simulation and Exact Check"
 heading: "Labouchere in roulette: simulated nights that are over in seven spins"
-description: "Labouchere, £500 on red: {{d.L.target|pct1}} of nights reach +£100, {{d.L.bust|pct1}} lose the bankroll, average {{d.L.mean|result}} (exact). Simulated: {{d.target|pct2}}, {{d.bust|pct2}}, {{d.sessions|int}} nights, ±{{d.moe|fixed2}}."
+description: "Labouchere works down a number list. £500 becomes £600 on {{d.L.target|pct1}} of nights (exact; simulated {{d.target|pct1}}), but the {{edge|pct2}} house edge makes the average night a loss."
 social: "How a Labouchere night ends on 25 settings, from the 1-2-3-4 line: simulated nights set beside exact arithmetic, with the method and the data."
-answer: "On the standard night (£500, a £10 unit on red, a single-zero wheel, standing up at £100 ahead or after 200 spins) Labouchere {{d|outcome}}, and the night is over in {{d.L.avgSpins|fixed1}} spins on average. Those are exact figures; {{d.sessions|int}} simulated nights gave {{d.target|pct2}} and {{d.bust|pct2}}, each within ±{{d.moe|fixed2}} points."
-more: "The exact figures are worked out by arithmetic from the rules of Spingala's Systems Lab, with no random numbers. The simulated average night was {{d.mean|result}}, give or take {{d.meanMoe|gbp2}}. The cost is the house edge, {{edge|gbp2}} for every £100 staked; in this sample it came to {{d.lostPer100|gbp3}}, give or take {{d.lostPer100Moe|gbp3}}."
+answer: "Labouchere takes each stake from a line of numbers, 1-2-3-4, crossing two off after a win and adding one after a loss. On the standard night (£500, a £10 unit on red, a single-zero wheel, standing up at £100 ahead or after 200 spins) it {{d|outcome}}, and the night is over in {{d.L.avgSpins|fixed1}} spins on average. The house edge is {{edge|gbp2}} for every £100 staked, whatever the plan."
+more: "Those are exact figures, worked out by arithmetic from the rules of Spingala's Systems Lab with no random numbers. Beside them, {{d.sessions|int}} simulated nights gave {{d.target|pct2}} and {{d.bust|pct2}}, each within ±{{d.moe|fixed2}} points, and an average night of {{d.mean|result}}, give or take {{d.meanMoe|gbp2}}. Every £100 staked cost {{d.lostPer100|gbp3}} in this sample, give or take {{d.lostPer100Moe|gbp3}}."
 guide: labouchere-system-explained
 guideText: "The Labouchere guide works a full line through, spin by spin."
 faq:

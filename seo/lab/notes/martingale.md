@@ -2,10 +2,10 @@
 slug: martingale
 title: "Martingale Success Rate: Simulated and Exact Figures"
 heading: "Martingale success rate: the simulated record and the exact figures"
-description: "Martingale, £500 on red: {{d.L.target|pct1}} of nights reach +£100, {{d.L.bust|pct1}} lose the bankroll, average {{d.L.mean|result}} (exact). Simulated: {{d.target|pct2}}, {{d.bust|pct2}}, {{d.sessions|int}} nights, ±{{d.moe|fixed2}}."
+description: "Martingale doubles after each loss. £500 becomes £600 on {{d.L.target|pct1}} of nights (exact; simulated {{d.target|pct1}}), but the {{edge|pct2}} house edge makes the average night a loss."
 social: "How a Martingale night ends on 25 settings: simulated nights set beside exact arithmetic, with the method and the data to download."
-answer: "On the standard night (£500, £10 on red, a single-zero wheel, standing up at £100 ahead or after 200 spins) Martingale {{d|outcome}}. Those are exact figures; {{d.sessions|int}} simulated nights gave {{d.target|pct2}} and {{d.bust|pct2}}, each within ±{{d.moe|fixed2}} points."
-more: "The exact figures are worked out by arithmetic from the rules of Spingala's Systems Lab, with no random numbers. The simulated average night was {{d.mean|result}}, give or take {{d.meanMoe|gbp2}}. The cost is the house edge, {{edge|gbp2}} for every £100 staked; in this sample it came to {{d.lostPer100|gbp3}}, give or take {{d.lostPer100Moe|gbp3}}."
+answer: "Martingale doubles the stake after every loss and goes back to one unit after a win. On the standard night (£500, £10 on red, a single-zero wheel, standing up at £100 ahead or after 200 spins) it {{d|outcome}}. The house edge is {{edge|gbp2}} for every £100 staked, whatever the plan."
+more: "Those are exact figures, worked out by arithmetic from the rules of Spingala's Systems Lab with no random numbers. Beside them, {{d.sessions|int}} simulated nights gave {{d.target|pct2}} and {{d.bust|pct2}}, each within ±{{d.moe|fixed2}} points, and an average night of {{d.mean|result}}, give or take {{d.meanMoe|gbp2}}. Every £100 staked cost {{d.lostPer100|gbp3}} in this sample, give or take {{d.lostPer100Moe|gbp3}}."
 guide: martingale-roulette-explained
 guideText: "The Martingale guide walks through the ladder with worked examples."
 faq:
@@ -41,7 +41,7 @@ The Lab starts every night on one unit, £10 here. After a loss it doubles the s
 
 **The cut stake is where nights are decided.** In {{d.cutByMoney|pct1}} of the simulated nights at least one stake was cut short by the money left. A cut stake that wins does not finish the series in profit. It only doubles what was left, and the plan drops back to £10 with ground still to make up. A cut stake that loses ends the night. Taken over every night, Martingale on this setting {{d|outcome}}.
 
-**Losing nights usually start well.** Of the simulated nights that lost the whole bankroll, {{d.bustWasAhead|pct1}} had been ahead at some point, by {{d.bustAvgPeak|gbp}} at their highest on average. Across all nights the bankroll was above £500 on {{d.timeAhead|pct0}} of the spins played. Being ahead most of the time and losing on average are both true of the same record: the average night is {{d.L.mean|result}}, because the nights that add £100 are paid for by the ones that give back £500.
+**Losing nights usually start well.** Of the simulated nights that lost the whole bankroll, {{d.bustWasAhead|pct1}} had been ahead at some point. At their highest, those nights stood {{d.bustAvgPeakAhead|gbp}} up on average. Across all nights the bankroll was above £500 on {{d.timeAhead|pct0}} of the spins played. Being ahead most of the time and losing on average are both true of the same record: the average night is {{d.L.mean|result}}, because the nights that add £100 are paid for by the ones that give back £500.
 
 **The table maximum only matters when it is low.** With a £1,000 maximum and £500 to play with, the limit never cut a stake: the money ran out first. Lower the maximum to £100 and it cut a stake in {{s.m100.cutByTable|pct1}} of nights, and the plan {{s.m100|outcome}}. At £50 the ladder is three steps long (£10, £20, £40) before the limit holds every stake at £50. Nights then last {{s.m50.L.avgSpins|int}} spins on average instead of {{d.L.avgSpins|int}}, and {{s.m50.L.still|pct1}} are still going when the 200 spins run out.
 
