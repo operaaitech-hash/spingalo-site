@@ -195,7 +195,6 @@ ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</sc
     <nav class="nav-links" id="links">
       <a href="/#learn">Learn</a>
       <a href="/guides/">Guides</a>
-      <a href="/lab/">Lab results</a>
       <a href="/#try">Try it</a>
       <a href="/#pro">Pro</a>
       <a class="get" href="/go/app-store/?src=nav">${CFG.appLive ? "Download" : "Try it free"}</a>
