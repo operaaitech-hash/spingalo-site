@@ -25,7 +25,7 @@ The edges library is 34 short entries on everything that has been claimed to cha
 
 **House-edge cutters (6 entries).** Play single-zero only. Take la partage and en prison. Never place the five-number bet. Avoid triple-zero and other stingy versions. Which box you pick changes the swings, not the cost. Slow tables cost less. The first four change the price you pay on each bet; the last two explain why the box makes no difference and why fewer spins an hour does.
 
-**Promo and comp edges (5 entries).** Is a deposit bonus worth taking, cashback and rakeback, comps and loyalty points, free bets and no-deposit offers, tournaments and leaderboards. The bonus entry shows the sum: the cost of clearing a bonus is the amount you must wager times the house edge, and because many casinos count only 10 to 20% of each roulette bet towards the requirement, most bonuses are a bad deal for roulette players.
+**Promo and comp edges (5 entries).** Is a deposit bonus worth taking, cashback and rakeback, comps and loyalty points, free bets and no-deposit offers, tournaments and leaderboards. The bonus entry shows the sum: the cost of clearing a bonus is the amount you must wager times the house edge, and because many casinos count only 10 to 20% of each roulette bet towards the requirement, most bonuses are a bad deal for roulette players. On this site, the [casino bonus calculator](/casino-offers/bonus-calculator/) does that sum for you.
 
 **Bankroll and session (5 entries).** Kelly says zero (the Kelly criterion applied to a negative-expectation game gives a stake of nothing), bold play (one bet on red doubles £100 48.6% of the time; £1 bets do it under 1% of the time), stop-win and stop-loss maths, expected cost per hour, and picking your variance on purpose.
 

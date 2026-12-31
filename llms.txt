@@ -46,6 +46,13 @@
 - [Learn Roulette App: 16 Free Lessons, Plain English](https://spingala.app/features/learn-course/): Spingala is a free app to learn roulette: 16 lessons, 7 on the game and 9 on betting systems, 2 to 4 minutes each, every one ending in a quick check. 18+.
 - [Roulette Strategy Simulator: 9 Systems, 5,000 Nights](https://spingala.app/features/systems-lab/): A roulette strategy simulator: run 9 betting systems through 5,000 nights and see how often each hits your target or busts. Flat and Martingale are free.
 
+## Casino offers
+- [UK Casino Offers Compared Today: Free Spins and Bonuses](https://spingala.app/casino-offers/): 27 welcome offers from 25 licensed UK casinos, compared in pounds and checked daily. Free spins, no-wagering offers and live roulette bonuses. 18+.
+- [Free Spins No Wagering UK: Today's Offers Compared](https://spingala.app/casino-offers/no-wagering/): 13 licensed UK casinos that pay free spins winnings as cash, with no wagering. Compared in pounds and checked every day. New customers, 18+.
+- [Casino Bonus Calculator: What Is Your Offer Worth?](https://spingala.app/casino-offers/bonus-calculator/): Free casino bonus calculator. Pick a live UK offer or enter your own to see its average value, the play-through in pounds and the rounds to clear it. 18+.
+- [How We Check UK Casino Offers Every Day](https://spingala.app/casino-offers/how-we-check/): How Spingala checks casino offers: the casino's own wording and its Gambling Commission licence, every day. How value is worked out and how offers are ranked.
+- [Offers as CSV](https://spingala.app/casino-offers/data.csv): one row per offer, with the casino's licence and the date it was last confirmed
+
 ## Lab results
 - [Roulette System Simulation Results: 225 Million Nights](https://spingala.app/lab/): The Spingala Lab record: nine roulette betting systems, 25 settings each, 225,000,000 simulated nights, 210 of 225 results checked by exact arithmetic.
 - [Martingale Success Rate: Simulated and Exact Figures](https://spingala.app/lab/martingale/): Martingale doubles after each loss. £500 becomes £600 on 80.4% of nights (exact; simulated 80.5%), but the 2.70% house edge makes the average night a loss.

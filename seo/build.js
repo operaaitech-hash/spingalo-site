@@ -209,11 +209,11 @@ ${body}
   <div class="wrap">
     <div>
       ${brand()}
-      <p><b>An education and bankroll tool.</b> Roulette has a built-in house edge and no betting system changes it. The practice table uses play money. There is no real-money gambling in the app, no deposits and no links to gambling operators. 18+.</p>
+      <p><b>An education and bankroll tool.</b> Roulette has a built-in house edge and no betting system changes it. The practice table uses play money. The Spingala app has no real-money gambling, no deposits and no links to gambling operators. 18+.</p>
       <p>${HELP}</p>
     </div>
     <div>
-      <div class="links"><a href="/guides/">Guides</a><a href="/guides/#compare">Comparisons</a><a href="/lab/">Lab results</a><a href="/about/${CFG.author.slug}/">Author</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms</a><a href="/tiktok/">Seen us on TikTok?</a><a href="https://www.tiktok.com/@spingala" rel="me noopener" target="_blank">TikTok</a><a href="https://www.facebook.com/profile.php?id=61597522924824" rel="me noopener" target="_blank">Facebook</a><a href="https://operasolutions.tech/portfolio/spingala/">Made by Opera Solutions</a></div>
+      <div class="links"><a href="/guides/">Guides</a><a href="/guides/#compare">Comparisons</a><a href="/casino-offers/">Casino offers</a><a href="/lab/">Lab results</a><a href="/about/${CFG.author.slug}/">Author</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="/terms.html">Terms</a><a href="/tiktok/">Seen us on TikTok?</a><a href="https://www.tiktok.com/@spingala" rel="me noopener" target="_blank">TikTok</a><a href="https://www.facebook.com/profile.php?id=61597522924824" rel="me noopener" target="_blank">Facebook</a><a href="https://operasolutions.tech/portfolio/spingala/">Made by Opera Solutions</a></div>
       <p>${TODAY.slice(0, 4)} Opera AI Limited. Apple, the Apple logo and App Store are trademarks of Apple Inc.</p>
       <p>Spingala is published by Opera AI Limited, registered in England and Wales, company number 16422655. Registered office: Old Engineering Works, 47 Queens Road, Weybridge, KT13 9UH.</p>
     </div>
@@ -549,12 +549,17 @@ function main() {
   // The Lab results section (/lab/) is built first, so that guides may link to its pages. See seo/lab.js.
   const lab = require("./lab.js").buildLab({ ROOT, SITE, CFG, TODAY, esc, inline, markdown, parseFrontmatter, shell, nextStep, prettyDate, ctaBlock, all });
   LAB_URLS = lab.known;
+  // The casino offers section (/casino-offers/), from the file the daily offers job writes. See seo/casino-offers.js.
+  const offers = require("./casino-offers.js").buildOffers({ ROOT, SITE, CFG, esc, shell, nextStep, prettyDate, ctaBlock });
+  LAB_URLS = LAB_URLS.concat(offers.known);
   // Test only: render and check the Lab pages (with LAB_JSON, against another export) and write nothing.
   if (process.env.LAB_DRY) { console.log(`${lab.summary} (dry run, nothing written)`); return; }
   // clear generated folders
   for (const sec of Object.values(SECTIONS)) fs.rmSync(path.join(ROOT, sec.dir), { recursive: true, force: true });
   fs.rmSync(path.join(ROOT, "lab"), { recursive: true, force: true });
   for (const f of lab.files) writeOut(f.rel, f.content);
+  fs.rmSync(path.join(ROOT, "casino-offers"), { recursive: true, force: true });
+  for (const f of offers.files) writeOut(f.rel, f.content);
   if (process.env.LAB_PREVIEW_HELD) for (const pg of lab.heldPages) { const f = path.join(process.env.LAB_PREVIEW_HELD, pg.rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, pg.html); }
   for (const p of all) writeOut(`${p.section.dir}/${p.slug}/index.html`, renderPage(p, all));
   writeOut("guides/index.html", renderIndex(all));
@@ -573,7 +578,7 @@ function main() {
     { loc: `${SITE}/support.html`, lastmod: "2026-12-21", priority: "0.2" },
     { loc: `${SITE}/terms.html`, lastmod: "2026-12-21", priority: "0.2" },
   ];
-  const urls = staticPages.concat(all.map((p) => ({ loc: p.abs, lastmod: p.modified || p.published, priority: "0.7" })), lab.sitemap);
+  const urls = staticPages.concat(all.map((p) => ({ loc: p.abs, lastmod: p.modified || p.published, priority: "0.7" })), lab.sitemap, offers.sitemap);
   writeOut("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod><priority>${u.priority}</priority></url>`).join("\n")}\n</urlset>\n`);
 
   const llms = [
@@ -593,6 +598,7 @@ function main() {
     llms.push("", `## ${sec.indexTitle}`);
     for (const p of pages) llms.push(`- [${p.title}](${p.abs}): ${p.description}`);
   }
+  llms.push(...offers.llms);
   llms.push(...lab.llms);
   llms.push("", "## Legal and support", `- [Privacy policy](${SITE}/privacy.html)`, `- [Support](${SITE}/support.html)`, `- [Terms](${SITE}/terms.html)`);
   writeOut("llms.txt", llms.join("\n") + "\n");
@@ -621,6 +627,7 @@ function main() {
   } };
   scanGo(ROOT);
   if (noGo.length) { console.error(`pages without exactly one go.js tag:\n${noGo.join("\n")}`); process.exit(1); }
+  console.log(offers.summary);
   console.log(lab.summary);
   for (const w of lab.warnings) console.log(`lab WARNING: ${w}`);
   console.log(`built ${all.length} pages, sitemap (${urls.length} urls), llms.txt, app head tags on ${appTagged} files`);

@@ -1,6 +1,6 @@
 # Spingala facts for guides (source of truth for product claims)
 
-Written 2026-12-07 from the app code (~/Desktop/SPINGALA/app: src/data/lessons.ts, edges.ts, myths.ts, src/lib/sim.ts, coach.ts, bias.ts, iap.ts, README.md) and the live site. Pages may state a product fact only if it is here or on the site. Never promise winnings. Never link to or recommend a casino.
+Written 2026-12-07 from the app code (~/Desktop/SPINGALA/app: src/data/lessons.ts, edges.ts, myths.ts, src/lib/sim.ts, coach.ts, bias.ts, iap.ts, README.md) and the live site. Pages may state a product fact only if it is here or on the site. Never promise winnings. Never link to or recommend a casino in a guide; the one place that links to casinos is /casino-offers/ (see below).
 
 ## What Spingala is
 - An education and bankroll tool for roulette on iPhone and Android. Play money only: no real-money gambling, no deposits, no links to gambling operators. 18+.
@@ -54,7 +54,15 @@ Written 2026-12-07 from the app code (~/Desktop/SPINGALA/app: src/data/lessons.t
 
 ## Positioning rules for every page
 - Spingala never claims a system beats the house. The framing is education and bankroll control: see the ride you are choosing before you choose it.
-- No casino names as recommendations, no affiliate links, no bonus codes, no "win" promises. UK readers: begambleaware.org and 0808 8020 133 in every guide footer.
+- In guides: no casino names as recommendations, no affiliate links, no bonus codes, no "win" promises. The /casino-offers/ section is the exception, set out next. UK readers: begambleaware.org and 0808 8020 133 in every guide footer.
+
+## Casino offers (/casino-offers/, live 31 Dec 2026)
+- Welcome offers from UK casinos compared in pounds, a no-wagering list, a bonus calculator and a "how we check" page. Website only: never link to it from the app, the app's web build in /app/ or a store listing.
+- "No links to gambling operators" is a statement about the app. Write it that way.
+- Every offer comes from seo/data/casino-offers.json, written by the daily job after finding the casino's exact wording on its own page and its active licence on the Gambling Commission register. Never type an offer, a spin count or a bonus into a guide by hand: link to the page instead.
+- Tone: positive and confident, with bankroll skill as part of the fun. Each offer keeps its key terms, 18+ and licence beside it. No promise of winnings. "Spins worth" is spins times spin value. Averages are called averages.
+- No casino pays to be listed. If that changes, the page says so beside the link.
+- UK rule behind the "10x is the most" line: Gambling Commission code 5.1.1, in force 19 January 2026.
 
 ## Author
 - Every guide is by Oliver, founder of Spingala. First name only since 14 Dec 2026: never write his surname and never link his LinkedIn. Author page /about/oliver/.

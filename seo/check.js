@@ -16,7 +16,7 @@ const urlOf = (p) => `/${SECTIONS[p.data.type].dir}/${p.data.slug}/`;
 // The Lab results pages (/lab/) that are out: the hub, the method page and one page per released system.
 const labRelease = JSON.parse(fs.readFileSync(path.join(__dirname, "lab", "release.json"), "utf8"));
 const labUrls = ["/lab/", "/lab/method/"].concat(labRelease.released.map((id) => `/lab/${parseFrontmatter(fs.readFileSync(path.join(__dirname, "lab", "notes", `${id}.md`), "utf8")).data.slug}/`));
-const urls = new Set(pages.map(urlOf).concat(["/", "/guides/", "/privacy.html", "/terms.html", "/support.html", "/#try", "/#learn", "/#pro", "/app/play"], labUrls));
+const urls = new Set(pages.map(urlOf).concat(["/", "/guides/", "/privacy.html", "/terms.html", "/support.html", "/#try", "/#learn", "/#pro", "/app/play", "/casino-offers/", "/casino-offers/no-wagering/", "/casino-offers/bonus-calculator/", "/casino-offers/how-we-check/"], labUrls));
 let errors = 0;
 for (const p of pages) {
   const e = [];

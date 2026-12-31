@@ -60,7 +60,7 @@ The name on the game is not a guarantee, so check the rules card or the game's h
 
 - **The five-number bet.** (5/38 × 6) + (33/38 × -1) = -7.89%. The only standard bet priced worse than its wheel.
 - **Anything on a triple-zero wheel.** 39 pockets, 35 to 1: -3/39 = -7.69% on every bet.
-- **Side bets and bonus bets.** If a game offers an extra bet that is not on the standard layout, price it with the same sum: payout times chance of winning, minus the chance of losing. If the answer is worse than 2.70%, leave it.
+- **Side bets and bonus bets.** If a game offers an extra bet that is not on the standard layout, price it with the same sum: payout times chance of winning, minus the chance of losing. If the answer is worse than 2.70%, leave it. For welcome bonuses, use the [casino bonus calculator](/casino-offers/bonus-calculator/).
 - **Payouts quoted "for 1".** "For 1" includes the stake you get back, so 35 for 1 is really 34 to 1: (34 - 36)/37 = -5.41%. Read the payout table before assuming a straight-up pays 35 to 1.
 
 ## Choosing variance once the price is fixed
