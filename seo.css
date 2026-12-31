@@ -129,10 +129,6 @@ body.page{padding-top:78px}
 .article-body .table-wrap + p.lab-source{margin-top:-12px}
 .article-body p.lab-source + p.lab-source{margin-top:-18px}
 .lab .table-wrap.lab-wide td,.lab .table-wrap.lab-wide th{white-space:nowrap}
-.lab-lanes > div{grid-template-columns:minmax(0,11em) minmax(0,1fr);align-items:start}
-.lab-lanes dt{color:var(--ivory);font-family:var(--serif);font-size:20px}
-.lab-lanes dt span{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin-top:2px}
-.lab-lanes dd{text-align:left;font-size:16px;line-height:1.6;color:var(--ivory-2)}
 .article-body p.lab-source a{color:var(--ivory-2);border-color:var(--line-2)}
 details.lab-table{margin-top:14px;font-size:14px}
 details.lab-table summary{cursor:pointer;display:inline-block;color:var(--gold);border-bottom:1px solid rgba(212,170,82,.35);list-style:none;padding:0}
@@ -150,6 +146,10 @@ details.lab-table .table-wrap{margin-bottom:0;max-height:420px;overflow:auto}
 .lab-facts dd{margin:0;text-align:right;line-height:1.35}
 .lab-facts dd b{font-family:var(--serif);font-weight:500;font-size:21px;color:var(--ivory);font-variant-numeric:tabular-nums}
 .lab-facts dd span{display:block;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.lab-facts.lab-lanes > div{grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:4px 28px;align-items:start;padding:18px 0}
+.lab-facts.lab-lanes dt{color:var(--ivory);font-family:var(--serif);font-size:20px;line-height:1.3}
+.lab-facts.lab-lanes dt span{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin-top:4px}
+.lab-facts.lab-lanes dd{text-align:left;font-size:16px;line-height:1.65;color:var(--ivory-2)}
 .lab-vector > div{grid-template-columns:minmax(0,15em) minmax(0,1fr)}
 .lab-vector dd{text-align:left;font-size:15px;color:var(--ivory);overflow-wrap:anywhere}
 .article-body code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86em;color:var(--ivory);overflow-wrap:anywhere}
@@ -168,7 +168,7 @@ details.lab-table .table-wrap{margin-bottom:0;max-height:420px;overflow:auto}
   .lab .table-wrap.lab-first-wrap td:first-child{white-space:normal}
   .lab-sim{font-size:10.5px}
   .lab .table-wrap.lab-wide table{min-width:0}
-  .lab-lanes > div{grid-template-columns:1fr}
+  .lab-facts.lab-lanes > div{grid-template-columns:1fr}
   .lab-chart svg.wide{display:none}
   .lab-chart svg.narrow{display:block}
   .lab-chart figcaption strong{font-size:19px}
