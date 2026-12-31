@@ -11,6 +11,8 @@ const SURNAME = new RegExp(["ham", "mond"].join(""), "i");
 const CFG = JSON.parse(fs.readFileSync(path.join(__dirname, "config.json"), "utf8"));
 const SITE = `https://${CFG.domain}`;
 const TODAY = new Date().toISOString().slice(0, 10);
+// The stylesheet version comes from the file itself: a changed file always reaches readers, an unchanged one leaves the pages alone.
+const SEO_CSS_V = parseInt(require("crypto").createHash("sha256").update(require("fs").readFileSync(require("path").join(__dirname, "..", "seo.css"))).digest("hex").slice(0, 8), 16);
 
 const SECTIONS = {
   guide: { dir: "guides", label: "Guide", indexTitle: "Guides" },
@@ -183,7 +185,7 @@ ${CFG.appLive ? `<meta name="apple-itunes-app" content="app-id=${CFG.appStoreId}
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/site.css?v=1797370000" />
-<link rel="stylesheet" href="/seo.css?v=${TODAY.replace(/-/g, "")}" />
+<link rel="stylesheet" href="/seo.css?v=${SEO_CSS_V}" />
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join("\n")}
 </head>
 <body class="page">
@@ -263,7 +265,7 @@ function ctaBlock(slug) {
           <div>
             <p class="label">${CFG.appLive ? "Get the app" : "See it for yourself"}</p>
             <h3>Know the wheel <em>before</em> you play it.</h3>
-            <p>${CFG.appLive ? "Spingala is free on iPhone. Sixteen short lessons, a practice table with a system coach, and a lab that runs any system for thousands of nights in a second. Play money only." : "Spingala runs in your browser right now: a practice table with a system coach and play money. The iPhone app is on its way to the App Store."}</p>
+            <p>${CFG.appLive ? "Spingala is free on iPhone and Android. Sixteen short lessons, a practice table with a system coach, and a lab that runs any system for thousands of nights in a second. Play money only." : "Spingala runs in your browser right now: a practice table with a system coach and play money. The iPhone app is on its way to the App Store."}</p>
             <a class="cta-btn" href="${ctaHref(slug)}">${CFG.appLive ? "Download Spingala" : esc(CFG.ctaLabel)}</a>
             <small>${HELP}</small>
           </div>

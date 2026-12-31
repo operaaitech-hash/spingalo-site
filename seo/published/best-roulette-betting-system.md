@@ -82,7 +82,7 @@ Look at the average result and Grand Martingale (£12.65 down) and Labouchere (�
 | Martingale | £30 | 81p |
 | d'Alembert | £40 | £1.09 |
 | Grand Martingale | £42 | £1.13 |
-| Labouchere | £79 | £2.15 |
+| Labouchere | £80 | £2.15 |
 
 If you sit at the table for a set time rather than stopping at a target, the system that raises stakes the most costs the most. Labouchere costs about eight times as much per spin as flat betting at the same unit, because it stakes about eight times as much. The [house edge guide](/guides/what-is-the-house-edge-in-roulette/) works through why the cost is always a fixed share of what you stake.
 

@@ -26,6 +26,9 @@ body.page{padding-top:78px}
 .article-body h3{font-size:clamp(21px,1.8vw,26px);line-height:1.2;margin:34px 0 14px;color:var(--ivory)}
 .article-body a{color:var(--gold);border-bottom:1px solid rgba(212,170,82,.35)}
 .article-body a:hover{border-color:var(--gold)}
+/* a button inside an article keeps its own dark text: the link colour above would make it gold on gold */
+.article-body a.cta-btn,.article-body a.cta-btn:hover{color:var(--ink);border:0}
+.article-body a.badge{border-bottom:0}
 .article-body ul,.article-body ol{margin:0 0 22px;padding-left:22px}
 .article-body li{margin:0 0 10px}
 .article-body strong{color:var(--ivory);font-weight:500}
@@ -128,7 +131,9 @@ body.page{padding-top:78px}
 .article-body .lab-chart p.lab-source{margin-bottom:0}
 .article-body .table-wrap + p.lab-source{margin-top:-12px}
 .article-body p.lab-source + p.lab-source{margin-top:-18px}
-.lab .table-wrap.lab-wide td,.lab .table-wrap.lab-wide th{white-space:nowrap}
+.lab .article-body th{letter-spacing:.06em;line-height:1.4;vertical-align:bottom}
+.lab .table-wrap.lab-wide td{white-space:nowrap}
+.lab .table-wrap[tabindex]:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .article-body p.lab-source a{color:var(--ivory-2);border-color:var(--line-2)}
 details.lab-table{margin-top:14px;font-size:14px}
 details.lab-table summary{cursor:pointer;display:inline-block;color:var(--gold);border-bottom:1px solid rgba(212,170,82,.35);list-style:none;padding:0}
@@ -139,6 +144,7 @@ details.lab-table[open] summary{margin-bottom:14px}
 details.lab-table .table-wrap{margin-bottom:0;max-height:420px;overflow:auto}
 .article-body > details.lab-table{margin:0 0 26px}
 .lab-sim{font-size:11.5px;color:var(--muted);white-space:nowrap}
+.lab-under{display:block}
 .nw{white-space:nowrap}
 .lab-facts{margin:0 0 14px;border-top:1px solid var(--line)}
 .lab-facts > div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 28px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}
@@ -146,10 +152,6 @@ details.lab-table .table-wrap{margin-bottom:0;max-height:420px;overflow:auto}
 .lab-facts dd{margin:0;text-align:right;line-height:1.35}
 .lab-facts dd b{font-family:var(--serif);font-weight:500;font-size:21px;color:var(--ivory);font-variant-numeric:tabular-nums}
 .lab-facts dd span{display:block;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
-.lab-facts.lab-lanes > div{grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:4px 28px;align-items:start;padding:18px 0}
-.lab-facts.lab-lanes dt{color:var(--ivory);font-family:var(--serif);font-size:20px;line-height:1.3}
-.lab-facts.lab-lanes dt span{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin-top:4px}
-.lab-facts.lab-lanes dd{text-align:left;font-size:16px;line-height:1.65;color:var(--ivory-2)}
 .lab-vector > div{grid-template-columns:minmax(0,15em) minmax(0,1fr)}
 .lab-vector dd{text-align:left;font-size:15px;color:var(--ivory);overflow-wrap:anywhere}
 .article-body code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86em;color:var(--ivory);overflow-wrap:anywhere}
@@ -160,15 +162,17 @@ details.lab-table .table-wrap{margin-bottom:0;max-height:420px;overflow:auto}
 .lab-rules td:first-child{white-space:nowrap;color:var(--ivory)}
 @media (max-width:640px){
   .lab .article-body table{font-size:13px}
-  .lab .article-body th,.lab .article-body td{padding:10px 5px}
-  .lab .article-body th:first-child,.lab .article-body td:first-child{padding-left:11px}
-  .lab .article-body th:last-child,.lab .article-body td:last-child{padding-right:11px}
-  .lab .article-body th{font-size:10px;letter-spacing:.04em;line-height:1.35}
-  .lab .table-wrap.lab-wide th{white-space:normal}
-  .lab .table-wrap.lab-first-wrap td:first-child{white-space:normal}
-  .lab-sim{font-size:10.5px}
+  .lab .article-body th,.lab .article-body td{padding:10px 4px}
+  .lab .article-body th:first-child,.lab .article-body td:first-child{padding-left:10px}
+  .lab .article-body th:last-child,.lab .article-body td:last-child{padding-right:8px}
+  .lab .article-body th{font-size:11.5px;letter-spacing:0;text-transform:none;line-height:1.35}
+  .lab .table-wrap.lab-wide td:first-child{white-space:normal}
+  .lab .article-body .lab-six th:not(:first-child),.lab .article-body .lab-six td:not(:first-child){padding-left:3px;padding-right:3px}
+  .lab .article-body .lab-six table{font-size:12.5px}
+  .lab .article-body .lab-six th{font-size:11px}
+  .lab-sim{font-size:11px}
+  .lab td .lab-sim{display:block;white-space:normal}
   .lab .table-wrap.lab-wide table{min-width:0}
-  .lab-facts.lab-lanes > div{grid-template-columns:1fr}
   .lab-chart svg.wide{display:none}
   .lab-chart svg.narrow{display:block}
   .lab-chart figcaption strong{font-size:19px}
