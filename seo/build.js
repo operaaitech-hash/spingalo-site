@@ -181,9 +181,7 @@ function shell({ title, description, canonical, body, jsonld, ogImage, extraHead
 <meta name="twitter:image" content="${ogImage}" />
 ${CFG.appLive ? `<meta name="apple-itunes-app" content="app-id=${CFG.appStoreId}, app-argument=${canonical}" />\n` : ""}${extraHead}<link rel="icon" type="image/png" sizes="256x256" href="/assets/favicon.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+<link href="/fonts-local/f-9d7461ce9a22.css" rel="stylesheet" />
 <link rel="stylesheet" href="/site.css?v=1797370000" />
 <link rel="stylesheet" href="/seo.css?v=${SEO_CSS_V}" />
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join("\n")}
