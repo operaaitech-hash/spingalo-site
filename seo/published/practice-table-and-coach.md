@@ -1,7 +1,7 @@
 ---
 title: The Practice Table: A Real Roulette Layout, Play Money and a Coach Who Calls the Next Stake
 slug: practice-table-and-coach
-description: How Spingala's practice table works: £100 of play money, chips placed as at a casino, a 37-pocket wheel in true order, and a system coach for eight betting systems.
+description: "Spingala's free practice table: £100 of play money, a 37-pocket wheel in true order and a coach that calls the next stake for eight betting systems."
 query: roulette practice app
 type: feature
 published: 2026-12-09

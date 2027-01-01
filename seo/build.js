@@ -356,7 +356,7 @@ ${groups.map((g) => `
   <div class="wrap"><p class="help">${HELP}</p></div>
 </section>`;
   const jsonld = [{ "@context": "https://schema.org", "@type": "CollectionPage", name: "Spingala guides", url: `${SITE}/guides/`, hasPart: all.map((p) => ({ "@type": "Article", headline: p.title, url: p.abs })) }];
-  return shell({ title: "Guides · Spingala", description: "Every roulette betting system worked through with real arithmetic, the odds of every bet, the house edge explained, and how to set a bankroll. Education, not tips.", canonical: `${SITE}/guides/`, body, jsonld, ogImage: `${SITE}/assets/og-hero-spingala-v1.jpg` });
+  return shell({ title: "Guides · Spingala", description: "Every roulette betting system worked through with real arithmetic, plus the odds of every bet, the house edge and how to set a bankroll. Education, not tips.", canonical: `${SITE}/guides/`, body, jsonld, ogImage: `${SITE}/assets/og-hero-spingala-v1.jpg` });
 }
 
 function renderAuthor(all) {

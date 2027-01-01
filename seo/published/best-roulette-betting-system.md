@@ -37,7 +37,7 @@ faq:
 ---
 There is no best roulette betting system, if best means one that wins. We ran nine systems through 1,000,000 sessions each on identical settings, and every one lost between £2.62 and £2.75 for every £100 staked on a single-zero wheel: the 2.70% house edge, give or take the noise. What the system changes is the shape of the night. Martingale and Labouchere reach a +£100 target four nights in five and lose the whole £500 bankroll on the fifth. Flat betting rarely reaches the target and almost never busts.
 
-So the useful question is not which system wins but which kind of losing you prefer. This page sets out all nine on the same table, explains why the systems that look cheapest are not, and ends with how to choose.
+So the useful question is not which system wins but which kind of losing you prefer. This page sets out all nine on the same table, explains why the systems that look cheapest are not, and ends with how to choose. If someone is offering to sell you a [roulette system that works](/compare/spingala-vs-paid-roulette-systems/), check it against these figures first.
 
 ## How the nine were tested
 
@@ -121,11 +121,11 @@ Pick by the night you want, knowing the price is the same:
 - **Cap the damage on any one bet:** Paroli or 1-3-2-6. Their biggest stake is 4 and 6 units, so no single spin hurts much, but the slow leak between good runs adds up.
 - **Something in between:** Fibonacci, d'Alembert or Oscar's Grind climb more gently than Martingale, last longer and bust a little more often against the same target.
 
-Whatever you choose, decide your stop-loss before you start. The [bankroll guide](/guides/how-to-set-a-roulette-bankroll/) covers choosing a unit you can afford, and the [gambler's fallacy guide](/guides/gamblers-fallacy-roulette/) explains why no run of reds makes black due. The [James Bond strategy](/guides/james-bond-roulette-strategy/) is not in the table because it is a fixed spread of bets rather than a staking rule; it costs the same 2.70%.
+Whatever you choose, decide your stop-loss before you start, and keep a record of every night in [a spreadsheet or a bankroll tracker](/compare/spingala-vs-spreadsheet-tracker/). The [bankroll guide](/guides/how-to-set-a-roulette-bankroll/) covers choosing a unit you can afford, and the [gambler's fallacy guide](/guides/gamblers-fallacy-roulette/) explains why no run of reds makes black due. The [James Bond strategy](/guides/james-bond-roulette-strategy/) is not in the table because it is a fixed spread of bets rather than a staking rule; it costs the same 2.70%.
 
 ## Why every system costs the same
 
-A betting system is a rule for how much to stake on the next spin. It cannot change the chance of red, which is 18 in 37 on every spin regardless of what came before. A paper on the long-run behaviour of casino games shows that for any staking strategy, profit divided by total staked converges to the house edge. The "lost per £100 staked" column is that result appearing in a simulation: nine different rules, one price.
+A betting system is a rule for how much to stake on the next spin. It cannot change the chance of red, which is 18 in 37 on every spin regardless of what came before. A paper on the long-run behaviour of casino games shows that for any staking strategy, profit divided by total staked converges to the house edge. The "lost per £100 staked" column is that result appearing in a simulation: nine different rules, one price. The only part of the game with different prices is the table and the bet, which [the best roulette bets](/guides/best-roulette-bets-by-house-edge/) puts in order.
 
 ## Run the comparison yourself
 

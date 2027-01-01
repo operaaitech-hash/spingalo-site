@@ -106,7 +106,7 @@ Suppose you play 425 spins, the average gap between eight-loss runs. A sequence 
 
 The same simulation over 200 spins shows the trade plainly. 62% of sessions ended ahead and the middle result was about £455 up, while 23% ended £1,000 or more down, and the average across all of them was about £100 lost.
 
-That is not a coincidence of the example. Over any long stretch, the money a staking plan wins on its good sequences and loses on its bad ones averages out to the house edge on everything staked. A 2025 paper on the long-term behaviour of casino games shows this directly: profit divided by total amount wagered converges to the house edge for every betting strategy, however the stakes are arranged. Martingale stakes a great deal, because its losing sequences are expensive, so it loses 2.70% of a large number.
+That is not a coincidence of the example. Over any long stretch, the money a staking plan wins on its good sequences and loses on its bad ones averages out to the house edge on everything staked. A 2025 paper on the long-term behaviour of casino games shows this directly: profit divided by total amount wagered converges to the house edge for every betting strategy, however the stakes are arranged. Martingale stakes a great deal, because its losing sequences are expensive, so it loses 2.70% of a large number. Any [roulette system that works](/compare/spingala-vs-paid-roulette-systems/), according to its sales page, has to get past that result.
 
 ## What Martingale actually changes
 

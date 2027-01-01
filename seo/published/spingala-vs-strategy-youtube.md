@@ -1,11 +1,11 @@
 ---
-title: Do Roulette Strategies on YouTube Work? What You Don't See
+title: "Do Roulette Strategies on YouTube Work? The Maths"
 slug: spingala-vs-strategy-youtube
 description: "No roulette strategy on YouTube wins in the long run. Why the videos nearly always end ahead, what they leave out, and how to test a system yourself."
 query: do roulette strategies on youtube work
 type: comparison
 published: 2026-12-09
-modified: 2026-12-31
+modified: 2027-01-01
 related: [martingale-roulette-explained, gamblers-fallacy-roulette, systems-lab, spingala-vs-paid-roulette-systems, is-roulette-rigged]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
@@ -30,7 +30,7 @@ No roulette strategy on YouTube wins in the long run, however good the session o
 
 **Selection.** A system that wins 90% of sessions produces a winning video 90% of the time. Upload the winners, call the losers "a rough day" or do not upload them at all, and the channel looks like proof. It is the base rate, not the system.
 
-**The size of the losing run.** A [Martingale](/guides/martingale-roulette-explained/) from £5 at a table with a £1,000 maximum wins £5 a sequence. Eight losses in a row on an even-money bet, a 0.48% chance each sequence or roughly once in 208, leaves £1,275 staked and lost, and the next doubled stake of £1,280 is over the limit. A twenty-minute video shows the £5s. The £1,275 night is the one that does not get uploaded.
+**The size of the losing run.** A [Martingale](/guides/martingale-roulette-explained/) from £5 at a table with a £1,000 maximum wins £5 a sequence. Eight losses in a row on an even-money bet, a 0.48% chance each sequence or roughly once in 208, leaves £1,275 staked and lost, and the next doubled stake of £1,280 is over the limit. A twenty-minute video shows the £5s. The £1,275 night is the one that does not get uploaded. The same gap turns up on sales pages for [paid roulette systems](/compare/spingala-vs-paid-roulette-systems/).
 
 **The long run.** A 2025 paper in the sources shows that for any staking strategy, profit divided by total staked converges to the [house edge](/guides/what-is-the-house-edge-in-roulette/). A video is one sample from a distribution whose average is a loss. Drawing confidence from one good sample is a close cousin of the gambler's fallacy.
 

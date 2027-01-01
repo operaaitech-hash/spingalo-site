@@ -1,11 +1,11 @@
 ---
-title: Best Roulette Simulator App for Practising Strategies
+title: Best Roulette Simulator App for Strategy Practice
 slug: spingala-vs-roulette-simulator-apps
 description: "Six roulette simulators compared by job: write your own rules, work out odds, or play a system with a coach. What each one does best and where it stops."
 query: best roulette simulator app for practising strategies
 type: comparison
 published: 2026-12-09
-modified: 2026-12-31
+modified: 2027-01-01
 related: [practice-table-and-coach, systems-lab, learn-course, spingala-vs-paid-roulette-systems, spingala-vs-strategy-youtube]
 sources:
   - title: Roulette Simulator, Strategy Builder (roulettesim.app)
@@ -69,7 +69,7 @@ What it leaves out is the wheel. Its own listing describes it as "No spins. No c
 
 Roulette Simulator Strategy, from Ellisapps, is closer to a game than the others here. Its App Store listing describes a wheel you play yourself, a strategy simulator that tests systems such as Martingale, Fibonacci, Paroli and d'Alembert over hundreds of spins, an autoplay mode, win-rate statistics and leaderboards. If you want something lively to play on an iPhone and like a high-score table, it does more of that than Spingala does.
 
-Read the in-app purchases before you pick it. On 31 December 2026 the UK listing showed 100,000 chips at £1.99, wheel spins at £1.99 and £3.99, and a Pro subscription at £4.99 a month. Apple's age rating panel says it contains loot boxes and advertising. The chips are play money, so what you spend on them is gone. Spingala sells no chips and shows no ads, though its own Pro subscription costs the same £4.99 a month.
+Read the in-app purchases before you pick it. On 31 December 2026 the UK listing showed 100,000 chips at £1.99, wheel spins at £1.99 and £3.99, and a Pro subscription at £4.99 a month. Some strategies are locked: the version notes, read again on 1 January 2027, offer 25 free spins with a locked strategy before you buy it, and a bundle of all of them is £29.99. Apple's age rating panel says it contains loot boxes and advertising. The chips are play money, so what you spend on them is gone. Spingala sells no chips and shows no ads, though its own Pro subscription costs the same £4.99 a month.
 
 ## Two single-purpose tools worth knowing
 

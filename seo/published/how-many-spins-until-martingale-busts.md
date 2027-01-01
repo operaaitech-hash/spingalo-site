@@ -1,7 +1,7 @@
 ---
 title: How Many Spins Until Martingale Busts? A Worked Example for Every Bankroll and Table Limit
 slug: how-many-spins-until-martingale-busts
-description: The exact arithmetic of when a Martingale sequence hits the table limit or empties the bankroll, how often that happens per session, and what it costs when it does.
+description: "Martingale from £5 hits a £1,000 table limit after eight losses in a row, £1,275 down. See how often that happens in a session and what it costs you."
 query: how many spins until martingale fails
 type: guide
 published: 2026-12-12

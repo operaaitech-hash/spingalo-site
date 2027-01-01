@@ -114,7 +114,7 @@ Short sessions look good, and that is what makes the system popular. The longer 
 
 Divide the average result by the average staked on any row and you get about 2.7%. That is the [house edge](/guides/what-is-the-house-edge-in-roulette/), and a paper on the long-run behaviour of casino games shows the same thing for every staking plan: profit over total staked converges to the edge.
 
-Flat betting £5 for the same 200 spins stakes £1,000 and loses £27 on average. It finishes ahead 33% of the time, and in a million sessions it never lost the £500. Oscar's Grind puts 2.6 times as much money across the table in the same number of spins, so on average it costs 2.6 times as much.
+Flat betting £5 for the same 200 spins stakes £1,000 and loses £27 on average. It finishes ahead 33% of the time, and in a million sessions it never lost the £500. Oscar's Grind puts 2.6 times as much money across the table in the same number of spins, so on average it costs 2.6 times as much. If cost is what matters to you, start with the [cheapest roulette bets by house edge](/guides/best-roulette-bets-by-house-edge/), not the staking plan.
 
 ## How much bankroll it takes
 

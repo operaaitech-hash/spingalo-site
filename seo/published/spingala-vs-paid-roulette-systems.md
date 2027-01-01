@@ -1,48 +1,90 @@
 ---
-title: Spingala vs Paid Roulette Systems: What £49 Buys You, and What It Cannot
+title: "Roulette System That Works? What Paid Ones Sell"
 slug: spingala-vs-paid-roulette-systems
-description: How roulette systems sold online compare with Spingala, which teaches the same systems free and shows what each really does to a bankroll.
+description: "No roulette system works in the long run on a fair wheel, paid or free. What the ones on sale contain, what they cost, and how to test one before you buy."
 query: roulette system that works
 type: comparison
 published: 2026-12-07
-modified: 2026-12-07
-related: [martingale-roulette-explained, systems-lab, is-roulette-rigged, gamblers-fallacy-roulette, spingala-vs-spreadsheet-tracker, edges-library]
+modified: 2027-01-01
+related: [best-roulette-betting-system, martingale-roulette-explained, systems-lab, is-roulette-rigged, gamblers-fallacy-roulette, spingala-vs-strategy-youtube]
 sources:
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
     url: https://arxiv.org/abs/2512.20818
   - title: A Birthday Attack on Roulette (arXiv 1309.7608, withdrawn by the author)
     url: https://arxiv.org/abs/1309.7608
+  - title: GambleAware, safer gambling information
+    url: https://www.begambleaware.org
 faq:
-  - q: Are paid roulette systems a scam?
-    a: Any system sold on the promise that it beats the wheel over time is selling something that cannot exist on a fair wheel. Some sellers are honest that their system only changes the shape of the swings; most are not. The test is whether the sales page admits the house edge.
   - q: Is there any roulette system that works?
-    a: Not on a fair wheel. Every staking plan loses the house edge on total stakes over the long run. The only published positive results come from physically measuring a real wheel, which is not a betting system and is not practical in a casino.
+    a: Not in the long run on a fair wheel. Every staking plan loses the house edge on everything staked, 2.70% on a single-zero wheel. The published wins against roulette came from physically measuring a real wheel, which is not a betting system.
+  - q: Are paid roulette systems a scam?
+    a: A system sold on the promise that it beats a fair wheel over time is selling something that cannot exist. A seller who says plainly that the system only changes the shape of the swings is selling an explanation, which is fair enough. The test is whether the sales page admits the house edge.
+  - q: How much do roulette systems cost?
+    a: It varies by seller. On 1 January 2027 the first page of one UK seller's category showed ten roulette system listings, all at £8. The rules of the well-known systems, such as Martingale and Fibonacci, are free to read.
+  - q: Can a roulette system have a 99% win rate?
+    a: Yes, and still lose money. A Martingale that can double through eight stakes wins 99.5% of its sequences on a single-zero wheel. From a £5 unit each win is £5, and the 0.48% that fail cost £1,275 each.
   - q: Why does Spingala teach systems if none of them work?
-    a: Because people use them anyway, and the honest thing is to show exactly what each one does. The lab lets you run any of them through thousands of sessions and see the trade you are making. That is education, not a sales pitch.
+    a: Because people use them anyway, and it helps to see what each one does first. The lab runs them through thousands of sessions, so you can see how often a system wins small and how often it loses everything you brought.
 ---
-Roulette systems are sold online for anywhere from £20 to several hundred pounds, usually with a name, a testimonial and a promise. Every one of them is a rule for changing your stake from spin to spin, which is the same thing Spingala teaches for free in sixteen lessons and lets you test in its lab. The difference is what each side says about the house edge. A fair wheel charges 2.70% of everything staked whatever the staking rule, so any seller who promises long-run profit is promising something arithmetic rules out. Spingala says so on every screen.
+No roulette system works in the long run on a fair wheel, whether you pay for it or not. A system decides how much you stake, and the wheel keeps 2.70% of every stake on a single-zero table. Buy one only if you want a clear explanation and the seller admits that. To see what a system does before you use it, test it with play money first.
 
-## What a paid system actually contains
+We make Spingala, a free app that teaches and simulates betting systems, so read this as a maker's comparison.
 
-Strip away the PDF and the video and nearly every commercial system is one of the following, sometimes two combined:
+## Paid system or Spingala: which should you pick?
 
-- a progression on even-money bets (Martingale, Fibonacci, d'Alembert, [Labouchere, also called the split martingale](/guides/labouchere-system-explained/), or a variant with a different step pattern);
-- a coverage pattern on the inside bets (several dozens, columns or corners placed together, often called "the 3/2 system" or similar);
-- a trigger rule (bet after three reds, bet on "sleeping" numbers, bet on the last few numbers to come up);
-- a stop rule (quit when you are a set amount up).
+| | A paid system | Spingala |
+| --- | --- | --- |
+| What you get | One set of rules, sometimes two or three in a bundle | Nine short lessons on classic systems, a practice table and a simulator |
+| What it costs | £8 each on the UK seller's page we checked on 1 January 2027 | Free. Pro is £4.99 a month after a 7-day free trial |
+| Can you test it first? | Depends on the seller | Yes, with play money |
+| Does it beat the wheel? | No | No |
+| Main drawback | You may pay for rules that are free elsewhere | No custom rules, and seven of the nine lab systems need Pro |
 
-All four are covered in Spingala's course and lab. Progressions change the shape of the swings. Coverage patterns change how often you win and how much, at the same cost per pound. Trigger rules do nothing, because spins are independent: the wheel does not know what came before. Stop rules are sensible [bankroll control](/guides/how-to-set-a-roulette-bankroll/), and the planner builds them for you. Most of what paid systems claim is already rated in the [edges library](/features/edges-library/), where every staking system scores zero.
+**Pick a paid system if** you want one particular author's method written out, you have read what it does on a losing run, and the price does not matter to you.
 
-## The one test for a seller
+**Pick Spingala if** you want to try the classic systems and see how they go wrong before any real money is involved.
 
-Find the house edge on the sales page. An honest seller says something like: "this does not change the odds, it changes how your sessions feel, and here is the losing run that ends it." A dishonest one says "proven", "guaranteed", "the casinos hate this", or shows a run of wins with no mention of what a losing streak costs. The 2025 paper in the sources is the whole argument in one line: for any staking strategy, profit over total staked converges to the house edge. No PDF changes that.
+On price alone, the paid system can be cheaper. Two months of Pro costs more than one £8 system. If all you want is the rules, pay for neither: our [comparison of nine betting systems](/guides/best-roulette-betting-system/) sets them out free.
 
-A useful cautionary tale is also in the sources. A 2013 paper on arXiv claimed a positive edge on roulette from repeated numbers, the kind of idea some systems are built on. The author later withdrew it because the maths was wrong. Published, peer-visible, and still mistaken; the systems sold with a testimonial and a money-back guarantee have had less scrutiny than that.
+## What does a paid roulette system contain?
 
-## Where a paid system is fine
+Take away the name and the sales page, and a roulette system can only be built from a few parts:
 
-If you understand that it is a shape, not an edge, there is nothing wrong with paying for a well-explained one. Some sellers write clearly, give a sensible stop rule, and are honest about the losing run. That is worth something to some people in the same way a good cookery book is. The problem is only ever the promise.
+- **A staking progression** on even-money bets, such as Martingale, Fibonacci, d'Alembert or [Labouchere, also called the split martingale](/guides/labouchere-system-explained/). It changes the shape of the swings.
+- **A coverage pattern**, with several dozens, columns or corners played together. It changes how often you win and how much, at the same cost per pound.
+- **A trigger**, such as betting black after three reds or backing "sleeping" numbers. It does nothing, because [each spin is independent](/guides/gamblers-fallacy-roulette/) of the last.
+- **A stopping rule**, such as leaving when you are a set amount up. That is sensible [bankroll control](/guides/how-to-set-a-roulette-bankroll/), and it does not change the odds.
 
-## What Spingala does instead
+None of these touches the two numbers that set the cost: the chance of winning and the payout.
 
-The nine systems people pay for are the nine in the Learn tab, with a short lesson each (two to four minutes) that walks a run of spins and ends with a quick check. The Systems Lab runs any of them through thousands of sessions with your stake, bankroll and table limit and shows you the spread: how often up, how often bust, and the worst night. The edges library has a scam detector entry that lists the tells, including prediction apps and AI tipsters, which a 2024 study found do worse than random picks. The [practice table](/features/practice-table-and-coach/) lets you try any of it with play money. If you learned your system from a channel rather than a PDF, [Spingala vs roulette strategy YouTube](/compare/spingala-vs-strategy-youtube/) covers why the filmed sessions look so good. The course is free; the full lab and library are £4.99 a month with a seven-day trial, which is less than most PDFs and tells you the truth.
+## How a losing system gets a high win rate
+
+A high win rate is the easiest claim to make and the least useful. Martingale shows why. Start at £5, double after each loss, and allow eight stakes. On a single-zero wheel 99.5% of those sequences end in a £5 win. The other 0.48% lose £1,275.
+
+The same happens over a whole night. In the default night of Spingala's lab (£500 bankroll, £10 unit, a target of £100 up), Martingale reaches the target 80.4% of the time. It loses the whole £500 in the other 19.6%, and the average result is £17.33 down. "Wins four nights out of five" would be a true advert for a system that loses money. The full figures are in the [Martingale lab results](/lab/martingale/).
+
+So when a seller quotes a win rate, ask for the other half: how much the losing night costs, and how often it comes.
+
+## Five checks before you pay
+
+1. **Does the page mention the house edge?** On 1 January 2027 we read the first page of one UK seller's casino systems category. The word "guaranteed" was in one product title. The house edge was nowhere on the page.
+2. **Does it show the losing run?** An honest description says what ends the system and what that costs.
+3. **How many spins is the record based on?** A few hundred winning spins prove nothing. Most progressions win most short sessions.
+4. **Is there a real refund, in writing, with a date?**
+5. **Can you run it with play money first?** If the seller will not tell you the type of system before you pay, you cannot check it.
+
+Walk away from "proven", "guaranteed" and "the casinos hate this". A 2025 paper in the sources gives the reason in one line: for any staking strategy, profit divided by total staked converges to the house edge.
+
+Published maths can be wrong too. A 2013 paper on arXiv claimed a positive edge at roulette from repeated numbers. Its author later withdrew it because the maths was wrong.
+
+## When a paid system is fine
+
+There is nothing wrong with paying for a well-written explanation if you know that is what you are buying. Some people like a clear set of rules and a firm stopping point, and that has some value. The problem is only ever the promise of profit.
+
+## What Spingala does, and where it stops
+
+Spingala's course has nine system lessons: flat betting, Martingale, Paroli, d'Alembert, Fibonacci, Labouchere, 1-3-2-6, James Bond and Oscar's Grind. Each takes two to four minutes and ends with a quick check. The [practice table](/features/practice-table-and-coach/) has a coach that calls the next stake for eight of them, with £100 of play money.
+
+The [Systems Lab](/features/systems-lab/) runs a system through thousands of sessions with your stake, bankroll and table limit, and shows how often it hits the target, how often it goes bust and the worst night. It covers nine fixed systems and takes no rules of your own, so it cannot test a method with its own triggers or a spread of bets. For that, use a tool with a strategy builder: we [compare six roulette simulators](/compare/spingala-vs-roulette-simulator-apps/).
+
+The course, the practice table, and flat betting and Martingale in the lab are free on iPhone and Android and in your browser. The other seven lab systems and the full [edges library](/features/edges-library/), which scores every staking system zero out of five, need Pro. If your system came from a video instead of a sales page, see [do roulette strategies on YouTube work](/compare/spingala-vs-strategy-youtube/).
