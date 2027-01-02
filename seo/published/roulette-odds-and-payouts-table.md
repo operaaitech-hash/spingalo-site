@@ -111,7 +111,7 @@ Odds for one spin are easy to misread over a session, in both directions.
 - **Red several times in a row.** Two reds in a row happen 23.7% of the time, three 11.5%, four 5.6% (what the [1-3-2-6 betting system](/guides/1-3-2-6-betting-system/) needs), five 2.72%, seven 0.64% and ten 0.07%, about once in 1,350 tries. After five reds, the next spin is still 48.65% red.
 - **The same number twice running.** Whatever number has just come up, the chance of it repeating next spin is 1 in 37, the same as any other number.
 
-Losing streaks on an even-money bet are slightly more likely than winning ones, because zero counts against you: eight losses in a row happen 0.48% of the time on a European wheel. That figure is why doubling systems eventually break, as the [Martingale guide](/guides/martingale-roulette-explained/) works through. The [Fibonacci roulette system](/guides/fibonacci-roulette-system/) climbs more slowly and breaks later.
+Losing streaks on an even-money bet are slightly more likely than winning ones, because zero counts against you: eight losses in a row happen 0.48% of the time on a European wheel. That figure is why doubling systems eventually break, as the [Martingale guide](/guides/martingale-roulette-explained/) works through. The [Fibonacci roulette system](/guides/fibonacci-roulette-system/) and the [Labouchere system](/guides/labouchere-system-explained/) climb more slowly and break later.
 
 ## How "pays 35 to 1" works
 

@@ -314,7 +314,7 @@ function renderPage(p, all) {
       <div class="article-body">
         ${p.body}
         ${faq.length ? `<h2 id="faq">Questions people ask</h2>\n<div class="faq-list">${faq.map((f, i) => `<details${i === 0 ? " open" : ""}><summary><span>${String(i + 1).padStart(2, "0")}</span>${esc(f.q)}<i>+</i></summary><p>${inline(f.a)}</p></details>`).join("\n")}</div>` : ""}
-        ${sources.length ? `<h2 id="sources">Sources</h2>\n<ul class="sources">${sources.map((s) => `<li><a href="${s.url}" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ul>` : ""}
+        ${sources.length ? `<h2 id="sources">Sources</h2>\n<ul class="sources">${sources.map((s) => `<li><a href="${s.url}" rel="${s.nofollow ? "nofollow noopener" : "noopener"}">${esc(s.title)}</a></li>`).join("")}</ul>` : ""}
         ${ctaBlock(p.slug)}
       </div>
       <aside class="article-side">

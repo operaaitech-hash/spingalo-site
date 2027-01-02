@@ -5,9 +5,12 @@ description: "No roulette system works in the long run on a fair wheel, paid or 
 query: roulette system that works
 type: comparison
 published: 2026-12-07
-modified: 2027-01-01
+modified: 2027-01-02
 related: [best-roulette-betting-system, martingale-roulette-explained, systems-lab, is-roulette-rigged, gamblers-fallacy-roulette, spingala-vs-strategy-youtube]
 sources:
+  - title: Castle Sporting, Roulette Systems category (prices and the ten product pages on its first page, read 2 January 2027)
+    url: https://castlesporting.co.uk/product-category/casino-systems/
+    nofollow: true
   - title: Long-term behaviour of casino games (arXiv 2512.20818)
     url: https://arxiv.org/abs/2512.20818
   - title: A Birthday Attack on Roulette (arXiv 1309.7608, withdrawn by the author)
@@ -20,7 +23,7 @@ faq:
   - q: Are paid roulette systems a scam?
     a: A system sold on the promise that it beats a fair wheel over time is selling something that cannot exist. A seller who says plainly that the system only changes the shape of the swings is selling an explanation, which is fair enough. The test is whether the sales page admits the house edge.
   - q: How much do roulette systems cost?
-    a: It varies by seller. On 1 January 2027 the first page of one UK seller's category showed ten roulette system listings, all at £8. The rules of the well-known systems, such as Martingale and Fibonacci, are free to read.
+    a: It varies by seller. On 2 January 2027 Castle Sporting, a UK seller of betting systems, had ten roulette listings on the first page of its Roulette Systems category, each at £8. Four were single systems and six were bundles of two to fourteen. The rules of the well-known systems, such as Martingale and Fibonacci, are free to read.
   - q: Can a roulette system have a 99% win rate?
     a: Yes, and still lose money. A Martingale that can double through eight stakes wins 99.5% of its sequences on a single-zero wheel. From a £5 unit each win is £5, and the 0.48% that fail cost £1,275 each.
   - q: Why does Spingala teach systems if none of them work?
@@ -34,8 +37,8 @@ We make Spingala, a free app that teaches and simulates betting systems, so read
 
 | | A paid system | Spingala |
 | --- | --- | --- |
-| What you get | One set of rules, sometimes two or three in a bundle | Nine short lessons on classic systems, a practice table and a simulator |
-| What it costs | £8 each on the UK seller's page we checked on 1 January 2027 | Free. Pro is £4.99 a month after a 7-day free trial |
+| What you get | One set of rules, or a bundle. The ten listings we read ran from a single system to a package of 14 | Nine short lessons on classic systems, a practice table and a simulator |
+| What it costs | £8 a listing at Castle Sporting, a UK seller, checked 2 January 2027 | Free. Pro is £4.99 a month after a 7-day free trial |
 | Can you test it first? | Depends on the seller | Yes, with play money |
 | Does it beat the wheel? | No | No |
 | Main drawback | You may pay for rules that are free elsewhere | No custom rules, and seven of the nine lab systems need Pro |
@@ -44,7 +47,7 @@ We make Spingala, a free app that teaches and simulates betting systems, so read
 
 **Pick Spingala if** you want to try the classic systems and see how they go wrong before any real money is involved.
 
-On price alone, the paid system can be cheaper. Two months of Pro costs more than one £8 system. If all you want is the rules, pay for neither: our [comparison of nine betting systems](/guides/best-roulette-betting-system/) sets them out free.
+On price alone, the paid system can be cheaper. Two months of Pro costs more than one £8 listing. If all you want is the rules, pay for neither: our [comparison of nine betting systems](/guides/best-roulette-betting-system/) sets them out free.
 
 ## What does a paid roulette system contain?
 
@@ -67,10 +70,10 @@ So when a seller quotes a win rate, ask for the other half: how much the losing 
 
 ## Five checks before you pay
 
-1. **Does the page mention the house edge?** On 1 January 2027 we read the first page of one UK seller's casino systems category. The word "guaranteed" was in one product title. The house edge was nowhere on the page.
-2. **Does it show the losing run?** An honest description says what ends the system and what that costs.
+1. **Does the sales page say what the house edge does to the system?** On 2 January 2027 we read the ten roulette product pages listed first in the Roulette Systems category at Castle Sporting, a UK seller of betting systems. Seven did not mention the house edge. Three did, each as something the system gets past: one says you "strip away the house advantage", one that the system "flips that house advantage on its head", and one talks of "overcoming the house edge percentages". None said the system still pays it. One product title includes the words "Guaranteed Winning Roulette System".
+2. **Does it show the losing run?** An honest description says what ends the system and what that costs. None of those ten pages did.
 3. **How many spins is the record based on?** A few hundred winning spins prove nothing. Most progressions win most short sessions.
-4. **Is there a real refund, in writing, with a date?**
+4. **Is there a real refund, in writing, with a date?** One of the ten pages mentioned a refund, and only for people who buy from the system's author direct.
 5. **Can you run it with play money first?** If the seller will not tell you the type of system before you pay, you cannot check it.
 
 Walk away from "proven", "guaranteed" and "the casinos hate this". A 2025 paper in the sources gives the reason in one line: for any staking strategy, profit divided by total staked converges to the house edge.
